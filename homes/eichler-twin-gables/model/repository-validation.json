@@ -2,31 +2,21 @@
   "home": "eichler-twin-gables",
   "failures": [],
   "native_model_reopened": true,
-  "relative_libraries": 55,
-  "measured_enclosed_floor_sqft": 3360.0,
+  "relative_libraries": 75,
+  "measured_enclosed_floor_sqft": 2920.0,
   "modeled_beds": 2,
   "asset_use_schedule": "homes/eichler-twin-gables/assets/README.md",
   "asset_adoption": {
     "home": "eichler-twin-gables",
     "native_library_pins_match_manifest": true,
-    "asset_versions": 55,
+    "asset_versions": 75,
     "assets": [
       {
         "id": "appliances/built-in-oven-30in",
         "version": "v001",
         "direct_placements_or_material_assignments": 1,
         "examples": [
-          "Built-in cooking oven"
-        ],
-        "adopted_parent_dependencies": []
-      },
-      {
-        "id": "appliances/front-loading-laundry-600",
-        "version": "v001",
-        "direct_placements_or_material_assignments": 2,
-        "examples": [
-          "Laundry washer",
-          "Laundry dryer"
+          "Built in cooking oven"
         ],
         "adopted_parent_dependencies": []
       },
@@ -35,7 +25,26 @@
         "version": "v001",
         "direct_placements_or_material_assignments": 1,
         "examples": [
-          "Induction stove36inch"
+          "Induction cooktop 36 inch"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "appliances/premium-stacked-laundry-596",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 2,
+        "examples": [
+          "Premium washer dryer stacked pair",
+          "Premium washer dryer stacked pair.001"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "appliances/smoked-oak-integrated-fridge-pair-48in-25in",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 1,
+        "examples": [
+          "Flush integrated 48 inch refrigerator freezer"
         ],
         "adopted_parent_dependencies": []
       },
@@ -49,27 +58,18 @@
         "adopted_parent_dependencies": []
       },
       {
-        "id": "appliances/smoked-oak-panel-ready-fridge-48in",
-        "version": "v001",
-        "direct_placements_or_material_assignments": 1,
-        "examples": [
-          "Wide integrated refrigerator freezer"
-        ],
-        "adopted_parent_dependencies": []
-      },
-      {
         "id": "appliances/wall-hood-36in",
         "version": "v001",
         "direct_placements_or_material_assignments": 1,
         "examples": [
-          "Extraction hood36inch"
+          "Extraction hood 36 inch"
         ],
         "adopted_parent_dependencies": []
       },
       {
         "id": "assemblies/cedar-steel-beam-cover-300x400",
         "version": "v001",
-        "direct_placements_or_material_assignments": 34,
+        "direct_placements_or_material_assignments": 30,
         "examples": [
           "Cedar cover on assumed steel rafter",
           "Cedar cover on assumed steel rafter.001",
@@ -83,17 +83,58 @@
         "adopted_parent_dependencies": []
       },
       {
+        "id": "cabinetry/cream-inset-glazed-upper-36in",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 2,
+        "examples": [
+          "Pantry upper appliance and dish storage",
+          "Laundry above-sink household supplies"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "cabinetry/notched-pantry-corner-36in",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 1,
+        "examples": [
+          "Pantry reachable joined inside corner"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
         "id": "cabinetry/oak-drawer-base-2ft",
         "version": "v001",
         "direct_placements_or_material_assignments": 7,
         "examples": [
-          "West primary vanity drawers",
-          "West primary vanity drawers.001",
-          "West primary vanity drawers.002",
-          "East primary vanity drawers",
-          "East primary vanity drawers.001",
-          "East primary vanity drawers.002",
-          "Guest bathroom vanity drawers"
+          "West vanity drawers",
+          "West vanity drawers.001",
+          "West vanity drawers.002",
+          "East vanity drawers",
+          "East vanity drawers.001",
+          "East vanity drawers.002",
+          "Guest vanity base"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "cabinetry/oak-dressing-drawers-shelves-24in-18in-deep",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 4,
+        "examples": [
+          "West WIC mixed storage 16.25",
+          "West WIC back-wall drawers",
+          "East WIC mixed storage 16.25",
+          "East WIC back-wall drawers"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "cabinetry/oak-full-height-bookcase-2ft",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 2,
+        "examples": [
+          "Public floor to ceiling bookcase",
+          "Public floor to ceiling bookcase.001"
         ],
         "adopted_parent_dependencies": []
       },
@@ -102,34 +143,74 @@
         "version": "v001",
         "direct_placements_or_material_assignments": 2,
         "examples": [
-          "West primary linen closet inside bath",
-          "East primary linen closet inside bath"
+          "West bathroom linen",
+          "East bathroom linen"
         ],
         "adopted_parent_dependencies": []
       },
       {
-        "id": "cabinetry/oak-shelving-2ft",
+        "id": "cabinetry/oak-open-double-hang-2ft",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 4,
+        "examples": [
+          "West WIC hanging 18.25",
+          "West WIC hanging 20.25",
+          "East WIC hanging 18.25",
+          "East WIC hanging 20.25"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "cabinetry/oak-open-long-hang-2ft",
         "version": "v001",
         "direct_placements_or_material_assignments": 2,
         "examples": [
-          "Laundry household shelves",
-          "Laundry household shelves.001"
+          "West WIC hanging 16.25",
+          "East WIC hanging 16.25"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "cabinetry/oak-shoe-tower-2ft",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 2,
+        "examples": [
+          "West WIC mixed storage 18.25",
+          "East WIC mixed storage 18.25"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "cabinetry/oak-ventilated-hamper-24in-18in-deep",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 2,
+        "examples": [
+          "West WIC mixed storage 20.25",
+          "East WIC mixed storage 20.25"
         ],
         "adopted_parent_dependencies": []
       },
       {
         "id": "cabinetry/oak-wardrobe-2ft",
         "version": "v001",
-        "direct_placements_or_material_assignments": 25,
+        "direct_placements_or_material_assignments": 4,
         "examples": [
-          "West WIC west hanging bay",
-          "West WIC east hanging bay",
-          "West WIC west hanging bay.001",
-          "West WIC east hanging bay.001",
-          "West WIC west hanging bay.002",
-          "West WIC east hanging bay.002",
-          "West WIC west hanging bay.003",
-          "West WIC east hanging bay.003"
+          "Office guest fitted closet",
+          "Office guest fitted closet.001",
+          "Entry closed coat and shoe storage",
+          "Entry closed coat and shoe storage.001"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "cabinetry/open-oak-closet-corner-24in",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 4,
+        "examples": [
+          "West WIC reachable corner 11.25",
+          "West WIC reachable corner 19.25",
+          "East WIC reachable corner 11.25",
+          "East WIC reachable corner 19.25"
         ],
         "adopted_parent_dependencies": []
       },
@@ -138,11 +219,20 @@
         "version": "v001",
         "direct_placements_or_material_assignments": 5,
         "examples": [
-          "Cooking landing drawers south",
-          "Cooking wall storage drawers",
-          "Cooking wall storage drawers.001",
-          "Cooking wall storage drawers.002",
-          "Island deep drawers"
+          "Refrigerator adjacent landing drawer base",
+          "Cooking landing and storage drawers",
+          "Cooking landing and storage drawers.001",
+          "Cooking landing and storage drawers.002",
+          "Butler island storage base"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "cabinetry/smoked-oak-fridge-overcabinet-48in-25in",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 1,
+        "examples": [
+          "Full depth refrigerator upper cabinet"
         ],
         "adopted_parent_dependencies": []
       },
@@ -151,22 +241,19 @@
         "version": "v001",
         "direct_placements_or_material_assignments": 1,
         "examples": [
-          "Cooking oven base cabinet"
+          "Cooking oven base"
         ],
         "adopted_parent_dependencies": []
       },
       {
         "id": "cabinetry/smoked-oak-pantry-shelf-2ft",
         "version": "v001",
-        "direct_placements_or_material_assignments": 8,
+        "direct_placements_or_material_assignments": 5,
         "examples": [
-          "Pantry west food shelf",
+          "Pantry back reachable food shelf",
           "Pantry east food shelf",
-          "Pantry west food shelf.001",
           "Pantry east food shelf.001",
-          "Pantry west food shelf.002",
           "Pantry east food shelf.002",
-          "Pantry west food shelf.003",
           "Pantry east food shelf.003"
         ],
         "adopted_parent_dependencies": []
@@ -174,9 +261,11 @@
       {
         "id": "cabinetry/smoked-oak-sink-base-36in",
         "version": "v001",
-        "direct_placements_or_material_assignments": 1,
+        "direct_placements_or_material_assignments": 3,
         "examples": [
-          "Island sink cabinet"
+          "Island sink base",
+          "Laundry stain sink base",
+          "Pantry prep sink base"
         ],
         "adopted_parent_dependencies": []
       },
@@ -185,42 +274,76 @@
         "version": "v001",
         "direct_placements_or_material_assignments": 1,
         "examples": [
-          "Island waste recycling"
+          "Island waste and recycling"
         ],
         "adopted_parent_dependencies": []
       },
       {
-        "id": "fixtures/freestanding-tub-72in",
+        "id": "fixtures/back-to-wall-tub-72in",
         "version": "v001",
         "direct_placements_or_material_assignments": 2,
         "examples": [
-          "West primary separate72inch bathtub",
-          "East primary separate72inch bathtub"
+          "West back to wall tub",
+          "East back to wall tub"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "fixtures/compact-bidet-concept",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 3,
+        "examples": [
+          "West enclosed bidet toilet",
+          "East enclosed bidet toilet",
+          "Guest toilet"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "fixtures/deck-tub-filler-320",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 2,
+        "examples": [
+          "West tub deck filler",
+          "East tub deck filler"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "fixtures/full-length-bronze-mirror-24x72",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 3,
+        "examples": [
+          "West WIC full length mirror",
+          "East WIC full length mirror",
+          "Entry full length mirror"
         ],
         "adopted_parent_dependencies": []
       },
       {
         "id": "fixtures/kitchen-sink-mixer-650",
         "version": "v002",
-        "direct_placements_or_material_assignments": 1,
+        "direct_placements_or_material_assignments": 3,
         "examples": [
-          "Island sink and mixer"
+          "Island sink and mixer",
+          "Laundry stain sink and mixer",
+          "Pantry prep sink and mixer"
         ],
         "adopted_parent_dependencies": []
       },
       {
         "id": "fixtures/lighting-recessed-downlight-3in",
         "version": "v001",
-        "direct_placements_or_material_assignments": 18,
+        "direct_placements_or_material_assignments": 19,
         "examples": [
-          "Recessed architectural downlight",
-          "Recessed architectural downlight.001",
-          "Recessed architectural downlight.002",
-          "Recessed architectural downlight.003",
-          "Recessed architectural downlight.004",
-          "Recessed architectural downlight.005",
-          "Recessed architectural downlight.006",
-          "Recessed architectural downlight.007"
+          "West ensuite recessed downlight",
+          "West dressing recessed downlight",
+          "East ensuite recessed downlight",
+          "East dressing recessed downlight",
+          "Office / guest recessed downlight",
+          "Office closet / study alcove recessed downlight",
+          "Guest bath recessed downlight",
+          "Laundry recessed downlight"
         ],
         "adopted_parent_dependencies": []
       },
@@ -229,8 +352,8 @@
         "version": "v001",
         "direct_placements_or_material_assignments": 4,
         "examples": [
-          "Kitchen opal feature pendant",
-          "Kitchen opal feature pendant.001",
+          "Kitchen feature pendant",
+          "Kitchen feature pendant.001",
           "Dining opal pendant",
           "Dining opal pendant.001"
         ],
@@ -241,8 +364,8 @@
         "version": "v001",
         "direct_placements_or_material_assignments": 2,
         "examples": [
-          "West primary separate shower",
-          "East primary separate shower"
+          "West separate shower",
+          "East separate shower"
         ],
         "adopted_parent_dependencies": []
       },
@@ -251,18 +374,7 @@
         "version": "v001",
         "direct_placements_or_material_assignments": 1,
         "examples": [
-          "Guest bathroom shower"
-        ],
-        "adopted_parent_dependencies": []
-      },
-      {
-        "id": "fixtures/toilet-elongated",
-        "version": "v001",
-        "direct_placements_or_material_assignments": 3,
-        "examples": [
-          "West primary enclosed toilet",
-          "East primary enclosed toilet",
-          "Guest bathroom toilet"
+          "Guest shower"
         ],
         "adopted_parent_dependencies": []
       },
@@ -271,11 +383,11 @@
         "version": "v001",
         "direct_placements_or_material_assignments": 5,
         "examples": [
-          "West primary basin mixer and mirror",
-          "West primary basin mixer and mirror.001",
-          "East primary basin mixer and mirror",
-          "East primary basin mixer and mirror.001",
-          "Guest bathroom basin"
+          "West basin mixer and mirror",
+          "West basin mixer and mirror.001",
+          "East basin mixer and mirror",
+          "East basin mixer and mirror.001",
+          "Guest basin mixer and mirror"
         ],
         "adopted_parent_dependencies": []
       },
@@ -284,8 +396,8 @@
         "version": "v001",
         "direct_placements_or_material_assignments": 3,
         "examples": [
-          "Living conversation lounge chair",
-          "Living conversation lounge chair.001",
+          "Living conversation chair",
+          "Living conversation chair.001",
           "Rear garden lounge chair"
         ],
         "adopted_parent_dependencies": []
@@ -311,10 +423,9 @@
       {
         "id": "furniture/oak-dining-table-8ft",
         "version": "v001",
-        "direct_placements_or_material_assignments": 2,
+        "direct_placements_or_material_assignments": 1,
         "examples": [
-          "Dining eight foot oak table",
-          "Terrace dining oak table"
+          "Single dining oak table"
         ],
         "adopted_parent_dependencies": []
       },
@@ -342,19 +453,41 @@
         "version": "v001",
         "direct_placements_or_material_assignments": 4,
         "examples": [
-          "West primary nightstand",
-          "West primary nightstand.001",
-          "East primary nightstand",
-          "East primary nightstand.001"
+          "West primary bedside table",
+          "West primary bedside table.001",
+          "East primary bedside table",
+          "East primary bedside table.001"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "furniture/oak-outdoor-sectional-armless-36in",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 4,
+        "examples": [
+          "Courtyard sectional north armless module",
+          "Courtyard sectional north armless module.001",
+          "Courtyard sectional east armless module",
+          "Courtyard sectional east armless module.001"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "furniture/oak-outdoor-sectional-corner-36in",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 1,
+        "examples": [
+          "Courtyard sectional fitted corner"
         ],
         "adopted_parent_dependencies": []
       },
       {
         "id": "furniture/oak-rounded-coffee-table",
         "version": "v001",
-        "direct_placements_or_material_assignments": 2,
+        "direct_placements_or_material_assignments": 3,
         "examples": [
           "Living rounded coffee table",
+          "Courtyard conversation coffee table",
           "Rear outdoor coffee table"
         ],
         "adopted_parent_dependencies": []
@@ -362,16 +495,15 @@
       {
         "id": "furniture/oak-upholstered-dining-chair",
         "version": "v001",
-        "direct_placements_or_material_assignments": 13,
+        "direct_placements_or_material_assignments": 7,
         "examples": [
-          "Office desk chair",
+          "Office chair",
           "Dining upholstered chair",
           "Dining upholstered chair.001",
           "Dining upholstered chair.002",
           "Dining upholstered chair.003",
           "Dining upholstered chair.004",
-          "Dining upholstered chair.005",
-          "Terrace dining chair"
+          "Dining upholstered chair.005"
         ],
         "adopted_parent_dependencies": []
       },
@@ -380,7 +512,7 @@
         "version": "v001",
         "direct_placements_or_material_assignments": 1,
         "examples": [
-          "Office writing desk"
+          "Office desk"
         ],
         "adopted_parent_dependencies": []
       },
@@ -418,23 +550,46 @@
       {
         "id": "hardware/door-lever-satin-bronze",
         "version": "v001",
-        "direct_placements_or_material_assignments": 18,
+        "direct_placements_or_material_assignments": 6,
         "examples": [
-          "West gallery partition lever",
-          "West gallery partition opposite lever",
-          "West gallery partition lever.001",
-          "West gallery partition opposite lever.001",
-          "East gallery partition lever",
-          "East gallery partition opposite lever",
-          "West bedroom services lever",
-          "West bedroom services opposite lever"
+          "west-suite-entry lever",
+          "west-suite-entry opposite lever",
+          "office-entry lever",
+          "office-entry opposite lever",
+          "east-suite-entry lever",
+          "east-suite-entry opposite lever"
         ],
         "adopted_parent_dependencies": []
       },
       {
+        "id": "hardware/flush-pull-satin-bronze",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 12,
+        "examples": [
+          "laundry-entry recessed finger pull",
+          "laundry-entry recessed finger pull.001",
+          "west-ensuite-entry recessed finger pull",
+          "west-ensuite-entry recessed finger pull.001",
+          "east-ensuite-entry recessed finger pull",
+          "east-ensuite-entry recessed finger pull.001",
+          "guest-bath-entry recessed finger pull",
+          "guest-bath-entry recessed finger pull.001"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "hardware/round-knob-aged-brass-1p125in",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 0,
+        "examples": [],
+        "adopted_parent_dependencies": [
+          "cabinetry/cream-inset-glazed-upper-36in"
+        ]
+      },
+      {
         "id": "landscape/broad-canopy-oak",
         "version": "v001",
-        "direct_placements_or_material_assignments": 10,
+        "direct_placements_or_material_assignments": 8,
         "examples": [
           "Woodland canopy context",
           "Woodland canopy context.001",
@@ -450,59 +605,68 @@
       {
         "id": "landscape/flowering-perennial-clump",
         "version": "v001",
-        "direct_placements_or_material_assignments": 52,
+        "direct_placements_or_material_assignments": 39,
         "examples": [
-          "Layered woodland garden planting.002",
-          "Layered woodland garden planting.005",
-          "Layered woodland garden planting.008",
-          "Layered woodland garden planting.013",
-          "Layered woodland garden planting.016",
-          "Layered woodland garden planting.018",
-          "Layered woodland garden planting.019",
-          "Layered woodland garden planting.021"
+          "Layered woodland planting.002",
+          "Layered woodland planting.005",
+          "Layered woodland planting.008",
+          "Layered woodland planting.012",
+          "Layered woodland planting.015",
+          "Layered woodland planting.018",
+          "Layered woodland planting.019",
+          "Layered woodland planting.021"
         ],
         "adopted_parent_dependencies": []
       },
       {
-        "id": "landscape/japanese-laceleaf-maple",
+        "id": "landscape/lemon-tree",
         "version": "v001",
         "direct_placements_or_material_assignments": 1,
         "examples": [
-          "Signature courtyard red maple"
+          "Courtyard lemon tree in native root soil"
         ],
         "adopted_parent_dependencies": []
       },
       {
         "id": "landscape/ornamental-grass-clump",
         "version": "v002",
-        "direct_placements_or_material_assignments": 65,
+        "direct_placements_or_material_assignments": 42,
         "examples": [
-          "Layered woodland garden planting.001",
-          "Layered woodland garden planting.004",
-          "Layered woodland garden planting.007",
-          "Layered woodland garden planting.010",
-          "Layered woodland garden planting.012",
-          "Layered woodland garden planting.015",
-          "Layered woodland garden planting.017",
-          "Layered woodland garden planting.023"
+          "Layered woodland planting.001",
+          "Layered woodland planting.004",
+          "Layered woodland planting.007",
+          "Layered woodland planting.010",
+          "Layered woodland planting.011",
+          "Layered woodland planting.014",
+          "Layered woodland planting.017",
+          "Layered woodland planting.023"
         ],
         "adopted_parent_dependencies": []
       },
       {
         "id": "landscape/sage-shrub",
         "version": "v002",
-        "direct_placements_or_material_assignments": 50,
+        "direct_placements_or_material_assignments": 43,
         "examples": [
-          "Layered woodland garden planting",
-          "Layered woodland garden planting.003",
-          "Layered woodland garden planting.006",
-          "Layered woodland garden planting.009",
-          "Layered woodland garden planting.011",
-          "Layered woodland garden planting.014",
-          "Layered woodland garden planting.020",
-          "Layered woodland garden planting.022"
+          "Courtyard understorey planting",
+          "Courtyard understorey planting.001",
+          "Courtyard understorey planting.002",
+          "Courtyard understorey planting.003",
+          "Layered woodland planting",
+          "Layered woodland planting.003",
+          "Layered woodland planting.006",
+          "Layered woodland planting.009"
         ],
         "adopted_parent_dependencies": []
+      },
+      {
+        "id": "materials/aged-brass",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 0,
+        "examples": [],
+        "adopted_parent_dependencies": [
+          "cabinetry/cream-inset-glazed-upper-36in"
+        ]
       },
       {
         "id": "materials/bronze-gray-standing-seam",
@@ -516,23 +680,23 @@
       {
         "id": "materials/charcoal-facade-panel",
         "version": "v001",
-        "direct_placements_or_material_assignments": 271,
+        "direct_placements_or_material_assignments": 300,
         "examples": [
+          "Crawlspace exterior insulated access hatch (material)",
+          "Crawl service pit closed ground-level cover (material)",
+          "Crawlspace drying equipment reservation (material)",
           "West side window mullion (material)",
           "West side window mullion.001 (material)",
           "West side window mullion.002 (material)",
           "West side window rail (material)",
-          "West side window rail.001 (material)",
-          "West side window mullion.003 (material)",
-          "West side window mullion.004 (material)",
-          "West side window mullion.005 (material)"
+          "West side window rail.001 (material)"
         ],
         "adopted_parent_dependencies": []
       },
       {
         "id": "materials/charcoal-standing-seam",
         "version": "v002",
-        "direct_placements_or_material_assignments": 210,
+        "direct_placements_or_material_assignments": 183,
         "examples": [
           "Continuous standing seam roof (material)",
           "Roof standing seam (material)",
@@ -548,16 +712,16 @@
       {
         "id": "materials/coastal-honed-limestone",
         "version": "v001",
-        "direct_placements_or_material_assignments": 23,
+        "direct_placements_or_material_assignments": 194,
         "examples": [
           "West wing floor (material)",
           "East wing floor (material)",
           "Front link floor (material)",
           "Rear link floor (material)",
-          "East cooking continuous stone (material)",
-          "Honed stone cooking backsplash (material)",
-          "Island preparation and social stone (material)",
-          "West primary double vanity stone (material)"
+          "West fitted double vanity (material)",
+          "East fitted double vanity (material)",
+          "Guest vanity stone (material)",
+          "Refrigerator landing surface (material)"
         ],
         "adopted_parent_dependencies": []
       },
@@ -567,18 +731,35 @@
         "direct_placements_or_material_assignments": 0,
         "examples": [],
         "adopted_parent_dependencies": [
+          "cabinetry/oak-drawer-base-2ft",
+          "cabinetry/oak-dressing-drawers-shelves-24in-18in-deep",
+          "cabinetry/oak-full-height-bookcase-2ft",
+          "cabinetry/oak-linen-cabinet-2ft",
+          "cabinetry/oak-open-double-hang-2ft",
+          "cabinetry/oak-open-long-hang-2ft",
+          "cabinetry/oak-shoe-tower-2ft",
+          "cabinetry/oak-ventilated-hamper-24in-18in-deep",
+          "cabinetry/oak-wardrobe-2ft",
+          "cabinetry/open-oak-closet-corner-24in",
           "furniture/linen-three-seat-sofa",
           "furniture/oak-dining-table-8ft",
-          "cabinetry/oak-drawer-base-2ft",
-          "cabinetry/oak-linen-cabinet-2ft",
           "furniture/oak-linen-king-bed",
           "furniture/oak-linen-queen-bed",
           "furniture/oak-open-nightstand",
+          "furniture/oak-outdoor-sectional-armless-36in",
+          "furniture/oak-outdoor-sectional-corner-36in",
           "furniture/oak-rounded-coffee-table",
-          "cabinetry/oak-shelving-2ft",
           "furniture/oak-upholstered-dining-chair",
-          "cabinetry/oak-wardrobe-2ft",
           "furniture/oak-writing-desk"
+        ]
+      },
+      {
+        "id": "materials/cream-cabinet-enamel",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 0,
+        "examples": [],
+        "adopted_parent_dependencies": [
+          "cabinetry/cream-inset-glazed-upper-36in"
         ]
       },
       {
@@ -594,23 +775,23 @@
       {
         "id": "materials/smoked-oak",
         "version": "v001",
-        "direct_placements_or_material_assignments": 21,
+        "direct_placements_or_material_assignments": 126,
         "examples": [
-          "West gallery partition open door (material)",
-          "West gallery partition recessed sliding leaf (material)",
-          "West gallery partition open door.001 (material)",
-          "East gallery partition open door (material)",
-          "East gallery partition recessed sliding leaf (material)",
-          "West bedroom services open door (material)",
-          "West bedroom services open door.001 (material)",
-          "East bedroom services open door (material)"
+          "West wing framed subfloor (material)",
+          "West wing floor joist concept (material)",
+          "West wing floor joist concept.001 (material)",
+          "West wing floor joist concept.002 (material)",
+          "West wing floor joist concept.003 (material)",
+          "West wing floor joist concept.004 (material)",
+          "West wing floor joist concept.005 (material)",
+          "West wing floor joist concept.006 (material)"
         ],
         "adopted_parent_dependencies": []
       },
       {
         "id": "materials/warm-limestone-plaster",
         "version": "v001",
-        "direct_placements_or_material_assignments": 96,
+        "direct_placements_or_material_assignments": 98,
         "examples": [
           "West side insulated wall (material)",
           "West side insulated wall.001 (material)",
@@ -626,7 +807,7 @@
       {
         "id": "materials/warm-vertical-cedar",
         "version": "v003",
-        "direct_placements_or_material_assignments": 1213,
+        "direct_placements_or_material_assignments": 1029,
         "examples": [
           "West side cedar board (material)",
           "West side cedar board.001 (material)",
@@ -647,7 +828,11 @@
         "adopted_parent_dependencies": [
           "furniture/coastal-outdoor-lounge-chair",
           "furniture/coastal-outdoor-sofa",
-          "furniture/woven-oatmeal-rug"
+          "furniture/oak-outdoor-sectional-armless-36in",
+          "furniture/oak-outdoor-sectional-corner-36in",
+          "furniture/woven-oatmeal-rug",
+          "openings/roller-79p2in-110p4in",
+          "openings/twin-gable-half-shade-144p6in"
         ]
       },
       {
@@ -661,9 +846,35 @@
         "adopted_parent_dependencies": []
       },
       {
+        "id": "openings/roller-79p2in-110p4in",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 2,
+        "examples": [
+          "Front lower blackout shade",
+          "Front lower blackout shade.001"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
+        "id": "openings/twin-gable-half-shade-144p6in",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 8,
+        "examples": [
+          "Front motorized gable shade",
+          "Front motorized gable shade.001",
+          "Rear motorized gable shade",
+          "Rear motorized gable shade.001",
+          "Front motorized gable shade.002",
+          "Front motorized gable shade.003",
+          "Rear motorized gable shade.002",
+          "Rear motorized gable shade.003"
+        ],
+        "adopted_parent_dependencies": []
+      },
+      {
         "id": "surfaces/honed-limestone-paver-4ft",
         "version": "v001",
-        "direct_placements_or_material_assignments": 104,
+        "direct_placements_or_material_assignments": 45,
         "examples": [
           "Shared rear terrace limestone paver",
           "Shared rear terrace limestone paver.001",
@@ -675,9 +886,17 @@
           "Shared rear terrace limestone paver.007"
         ],
         "adopted_parent_dependencies": []
+      },
+      {
+        "id": "surfaces/honed-limestone-wall-panel-4x2",
+        "version": "v001",
+        "direct_placements_or_material_assignments": 1,
+        "examples": [
+          "Pantry slab backsplash"
+        ],
+        "adopted_parent_dependencies": []
       }
     ]
   },
-  "model_sha256": "de8b42f5d457c2332b92658a116c562ca89da1e44168826c2c78be50ccd2fe89",
-  "command": "blender --factory-startup --background --python-exit-code 1 --python tools/common/verify_repository.py -- --homes eichler-twin-gables"
+  "model_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e"
 }

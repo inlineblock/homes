@@ -1,0 +1,96 @@
+{
+  "native_sha256": "927e63fe16cc3f4e050d60e35472e96b5a7a0c3cea7637ff2bbb50c3e083c7fb",
+  "native_file_open_checked": true,
+  "native_file_open_bounds_m": {
+    "closed": {
+      "min": [
+        -0.5871000289916992,
+        -0.30480000376701355,
+        -1.0667999982833862
+      ],
+      "max": [
+        0.5871000289916992,
+        0.30480000376701355,
+        1.0667999982833862
+      ]
+    },
+    "open": {
+      "min": [
+        -0.5871000289916992,
+        -0.30480000376701355,
+        -1.0667999982833862
+      ],
+      "max": [
+        0.5871000289916992,
+        0.30480000376701355,
+        1.0667999982833862
+      ]
+    }
+  },
+  "states": {
+    "closed": {
+      "fresh_link_checked": true,
+      "bounds_m": {
+        "min": [
+          -0.6096000075340271,
+          -0.35750001668930054,
+          0.0
+        ],
+        "max": [
+          0.6096000075340271,
+          0.3174999952316284,
+          2.1335999965667725
+        ]
+      },
+      "missing_dependencies": []
+    },
+    "open": {
+      "fresh_link_checked": true,
+      "bounds_m": {
+        "min": [
+          -0.8515595197677612,
+          -0.8536604046821594,
+          0.0
+        ],
+        "max": [
+          0.8515594005584717,
+          0.3174999952316284,
+          2.1335999965667725
+        ]
+      },
+      "missing_dependencies": []
+    }
+  },
+  "operating_sweep_bounds_m": {
+    "min": [
+      -0.8515595197677612,
+      -0.8902224898338318,
+      0.0
+    ],
+    "max": [
+      0.8515594005584717,
+      0.3174999952316284,
+      2.1335999965667725
+    ]
+  },
+  "sweep_sampling_degrees": 1,
+  "visual_review": {
+    "status": "Reviewed isolated asset previews",
+    "checks": [
+      "Closed furniture panel fronts and continuous grain are visible.",
+      "Open state exposes hollow body/cabinet cavities, shelves, bins and door leaves.",
+      "Matching upper has the same furniture depth and panel front; actual assembled preview inspected.",
+      "Native source holds reusable collections rather than a furnished scene. Fresh native open and separate linked states both verified."
+    ],
+    "limits": [
+      "Generic concept equipment and mechanisms; selected product not specified.",
+      "Isolated matched assembly does not prove home installation, ventilation, fixing, safe reach or door/bin removal."
+    ]
+  },
+  "preview_sha256": {
+    "preview.png": "6670c69b7090278f08e4db9b52c717182f2e2db6973022ef56f25dd5b1c35ccf",
+    "preview-assembly.png": "535d9461e4fb2a00b4a6d0c0db0e4a1b2ffa782ae6cf412213d10489ebeecf6e",
+    "preview-open.png": "6aef15ce8f96e3182286fb0ea3eb9f8eaffd0ff95115693dc2991428fc77e8c8"
+  },
+  "host_installation_checked": false
+}

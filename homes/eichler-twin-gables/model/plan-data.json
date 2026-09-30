@@ -1,185 +1,231 @@
 {
+  "wc_rooms": [
+    {
+      "name": "West toilet room",
+      "rect": [
+        7.25,
+        20.75,
+        10.75,
+        26.25
+      ],
+      "wall_rect": [
+        7,
+        20.5,
+        11,
+        26.5
+      ],
+      "door": {
+        "wall_name": "West WC side",
+        "offset": 0.25,
+        "width": 2.75,
+        "pocket_direction": 1
+      },
+      "clear_passage_ft": 2.5416666666666665
+    },
+    {
+      "name": "East toilet room",
+      "rect": [
+        53.25,
+        20.75,
+        56.75,
+        26.25
+      ],
+      "wall_rect": [
+        53.0,
+        20.5,
+        57.0,
+        26.5
+      ],
+      "door": {
+        "wall_name": "East WC side",
+        "offset": 0.25,
+        "width": 2.75,
+        "pocket_direction": 1
+      },
+      "clear_passage_ft": 2.5416666666666665
+    }
+  ],
   "units": "feet",
   "footprint": [
     0,
     0,
-    68.0,
-    60.0
+    64.0,
+    50.0
   ],
   "courtyard": [
-    24.0,
-    6.0,
-    44.0,
-    42.0
+    25.0,
+    7.0,
+    39.0,
+    27.0
   ],
   "rooms": [
     [
       "Primary suite west",
       [
-        0,
-        0,
-        20,
-        15
+        0.75,
+        0.75,
+        19.25,
+        13.75
       ],
       "vault"
     ],
     [
-      "West dressing",
+      "West ensuite",
       [
-        0,
-        15,
-        8,
-        28
+        0.75,
+        14.25,
+        10.75,
+        26.25
       ],
       10
     ],
     [
-      "West ensuite",
+      "West dressing",
       [
-        8,
-        15,
-        20,
-        28
+        11.25,
+        14.25,
+        19.25,
+        23.25
       ],
       10
     ],
     [
       "Primary suite east",
       [
-        48,
-        0,
-        68,
-        15
+        44.75,
+        0.75,
+        63.25,
+        13.75
       ],
       "vault"
     ],
     [
-      "East dressing",
+      "East ensuite",
       [
-        48,
-        15,
-        56,
-        28
+        53.25,
+        14.25,
+        63.25,
+        26.25
       ],
       10
     ],
     [
-      "East ensuite",
+      "East dressing",
       [
-        56,
-        15,
-        68,
-        28
+        44.75,
+        14.25,
+        52.75,
+        23.25
       ],
       10
     ],
     [
       "Office / guest",
       [
-        0,
-        28,
-        20,
-        42
+        7.25,
+        26.75,
+        19.25,
+        35.25
+      ],
+      10
+    ],
+    [
+      "Office closet / study alcove",
+      [
+        11.25,
+        23.75,
+        19.25,
+        26.25
       ],
       10
     ],
     [
       "Guest bath",
       [
-        13,
-        28,
-        20,
-        36
+        0.75,
+        26.75,
+        6.75,
+        35.25
       ],
       10
     ],
     [
       "Laundry",
       [
-        48,
-        28,
-        58,
-        42
+        44.75,
+        23.75,
+        50.25,
+        33.75
       ],
       10
     ],
     [
-      "Pantry",
+      "Butlers pantry",
       [
-        58,
-        32,
-        68,
-        42
-      ],
-      10
-    ],
-    [
-      "Mechanical",
-      [
-        58,
-        28,
-        68,
-        32
+        50.75,
+        26.75,
+        63.25,
+        35.75
       ],
       10
     ],
     [
       "West gallery",
       [
-        20,
-        0,
-        24,
-        42
+        19.75,
+        0.75,
+        24.75,
+        35.25
       ],
       10
     ],
     [
       "East gallery",
       [
-        44,
-        0,
-        48,
-        42
+        39.25,
+        0.75,
+        44.25,
+        35.25
       ],
       10
     ],
     [
       "Entry",
       [
-        24,
-        0,
-        44,
-        6
+        25.25,
+        0.75,
+        38.75,
+        6.75
       ],
       12
     ],
     [
       "Living",
       [
-        0,
-        42,
-        24,
-        60
+        0.75,
+        36.25,
+        25.0,
+        49.25
       ],
       "vault"
     ],
     [
       "Dining",
       [
-        24,
-        42,
-        44,
-        60
+        25.0,
+        27.5,
+        39.0,
+        49.25
       ],
       12
     ],
     [
       "Kitchen",
       [
-        44,
-        42,
-        68,
-        60
+        39.0,
+        36.25,
+        63.25,
+        49.25
       ],
       "vault"
     ]
@@ -188,39 +234,39 @@
     {
       "name": "West side",
       "a": [
-        0,
-        0
+        0.375,
+        0.375
       ],
       "b": [
-        0,
-        60
+        0.375,
+        49.625
       ],
       "openings": [
         {
-          "offset": 3,
-          "width": 9,
-          "sill": 3,
+          "offset": 2.625,
+          "width": 8.0,
+          "sill": 5,
           "head": 10,
           "type": "window"
         },
         {
-          "offset": 17,
-          "width": 9,
+          "offset": 15.625,
+          "width": 8.0,
           "sill": 8.5,
-          "head": 10,
+          "head": 9.75,
           "type": "window"
         },
         {
-          "offset": 30,
-          "width": 10,
-          "sill": 3,
-          "head": 10,
+          "offset": 27.625,
+          "width": 3.0,
+          "sill": 7.5,
+          "head": 9.5,
           "type": "window"
         },
         {
-          "offset": 44,
-          "width": 14,
-          "sill": 0.15,
+          "offset": 37.125,
+          "width": 11.5,
+          "sill": 0.2,
           "head": 10,
           "type": "window"
         }
@@ -229,45 +275,45 @@
     {
       "name": "East side",
       "a": [
-        68,
-        0
+        63.625,
+        0.375
       ],
       "b": [
-        68,
-        60
+        63.625,
+        49.625
       ],
       "openings": [
         {
-          "offset": 3,
-          "width": 9,
-          "sill": 3,
+          "offset": 2.625,
+          "width": 8.0,
+          "sill": 5,
           "head": 10,
           "type": "window"
         },
         {
-          "offset": 17,
-          "width": 9,
+          "offset": 15.625,
+          "width": 8.0,
           "sill": 8.5,
-          "head": 10,
+          "head": 9.75,
           "type": "window"
         },
         {
-          "offset": 34,
-          "width": 6,
+          "offset": 27.625,
+          "width": 5.0,
+          "sill": 8.5,
+          "head": 9.75,
+          "type": "window"
+        },
+        {
+          "offset": 37.875,
+          "width": 1.75,
           "sill": 7,
           "head": 10,
           "type": "window"
         },
         {
-          "offset": 44,
-          "width": 4,
-          "sill": 7,
-          "head": 10,
-          "type": "window"
-        },
-        {
-          "offset": 54,
-          "width": 4,
+          "offset": 45.125,
+          "width": 3.5,
           "sill": 7,
           "head": 10,
           "type": "window"
@@ -275,18 +321,18 @@
       ]
     },
     {
-      "name": "Front wing",
+      "name": "Front west",
       "a": [
-        0,
-        0
+        0.375,
+        0.375
       ],
       "b": [
-        24,
-        0
+        25.0,
+        0.375
       ],
       "openings": [
         {
-          "offset": 8.7,
+          "offset": 8.825,
           "width": 6.600000000000001,
           "sill": 0.2,
           "head": 9.4,
@@ -295,36 +341,18 @@
       ]
     },
     {
-      "name": "Rear gable garden slider",
+      "name": "Front east",
       "a": [
-        0.45,
-        60
+        39.0,
+        0.375
       ],
       "b": [
-        23.55,
-        60
+        63.625,
+        0.375
       ],
       "openings": [
         {
-          "offset": 0,
-          "width": 23.1,
-          "type": "sliding glazing"
-        }
-      ]
-    },
-    {
-      "name": "Front wing",
-      "a": [
-        44,
-        0
-      ],
-      "b": [
-        68,
-        0
-      ],
-      "openings": [
-        {
-          "offset": 8.7,
+          "offset": 9.2,
           "width": 6.600000000000001,
           "sill": 0.2,
           "head": 9.4,
@@ -333,56 +361,14 @@
       ]
     },
     {
-      "name": "Rear gable garden slider",
+      "name": "West gallery court slider",
       "a": [
-        44.45,
-        60
+        25.0,
+        7.0
       ],
       "b": [
-        67.55,
-        60
-      ],
-      "openings": [
-        {
-          "offset": 0,
-          "width": 23.099999999999994,
-          "type": "sliding glazing"
-        }
-      ]
-    },
-    {
-      "name": "Front entry",
-      "a": [
-        24,
-        0
-      ],
-      "b": [
-        32,
-        0
-      ],
-      "openings": []
-    },
-    {
-      "name": "Front entry",
-      "a": [
-        36,
-        0
-      ],
-      "b": [
-        44,
-        0
-      ],
-      "openings": []
-    },
-    {
-      "name": "Entry court reveal",
-      "a": [
-        24,
-        6
-      ],
-      "b": [
-        44,
-        6
+        25.0,
+        27.0
       ],
       "openings": [
         {
@@ -390,52 +376,553 @@
           "width": 20.0,
           "type": "sliding glazing"
         }
+      ],
+      "open_interval_ft": [
+        8.0,
+        12.0
       ]
     },
     {
-      "name": "West court glazing",
+      "name": "East gallery court slider",
       "a": [
-        24,
-        6
+        39.0,
+        7.0
       ],
       "b": [
-        24,
-        42
+        39.0,
+        27.0
       ],
       "openings": [
         {
           "offset": 0,
-          "width": 36,
-          "type": "fixed glazing"
+          "width": 20.0,
+          "type": "sliding glazing"
         }
+      ],
+      "open_interval_ft": [
+        4.0,
+        8.0
       ]
     },
     {
-      "name": "East court glazing",
+      "name": "Entry court reveal",
       "a": [
-        44,
-        6
+        25.0,
+        7.0
       ],
       "b": [
-        44,
-        42
+        39.0,
+        7.0
       ],
       "openings": [
         {
           "offset": 0,
-          "width": 36,
-          "type": "fixed glazing"
+          "width": 14.0,
+          "type": "sliding glazing"
+        }
+      ],
+      "open_interval_ft": [
+        7.0,
+        10.5
+      ]
+    },
+    {
+      "name": "Dining court opening",
+      "a": [
+        25.0,
+        27.0
+      ],
+      "b": [
+        39.0,
+        27.0
+      ],
+      "openings": [
+        {
+          "offset": 0,
+          "width": 14.0,
+          "type": "sliding glazing"
+        }
+      ],
+      "open_interval_ft": [
+        7.0,
+        10.5
+      ]
+    },
+    {
+      "name": "West rear garden slider",
+      "a": [
+        0.375,
+        49.625
+      ],
+      "b": [
+        25.0,
+        49.625
+      ],
+      "openings": [
+        {
+          "offset": 0,
+          "width": 24.625,
+          "type": "sliding glazing"
+        }
+      ],
+      "open_interval_ft": [
+        9.85,
+        14.774999999999999
+      ]
+    },
+    {
+      "name": "East rear garden slider",
+      "a": [
+        39.0,
+        49.625
+      ],
+      "b": [
+        63.625,
+        49.625
+      ],
+      "openings": [
+        {
+          "offset": 0,
+          "width": 24.625,
+          "type": "sliding glazing"
+        }
+      ],
+      "open_interval_ft": [
+        9.85,
+        14.774999999999999
+      ]
+    },
+    {
+      "name": "Dining rear garden slider",
+      "a": [
+        25.0,
+        49.625
+      ],
+      "b": [
+        39.0,
+        49.625
+      ],
+      "openings": [
+        {
+          "offset": 0,
+          "width": 14.0,
+          "type": "sliding glazing"
+        }
+      ],
+      "open_interval_ft": [
+        7.0,
+        10.5
+      ]
+    },
+    {
+      "name": "West gallery partition",
+      "a": [
+        19.5,
+        0.75
+      ],
+      "b": [
+        19.5,
+        35.5
+      ],
+      "openings": [
+        {
+          "id": "west-suite-entry",
+          "type": "door",
+          "hinge": "start",
+          "swing_sign": 1,
+          "angle_degrees": 90,
+          "offset": 6.0,
+          "width": 3.0,
+          "state": "open"
+        },
+        {
+          "id": "office-entry",
+          "type": "door",
+          "hinge": "start",
+          "swing_sign": 1,
+          "angle_degrees": 90,
+          "offset": 27.0,
+          "width": 3.0,
+          "state": "open"
         }
       ]
+    },
+    {
+      "name": "East gallery partition",
+      "a": [
+        44.5,
+        0.75
+      ],
+      "b": [
+        44.5,
+        35.5
+      ],
+      "openings": [
+        {
+          "id": "east-suite-entry",
+          "type": "door",
+          "hinge": "start",
+          "swing_sign": -1,
+          "angle_degrees": -90,
+          "offset": 6.0,
+          "width": 3.0,
+          "state": "open"
+        },
+        {
+          "id": "laundry-entry",
+          "type": "pocket",
+          "pocket_direction": 1,
+          "privacy": true,
+          "offset": 26.0,
+          "width": 3.0,
+          "state": "open",
+          "clear_passage_ft": 2.7916666666666665,
+          "parked_exposed_ft": 0.20833333333333334
+        }
+      ]
+    },
+    {
+      "name": "West bedroom services",
+      "a": [
+        0.75,
+        14
+      ],
+      "b": [
+        19.5,
+        14
+      ],
+      "openings": [
+        {
+          "id": "west-ensuite-entry",
+          "type": "pocket",
+          "pocket_direction": -1,
+          "privacy": true,
+          "offset": 4.5,
+          "width": 3.0,
+          "state": "open",
+          "clear_passage_ft": 2.7916666666666665,
+          "parked_exposed_ft": 0.20833333333333334
+        },
+        {
+          "id": "west-dressing-entry",
+          "type": "cased opening",
+          "offset": 13.5,
+          "width": 3.0,
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "name": "East bedroom services",
+      "a": [
+        44.5,
+        14
+      ],
+      "b": [
+        63.25,
+        14
+      ],
+      "openings": [
+        {
+          "id": "east-dressing-entry",
+          "type": "cased opening",
+          "offset": 2.5,
+          "width": 3.0,
+          "state": "open"
+        },
+        {
+          "id": "east-ensuite-entry",
+          "type": "pocket",
+          "pocket_direction": 1,
+          "privacy": true,
+          "offset": 11.25,
+          "width": 3.0,
+          "state": "open",
+          "clear_passage_ft": 2.7916666666666665,
+          "parked_exposed_ft": 0.20833333333333334
+        }
+      ]
+    },
+    {
+      "name": "West dressing bath",
+      "a": [
+        11,
+        14
+      ],
+      "b": [
+        11,
+        26.5
+      ],
+      "openings": []
+    },
+    {
+      "name": "East dressing bath",
+      "a": [
+        53,
+        14
+      ],
+      "b": [
+        53,
+        26
+      ],
+      "openings": []
+    },
+    {
+      "name": "West dressing office",
+      "a": [
+        11,
+        23.5
+      ],
+      "b": [
+        19.5,
+        23.5
+      ],
+      "openings": []
+    },
+    {
+      "name": "East dressing laundry",
+      "a": [
+        44.5,
+        23.5
+      ],
+      "b": [
+        53.0,
+        23.5
+      ],
+      "openings": []
+    },
+    {
+      "name": "East bath pantry",
+      "a": [
+        53.0,
+        26.5
+      ],
+      "b": [
+        63.25,
+        26.5
+      ],
+      "openings": []
+    },
+    {
+      "name": "West bath office",
+      "a": [
+        0.75,
+        26.5
+      ],
+      "b": [
+        11,
+        26.5
+      ],
+      "openings": []
+    },
+    {
+      "name": "Guest bathroom partition",
+      "a": [
+        7,
+        26.5
+      ],
+      "b": [
+        7,
+        35.5
+      ],
+      "openings": [
+        {
+          "id": "guest-bath-entry",
+          "type": "pocket",
+          "pocket_direction": -1,
+          "privacy": true,
+          "offset": 5.75,
+          "width": 3.0,
+          "state": "open",
+          "clear_passage_ft": 2.7916666666666665,
+          "parked_exposed_ft": 0.20833333333333334
+        }
+      ]
+    },
+    {
+      "name": "Office living",
+      "a": [
+        0.75,
+        35.5
+      ],
+      "b": [
+        19.5,
+        35.5
+      ],
+      "openings": []
+    },
+    {
+      "name": "Laundry pantry",
+      "a": [
+        50.5,
+        26.5
+      ],
+      "b": [
+        50.5,
+        34.0
+      ],
+      "openings": []
+    },
+    {
+      "name": "Laundry bookcase backing",
+      "a": [
+        44.5,
+        33.9166667
+      ],
+      "b": [
+        50.5,
+        33.9166667
+      ],
+      "openings": []
+    },
+    {
+      "name": "Pantry bookcase backing",
+      "a": [
+        50.5,
+        34.0
+      ],
+      "b": [
+        55.5,
+        34.0
+      ],
+      "openings": []
+    },
+    {
+      "name": "Pantry recess side",
+      "a": [
+        55.5,
+        34.0
+      ],
+      "b": [
+        55.5,
+        36.0
+      ],
+      "openings": []
+    },
+    {
+      "name": "Pantry kitchen",
+      "a": [
+        55.5,
+        36.0
+      ],
+      "b": [
+        63.25,
+        36.0
+      ],
+      "openings": [
+        {
+          "id": "pantry-entry",
+          "type": "cased opening",
+          "offset": 3.5,
+          "width": 3.0,
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "name": "West WC front",
+      "a": [
+        7,
+        20.5
+      ],
+      "b": [
+        11,
+        20.5
+      ],
+      "openings": []
+    },
+    {
+      "name": "West WC side",
+      "a": [
+        7,
+        20.5
+      ],
+      "b": [
+        7,
+        26.5
+      ],
+      "openings": [
+        {
+          "id": "west-wc-entry",
+          "type": "pocket",
+          "pocket_direction": 1,
+          "privacy": true,
+          "offset": 0.25,
+          "width": 2.75,
+          "state": "open",
+          "clear_passage_ft": 2.5416666666666665,
+          "parked_exposed_ft": 0.20833333333333334
+        }
+      ]
+    },
+    {
+      "name": "East WC front",
+      "a": [
+        53.0,
+        20.5
+      ],
+      "b": [
+        57.0,
+        20.5
+      ],
+      "openings": []
+    },
+    {
+      "name": "East WC side",
+      "a": [
+        57.0,
+        20.5
+      ],
+      "b": [
+        57.0,
+        26.5
+      ],
+      "openings": [
+        {
+          "id": "east-wc-entry",
+          "type": "pocket",
+          "pocket_direction": 1,
+          "privacy": true,
+          "offset": 0.25,
+          "width": 2.75,
+          "state": "open",
+          "clear_passage_ft": 2.5416666666666665,
+          "parked_exposed_ft": 0.20833333333333334
+        }
+      ]
+    },
+    {
+      "name": "Front entry",
+      "a": [
+        25.0,
+        0.375
+      ],
+      "b": [
+        30.0,
+        0.375
+      ],
+      "openings": []
+    },
+    {
+      "name": "Front entry",
+      "a": [
+        34.0,
+        0.375
+      ],
+      "b": [
+        39.0,
+        0.375
+      ],
+      "openings": []
     },
     {
       "name": "Opaque entry pivot door",
       "a": [
-        32,
+        30.0,
         0
       ],
       "b": [
-        36,
+        34.0,
         0
       ],
       "openings": [
@@ -446,1001 +933,320 @@
           "state": "closed"
         }
       ]
-    },
-    {
-      "name": "Dining court opening",
-      "a": [
-        24,
-        42
-      ],
-      "b": [
-        44,
-        42
-      ],
-      "openings": [
-        {
-          "offset": 0,
-          "width": 20.0,
-          "type": "sliding glazing"
-        }
-      ]
-    },
-    {
-      "name": "Dining garden opening",
-      "a": [
-        24,
-        60
-      ],
-      "b": [
-        44,
-        60
-      ],
-      "openings": [
-        {
-          "offset": 0,
-          "width": 20.0,
-          "type": "sliding glazing"
-        }
-      ]
-    },
-    {
-      "name": "West gallery partition",
-      "a": [
-        19.75,
-        0.25
-      ],
-      "b": [
-        19.75,
-        42
-      ],
-      "openings": [
-        {
-          "offset": 7.75,
-          "width": 3,
-          "type": "door",
-          "angle_degrees": 55
-        },
-        {
-          "offset": 29.75,
-          "width": 3,
-          "type": "pocket",
-          "angle_degrees": 55
-        },
-        {
-          "offset": 37.75,
-          "width": 3,
-          "type": "door",
-          "angle_degrees": 55
-        }
-      ]
-    },
-    {
-      "name": "East gallery partition",
-      "a": [
-        48.25,
-        0.25
-      ],
-      "b": [
-        48.25,
-        42
-      ],
-      "openings": [
-        {
-          "offset": 7.75,
-          "width": 3,
-          "type": "door",
-          "angle_degrees": -55
-        },
-        {
-          "offset": 33.75,
-          "width": 3,
-          "type": "pocket",
-          "angle_degrees": -55
-        }
-      ]
-    },
-    {
-      "name": "West bedroom services",
-      "a": [
-        0,
-        15
-      ],
-      "b": [
-        19.75,
-        15
-      ],
-      "openings": [
-        {
-          "offset": 2.5,
-          "width": 3,
-          "type": "door",
-          "angle_degrees": 55
-        },
-        {
-          "offset": 10.5,
-          "width": 3,
-          "type": "door",
-          "angle_degrees": 55
-        }
-      ]
-    },
-    {
-      "name": "East bedroom services",
-      "a": [
-        48.25,
-        15
-      ],
-      "b": [
-        68,
-        15
-      ],
-      "openings": [
-        {
-          "offset": 2.6,
-          "width": 3,
-          "type": "door",
-          "angle_degrees": 55
-        },
-        {
-          "offset": 10.25,
-          "width": 3,
-          "type": "door",
-          "angle_degrees": 55
-        }
-      ]
-    },
-    {
-      "name": "West dressing bath",
-      "a": [
-        8,
-        15
-      ],
-      "b": [
-        8,
-        28
-      ],
-      "openings": []
-    },
-    {
-      "name": "East dressing bath",
-      "a": [
-        56,
-        15
-      ],
-      "b": [
-        56,
-        28
-      ],
-      "openings": []
-    },
-    {
-      "name": "West suite office",
-      "a": [
-        0,
-        28
-      ],
-      "b": [
-        19.75,
-        28
-      ],
-      "openings": []
-    },
-    {
-      "name": "East suite utility",
-      "a": [
-        48.25,
-        28
-      ],
-      "b": [
-        68,
-        28
-      ],
-      "openings": []
-    },
-    {
-      "name": "Office guestbath west",
-      "a": [
-        13,
-        28
-      ],
-      "b": [
-        13,
-        36
-      ],
-      "openings": []
-    },
-    {
-      "name": "Office guestbath north",
-      "a": [
-        13,
-        36
-      ],
-      "b": [
-        19.75,
-        36
-      ],
-      "openings": []
-    },
-    {
-      "name": "Office living",
-      "a": [
-        0,
-        42
-      ],
-      "b": [
-        19.75,
-        42
-      ],
-      "openings": []
-    },
-    {
-      "name": "Laundry pantry",
-      "a": [
-        58,
-        28
-      ],
-      "b": [
-        58,
-        42
-      ],
-      "openings": [
-        {
-          "offset": 0.5,
-          "width": 3,
-          "type": "door",
-          "angle_degrees": 55
-        }
-      ]
-    },
-    {
-      "name": "Pantry mechanical access",
-      "a": [
-        58,
-        32
-      ],
-      "b": [
-        68,
-        32
-      ],
-      "openings": [
-        {
-          "offset": 1,
-          "width": 8,
-          "type": "removable panels",
-          "angle_degrees": 55
-        }
-      ]
-    },
-    {
-      "name": "Pantry kitchen",
-      "a": [
-        48.25,
-        42
-      ],
-      "b": [
-        68,
-        42
-      ],
-      "openings": [
-        {
-          "offset": 14.35,
-          "width": 3,
-          "type": "door",
-          "angle_degrees": -55
-        }
-      ]
-    },
-    {
-      "name": "Ensuite enclosed WC front",
-      "a": [
-        8,
-        21.5
-      ],
-      "b": [
-        12.4,
-        21.5
-      ],
-      "openings": []
-    },
-    {
-      "name": "Ensuite WC pocket",
-      "a": [
-        12.4,
-        21.5
-      ],
-      "b": [
-        12.4,
-        27.875
-      ],
-      "openings": [
-        {
-          "offset": 0.5,
-          "width": 3,
-          "type": "pocket",
-          "angle_degrees": 55
-        }
-      ]
-    },
-    {
-      "name": "Ensuite enclosed WC front",
-      "a": [
-        56,
-        21.5
-      ],
-      "b": [
-        60.4,
-        21.5
-      ],
-      "openings": []
-    },
-    {
-      "name": "Ensuite WC pocket",
-      "a": [
-        60.4,
-        21.5
-      ],
-      "b": [
-        60.4,
-        27.875
-      ],
-      "openings": [
-        {
-          "offset": 0.5,
-          "width": 3,
-          "type": "pocket",
-          "angle_degrees": 55
-        }
-      ]
     }
   ],
   "furnishings": [
-    {
-      "name": "Wide integrated refrigerator freezer",
-      "kind": "appliances",
-      "asset": "appliances/smoked-oak-panel-ready-fridge-48in",
-      "footprint": [
-        [
-          64.962,
-          46.35
-        ],
-        [
-          64.962,
-          42.35
-        ],
-        [
-          67.6,
-          42.35
-        ],
-        [
-          67.6,
-          46.35
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Cooking landing drawers south",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-drawer-base-2ft",
-      "footprint": [
-        [
-          65.5458,
-          48.65
-        ],
-        [
-          65.5458,
-          46.65
-        ],
-        [
-          67.65,
-          46.65
-        ],
-        [
-          67.65,
-          48.65
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Cooking oven base cabinet",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-oven-base-36in",
-      "footprint": [
-        [
-          65.65,
-          51.65
-        ],
-        [
-          65.65,
-          48.65
-        ],
-        [
-          67.65,
-          48.65
-        ],
-        [
-          67.65,
-          51.65
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Built-in cooking oven",
-      "kind": "appliances",
-      "asset": "appliances/built-in-oven-30in",
-      "footprint": [
-        [
-          65.444,
-          51.4
-        ],
-        [
-          65.444,
-          48.9
-        ],
-        [
-          67.65,
-          48.9
-        ],
-        [
-          67.65,
-          51.4
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Cooking wall storage drawers",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-drawer-base-2ft",
-      "footprint": [
-        [
-          65.5458,
-          53.65
-        ],
-        [
-          65.5458,
-          51.65
-        ],
-        [
-          67.65,
-          51.65
-        ],
-        [
-          67.65,
-          53.65
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Cooking wall storage drawers.001",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-drawer-base-2ft",
-      "footprint": [
-        [
-          65.5458,
-          55.65
-        ],
-        [
-          65.5458,
-          53.65
-        ],
-        [
-          67.65,
-          53.65
-        ],
-        [
-          67.65,
-          55.65
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Cooking wall storage drawers.002",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-drawer-base-2ft",
-      "footprint": [
-        [
-          65.5458,
-          57.65
-        ],
-        [
-          65.5458,
-          55.65
-        ],
-        [
-          67.65,
-          55.65
-        ],
-        [
-          67.65,
-          57.65
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Induction stove36inch",
-      "kind": "appliances",
-      "asset": "appliances/induction-cooktop-36in",
-      "footprint": [
-        [
-          65.775,
-          51.65
-        ],
-        [
-          65.775,
-          48.65
-        ],
-        [
-          67.525,
-          48.65
-        ],
-        [
-          67.525,
-          51.65
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Island sink cabinet",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-sink-base-36in",
-      "footprint": [
-        [
-          60.8042,
-          49.8
-        ],
-        [
-          60.8042,
-          52.8
-        ],
-        [
-          58.7,
-          52.8
-        ],
-        [
-          58.7,
-          49.8
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "Island dishwasher",
-      "kind": "appliances",
-      "asset": "appliances/smoked-oak-panel-ready-dishwasher-24in",
-      "footprint": [
-        [
-          60.887,
-          47.8125
-        ],
-        [
-          60.887,
-          49.7875
-        ],
-        [
-          58.7,
-          49.7875
-        ],
-        [
-          58.7,
-          47.8125
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "Island waste recycling",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-waste-pullout-18in",
-      "footprint": [
-        [
-          60.8042,
-          46.3
-        ],
-        [
-          60.8042,
-          47.8
-        ],
-        [
-          58.7,
-          47.8
-        ],
-        [
-          58.7,
-          46.3
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "Island deep drawers",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-drawer-base-2ft",
-      "footprint": [
-        [
-          60.8042,
-          52.8
-        ],
-        [
-          60.8042,
-          54.8
-        ],
-        [
-          58.7,
-          54.8
-        ],
-        [
-          58.7,
-          52.8
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "Island sink and mixer",
-      "kind": "fixtures",
-      "asset": "fixtures/kitchen-sink-mixer-650",
-      "footprint": [
-        [
-          60.5366,
-          50.1271
-        ],
-        [
-          60.5366,
-          52.4729
-        ],
-        [
-          58.597,
-          52.4729
-        ],
-        [
-          58.597,
-          50.1271
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "Island walnut counter seat",
-      "kind": "furniture",
-      "asset": "furniture/walnut-counter-stool",
-      "footprint": [
-        [
-          55.1,
-          48.1
-        ],
-        [
-          55.1,
-          46.6
-        ],
-        [
-          56.6,
-          46.6
-        ],
-        [
-          56.6,
-          48.1
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Island walnut counter seat.001",
-      "kind": "furniture",
-      "asset": "furniture/walnut-counter-stool",
-      "footprint": [
-        [
-          55.1,
-          51.15
-        ],
-        [
-          55.1,
-          49.65
-        ],
-        [
-          56.6,
-          49.65
-        ],
-        [
-          56.6,
-          51.15
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Island walnut counter seat.002",
-      "kind": "furniture",
-      "asset": "furniture/walnut-counter-stool",
-      "footprint": [
-        [
-          55.1,
-          54.2
-        ],
-        [
-          55.1,
-          52.7
-        ],
-        [
-          56.6,
-          52.7
-        ],
-        [
-          56.6,
-          54.2
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Pantry west food shelf",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-pantry-shelf-2ft",
-      "footprint": [
-        [
-          59.25,
-          33.5
-        ],
-        [
-          59.25,
-          35.5
-        ],
-        [
-          58.25,
-          35.5
-        ],
-        [
-          58.25,
-          33.5
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "Pantry east food shelf",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-pantry-shelf-2ft",
-      "footprint": [
-        [
-          66.75,
-          35.5
-        ],
-        [
-          66.75,
-          33.5
-        ],
-        [
-          67.75,
-          33.5
-        ],
-        [
-          67.75,
-          35.5
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Pantry west food shelf.001",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-pantry-shelf-2ft",
-      "footprint": [
-        [
-          59.25,
-          35.5
-        ],
-        [
-          59.25,
-          37.5
-        ],
-        [
-          58.25,
-          37.5
-        ],
-        [
-          58.25,
-          35.5
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "Pantry east food shelf.001",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-pantry-shelf-2ft",
-      "footprint": [
-        [
-          66.75,
-          37.5
-        ],
-        [
-          66.75,
-          35.5
-        ],
-        [
-          67.75,
-          35.5
-        ],
-        [
-          67.75,
-          37.5
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Pantry west food shelf.002",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-pantry-shelf-2ft",
-      "footprint": [
-        [
-          59.25,
-          37.5
-        ],
-        [
-          59.25,
-          39.5
-        ],
-        [
-          58.25,
-          39.5
-        ],
-        [
-          58.25,
-          37.5
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "Pantry east food shelf.002",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-pantry-shelf-2ft",
-      "footprint": [
-        [
-          66.75,
-          39.5
-        ],
-        [
-          66.75,
-          37.5
-        ],
-        [
-          67.75,
-          37.5
-        ],
-        [
-          67.75,
-          39.5
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Pantry west food shelf.003",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-pantry-shelf-2ft",
-      "footprint": [
-        [
-          59.25,
-          39.5
-        ],
-        [
-          59.25,
-          41.5
-        ],
-        [
-          58.25,
-          41.5
-        ],
-        [
-          58.25,
-          39.5
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "Pantry east food shelf.003",
-      "kind": "cabinetry",
-      "asset": "cabinetry/smoked-oak-pantry-shelf-2ft",
-      "footprint": [
-        [
-          66.75,
-          41.5
-        ],
-        [
-          66.75,
-          39.5
-        ],
-        [
-          67.75,
-          39.5
-        ],
-        [
-          67.75,
-          41.5
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
     {
       "name": "West primary king bed",
       "kind": "furniture",
       "asset": "furniture/oak-linen-king-bed",
       "footprint": [
         [
-          4.32,
-          10.8917
+          0.916,
+          10.4917
         ],
         [
-          4.32,
-          3.9083
+          0.916,
+          3.5083
         ],
         [
-          11.65,
-          3.9083
+          8.246,
+          3.5083
         ],
         [
-          11.65,
-          10.8917
+          8.246,
+          10.4917
         ]
       ],
       "rotation": -1.5707963705062866
     },
     {
-      "name": "West primary nightstand",
+      "name": "West primary bedside table",
       "kind": "furniture",
       "asset": "furniture/oak-open-nightstand",
       "footprint": [
         [
-          4.5,
-          3.75
+          0.92,
+          3.3
         ],
         [
-          4.5,
-          2.05
+          0.92,
+          1.6
         ],
         [
-          6.1,
-          2.05
+          2.52,
+          1.6
         ],
         [
-          6.1,
-          3.75
+          2.52,
+          3.3
         ]
       ],
       "rotation": -1.5707963705062866
     },
     {
-      "name": "West primary nightstand.001",
+      "name": "West primary bedside table.001",
       "kind": "furniture",
       "asset": "furniture/oak-open-nightstand",
       "footprint": [
         [
-          4.5,
-          12.75
+          0.92,
+          12.4
         ],
         [
-          4.5,
-          11.05
+          0.92,
+          10.7
         ],
         [
-          6.1,
-          11.05
+          2.52,
+          10.7
         ],
         [
-          6.1,
-          12.75
+          2.52,
+          12.4
         ]
       ],
       "rotation": -1.5707963705062866
+    },
+    {
+      "name": "West WIC hanging 16.25",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-open-long-hang-2ft",
+      "footprint": [
+        [
+          13.25,
+          15.25
+        ],
+        [
+          13.25,
+          17.25
+        ],
+        [
+          11.25,
+          17.25
+        ],
+        [
+          11.25,
+          15.25
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "West WIC hanging 18.25",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-open-double-hang-2ft",
+      "footprint": [
+        [
+          13.25,
+          17.25
+        ],
+        [
+          13.25,
+          19.25
+        ],
+        [
+          11.25,
+          19.25
+        ],
+        [
+          11.25,
+          17.25
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "West WIC hanging 20.25",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-open-double-hang-2ft",
+      "footprint": [
+        [
+          13.25,
+          19.25
+        ],
+        [
+          13.25,
+          21.25
+        ],
+        [
+          11.25,
+          21.25
+        ],
+        [
+          11.25,
+          19.25
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "West WIC mixed storage 16.25",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-dressing-drawers-shelves-24in-18in-deep",
+      "footprint": [
+        [
+          17.6076,
+          17.25
+        ],
+        [
+          17.6076,
+          15.25
+        ],
+        [
+          19.25,
+          15.25
+        ],
+        [
+          19.25,
+          17.25
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "West WIC mixed storage 18.25",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-shoe-tower-2ft",
+      "footprint": [
+        [
+          17.9167,
+          19.25
+        ],
+        [
+          17.9167,
+          17.25
+        ],
+        [
+          19.25,
+          17.25
+        ],
+        [
+          19.25,
+          19.25
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "West WIC mixed storage 20.25",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-ventilated-hamper-24in-18in-deep",
+      "footprint": [
+        [
+          17.6076,
+          21.25
+        ],
+        [
+          17.6076,
+          19.25
+        ],
+        [
+          19.25,
+          19.25
+        ],
+        [
+          19.25,
+          21.25
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "West WIC reachable corner 11.25",
+      "kind": "cabinetry",
+      "asset": "cabinetry/open-oak-closet-corner-24in",
+      "footprint": [
+        [
+          11.25,
+          21.25
+        ],
+        [
+          13.25,
+          21.25
+        ],
+        [
+          13.25,
+          23.25
+        ],
+        [
+          11.25,
+          23.25
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "West WIC reachable corner 19.25",
+      "kind": "cabinetry",
+      "asset": "cabinetry/open-oak-closet-corner-24in",
+      "footprint": [
+        [
+          17.25,
+          23.25
+        ],
+        [
+          17.25,
+          21.25
+        ],
+        [
+          19.25,
+          21.25
+        ],
+        [
+          19.25,
+          23.25
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "West WIC back-wall drawers",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-dressing-drawers-shelves-24in-18in-deep",
+      "footprint": [
+        [
+          13.25,
+          21.6076
+        ],
+        [
+          15.25,
+          21.6076
+        ],
+        [
+          15.25,
+          23.25
+        ],
+        [
+          13.25,
+          23.25
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "West WIC full length mirror",
+      "kind": "fixtures",
+      "asset": "fixtures/full-length-bronze-mirror-24x72",
+      "footprint": [
+        [
+          15.25,
+          23.0916
+        ],
+        [
+          17.25,
+          23.0916
+        ],
+        [
+          17.25,
+          23.19
+        ],
+        [
+          15.25,
+          23.19
+        ]
+      ],
+      "rotation": 0.0
     },
     {
       "name": "East primary king bed",
@@ -1448,551 +1254,311 @@
       "asset": "furniture/oak-linen-king-bed",
       "footprint": [
         [
-          63.68,
-          3.9083
+          63.084,
+          3.5083
         ],
         [
-          63.68,
-          10.8917
+          63.084,
+          10.4917
         ],
         [
-          56.35,
-          10.8917
+          55.754,
+          10.4917
         ],
         [
-          56.35,
-          3.9083
+          55.754,
+          3.5083
         ]
       ],
       "rotation": 1.5707963705062866
     },
     {
-      "name": "East primary nightstand",
+      "name": "East primary bedside table",
       "kind": "furniture",
       "asset": "furniture/oak-open-nightstand",
       "footprint": [
         [
-          63.5,
-          2.05
+          63.08,
+          1.6
         ],
         [
-          63.5,
-          3.75
+          63.08,
+          3.3
         ],
         [
-          61.9,
-          3.75
+          61.48,
+          3.3
         ],
         [
-          61.9,
-          2.05
+          61.48,
+          1.6
         ]
       ],
       "rotation": 1.5707963705062866
     },
     {
-      "name": "East primary nightstand.001",
+      "name": "East primary bedside table.001",
       "kind": "furniture",
       "asset": "furniture/oak-open-nightstand",
       "footprint": [
         [
-          63.5,
-          11.05
+          63.08,
+          10.7
         ],
         [
-          63.5,
-          12.75
+          63.08,
+          12.4
         ],
         [
-          61.9,
-          12.75
+          61.48,
+          12.4
         ],
         [
-          61.9,
-          11.05
+          61.48,
+          10.7
         ]
       ],
       "rotation": 1.5707963705062866
     },
     {
-      "name": "West WIC west hanging bay",
+      "name": "East WIC hanging 16.25",
       "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
+      "asset": "cabinetry/oak-open-long-hang-2ft",
       "footprint": [
         [
-          2.394,
-          16.5
+          50.75,
+          17.25
         ],
         [
-          2.394,
-          18.5
+          50.75,
+          15.25
         ],
         [
-          0.3,
-          18.5
+          52.75,
+          15.25
         ],
         [
-          0.3,
-          16.5
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "West WIC east hanging bay",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
-      "footprint": [
-        [
-          5.756,
-          18.5
-        ],
-        [
-          5.756,
-          16.5
-        ],
-        [
-          7.85,
-          16.5
-        ],
-        [
-          7.85,
-          18.5
+          52.75,
+          17.25
         ]
       ],
       "rotation": -1.5707963705062866
     },
     {
-      "name": "West WIC west hanging bay.001",
+      "name": "East WIC hanging 18.25",
       "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
+      "asset": "cabinetry/oak-open-double-hang-2ft",
       "footprint": [
         [
-          2.394,
-          18.5
+          50.75,
+          19.25
         ],
         [
-          2.394,
-          20.5
+          50.75,
+          17.25
         ],
         [
-          0.3,
-          20.5
+          52.75,
+          17.25
         ],
         [
-          0.3,
-          18.5
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "West WIC east hanging bay.001",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
-      "footprint": [
-        [
-          5.756,
-          20.5
-        ],
-        [
-          5.756,
-          18.5
-        ],
-        [
-          7.85,
-          18.5
-        ],
-        [
-          7.85,
-          20.5
+          52.75,
+          19.25
         ]
       ],
       "rotation": -1.5707963705062866
     },
     {
-      "name": "West WIC west hanging bay.002",
+      "name": "East WIC hanging 20.25",
       "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
+      "asset": "cabinetry/oak-open-double-hang-2ft",
       "footprint": [
         [
-          2.394,
-          20.5
+          50.75,
+          21.25
         ],
         [
-          2.394,
-          22.5
+          50.75,
+          19.25
         ],
         [
-          0.3,
-          22.5
+          52.75,
+          19.25
         ],
         [
-          0.3,
-          20.5
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "West WIC east hanging bay.002",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
-      "footprint": [
-        [
-          5.756,
-          22.5
-        ],
-        [
-          5.756,
-          20.5
-        ],
-        [
-          7.85,
-          20.5
-        ],
-        [
-          7.85,
-          22.5
+          52.75,
+          21.25
         ]
       ],
       "rotation": -1.5707963705062866
     },
     {
-      "name": "West WIC west hanging bay.003",
+      "name": "East WIC mixed storage 16.25",
       "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
+      "asset": "cabinetry/oak-dressing-drawers-shelves-24in-18in-deep",
       "footprint": [
         [
-          2.394,
-          22.5
+          46.3924,
+          15.25
         ],
         [
-          2.394,
-          24.5
+          46.3924,
+          17.25
         ],
         [
-          0.3,
-          24.5
+          44.75,
+          17.25
         ],
         [
-          0.3,
-          22.5
+          44.75,
+          15.25
         ]
       ],
       "rotation": 1.5707963705062866
     },
     {
-      "name": "West WIC east hanging bay.003",
+      "name": "East WIC mixed storage 18.25",
       "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
+      "asset": "cabinetry/oak-shoe-tower-2ft",
       "footprint": [
         [
-          5.756,
-          24.5
+          46.0833,
+          17.25
         ],
         [
-          5.756,
-          22.5
+          46.0833,
+          19.25
         ],
         [
-          7.85,
-          22.5
+          44.75,
+          19.25
         ],
         [
-          7.85,
-          24.5
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "West WIC west hanging bay.004",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
-      "footprint": [
-        [
-          2.394,
-          24.5
-        ],
-        [
-          2.394,
-          26.5
-        ],
-        [
-          0.3,
-          26.5
-        ],
-        [
-          0.3,
-          24.5
+          44.75,
+          17.25
         ]
       ],
       "rotation": 1.5707963705062866
     },
     {
-      "name": "West WIC east hanging bay.004",
+      "name": "East WIC mixed storage 20.25",
       "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
+      "asset": "cabinetry/oak-ventilated-hamper-24in-18in-deep",
       "footprint": [
         [
-          5.756,
-          26.5
+          46.3924,
+          19.25
         ],
         [
-          5.756,
-          24.5
+          46.3924,
+          21.25
         ],
         [
-          7.85,
-          24.5
+          44.75,
+          21.25
         ],
         [
-          7.85,
-          26.5
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "East WIC west hanging bay",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
-      "footprint": [
-        [
-          50.544,
-          16.5
-        ],
-        [
-          50.544,
-          18.5
-        ],
-        [
-          48.45,
-          18.5
-        ],
-        [
-          48.45,
-          16.5
+          44.75,
+          19.25
         ]
       ],
       "rotation": 1.5707963705062866
     },
     {
-      "name": "East WIC east hanging bay",
+      "name": "East WIC reachable corner 11.25",
       "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
+      "asset": "cabinetry/open-oak-closet-corner-24in",
       "footprint": [
         [
-          53.756,
-          18.5
+          50.75,
+          23.25
         ],
         [
-          53.756,
-          16.5
+          50.75,
+          21.25
         ],
         [
-          55.85,
-          16.5
+          52.75,
+          21.25
         ],
         [
-          55.85,
-          18.5
+          52.75,
+          23.25
         ]
       ],
       "rotation": -1.5707963705062866
     },
     {
-      "name": "East WIC west hanging bay.001",
+      "name": "East WIC reachable corner 19.25",
       "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
+      "asset": "cabinetry/open-oak-closet-corner-24in",
       "footprint": [
         [
-          50.544,
-          18.5
+          44.75,
+          21.25
         ],
         [
-          50.544,
-          20.5
+          46.75,
+          21.25
         ],
         [
-          48.45,
-          20.5
+          46.75,
+          23.25
         ],
         [
-          48.45,
-          18.5
+          44.75,
+          23.25
         ]
       ],
-      "rotation": 1.5707963705062866
+      "rotation": 0.0
     },
     {
-      "name": "East WIC east hanging bay.001",
+      "name": "East WIC back-wall drawers",
       "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
+      "asset": "cabinetry/oak-dressing-drawers-shelves-24in-18in-deep",
       "footprint": [
         [
-          53.756,
-          20.5
+          48.75,
+          21.6076
         ],
         [
-          53.756,
-          18.5
+          50.75,
+          21.6076
         ],
         [
-          55.85,
-          18.5
+          50.75,
+          23.25
         ],
         [
-          55.85,
-          20.5
+          48.75,
+          23.25
         ]
       ],
-      "rotation": -1.5707963705062866
+      "rotation": 0.0
     },
     {
-      "name": "East WIC west hanging bay.002",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
+      "name": "East WIC full length mirror",
+      "kind": "fixtures",
+      "asset": "fixtures/full-length-bronze-mirror-24x72",
       "footprint": [
         [
-          50.544,
-          20.5
+          46.75,
+          23.0916
         ],
         [
-          50.544,
-          22.5
+          48.75,
+          23.0916
         ],
         [
-          48.45,
-          22.5
+          48.75,
+          23.19
         ],
         [
-          48.45,
-          20.5
+          46.75,
+          23.19
         ]
       ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "East WIC east hanging bay.002",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
-      "footprint": [
-        [
-          53.756,
-          22.5
-        ],
-        [
-          53.756,
-          20.5
-        ],
-        [
-          55.85,
-          20.5
-        ],
-        [
-          55.85,
-          22.5
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "East WIC west hanging bay.003",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
-      "footprint": [
-        [
-          50.544,
-          22.5
-        ],
-        [
-          50.544,
-          24.5
-        ],
-        [
-          48.45,
-          24.5
-        ],
-        [
-          48.45,
-          22.5
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "East WIC east hanging bay.003",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
-      "footprint": [
-        [
-          53.756,
-          24.5
-        ],
-        [
-          53.756,
-          22.5
-        ],
-        [
-          55.85,
-          22.5
-        ],
-        [
-          55.85,
-          24.5
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "East WIC west hanging bay.004",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
-      "footprint": [
-        [
-          50.544,
-          24.5
-        ],
-        [
-          50.544,
-          26.5
-        ],
-        [
-          48.45,
-          26.5
-        ],
-        [
-          48.45,
-          24.5
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "East WIC east hanging bay.004",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
-      "footprint": [
-        [
-          53.756,
-          26.5
-        ],
-        [
-          53.756,
-          24.5
-        ],
-        [
-          55.85,
-          24.5
-        ],
-        [
-          55.85,
-          26.5
-        ]
-      ],
-      "rotation": -1.5707963705062866
+      "rotation": 0.0
     },
     {
       "name": "Office guest queen bed",
@@ -2000,143 +1566,1569 @@
       "asset": "furniture/oak-linen-queen-bed",
       "footprint": [
         [
-          0.52,
-          36.625
+          7.308,
+          32.5667
         ],
         [
-          0.52,
-          30.975
+          7.308,
+          26.9167
         ],
         [
-          7.85,
-          30.975
+          14.638,
+          26.9167
         ],
         [
-          7.85,
-          36.625
+          14.638,
+          32.5667
         ]
       ],
       "rotation": -1.5707963705062866
     },
     {
-      "name": "Office writing desk",
-      "kind": "furniture",
-      "asset": "furniture/oak-writing-desk",
+      "name": "Office guest fitted closet",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-wardrobe-2ft",
       "footprint": [
         [
-          4.0472,
-          39.3697
+          17.25,
+          25.844
         ],
         [
-          9.9528,
-          39.3697
+          15.25,
+          25.844
         ],
         [
-          9.9528,
-          41.8303
+          15.25,
+          23.75
         ],
         [
-          4.0472,
-          41.8303
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "Office desk chair",
-      "kind": "furniture",
-      "asset": "furniture/oak-upholstered-dining-chair",
-      "footprint": [
-        [
-          7.8764,
-          39.175
-        ],
-        [
-          6.1236,
-          39.175
-        ],
-        [
-          6.1236,
-          37.415
-        ],
-        [
-          7.8764,
-          37.415
+          17.25,
+          23.75
         ]
       ],
       "rotation": 3.1415927410125732
     },
     {
-      "name": "Office guest wardrobe",
+      "name": "Office guest fitted closet.001",
       "kind": "cabinetry",
       "asset": "cabinetry/oak-wardrobe-2ft",
       "footprint": [
         [
-          10.606,
-          30.4
+          19.25,
+          25.844
         ],
         [
-          10.606,
-          28.4
+          17.25,
+          25.844
         ],
         [
-          12.7,
-          28.4
+          17.25,
+          23.75
         ],
         [
-          12.7,
-          30.4
+          19.25,
+          23.75
+        ]
+      ],
+      "rotation": 3.1415927410125732
+    },
+    {
+      "name": "Office desk",
+      "kind": "furniture",
+      "asset": "furniture/oak-writing-desk",
+      "footprint": [
+        [
+          16.8197,
+          36.2028
+        ],
+        [
+          16.8197,
+          30.2972
+        ],
+        [
+          19.2803,
+          30.2972
+        ],
+        [
+          19.2803,
+          36.2028
         ]
       ],
       "rotation": -1.5707963705062866
     },
     {
-      "name": "Office guest wardrobe.001",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
+      "name": "Office chair",
+      "kind": "furniture",
+      "asset": "furniture/oak-upholstered-dining-chair",
       "footprint": [
         [
-          10.606,
-          32.4
+          16.475,
+          32.3736
         ],
         [
-          10.606,
-          30.4
+          16.475,
+          34.1264
         ],
         [
-          12.7,
-          30.4
+          14.715,
+          34.1264
         ],
         [
-          12.7,
-          32.4
+          14.715,
+          32.3736
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "West vanity drawers",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-drawer-base-2ft",
+      "footprint": [
+        [
+          8.555,
+          16.25
+        ],
+        [
+          8.555,
+          14.25
+        ],
+        [
+          10.61,
+          14.25
+        ],
+        [
+          10.61,
+          16.25
         ]
       ],
       "rotation": -1.5707963705062866
     },
     {
-      "name": "Office guest wardrobe.002",
+      "name": "West vanity drawers.001",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-drawer-base-2ft",
+      "footprint": [
+        [
+          8.555,
+          18.25
+        ],
+        [
+          8.555,
+          16.25
+        ],
+        [
+          10.61,
+          16.25
+        ],
+        [
+          10.61,
+          18.25
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "West vanity drawers.002",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-drawer-base-2ft",
+      "footprint": [
+        [
+          8.555,
+          20.25
+        ],
+        [
+          8.555,
+          18.25
+        ],
+        [
+          10.61,
+          18.25
+        ],
+        [
+          10.61,
+          20.25
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "West basin mixer and mirror",
+      "kind": "fixtures",
+      "asset": "fixtures/vanity-basin-mixer-mirror",
+      "footprint": [
+        [
+          8.86,
+          16.6522
+        ],
+        [
+          8.86,
+          14.8478
+        ],
+        [
+          10.36,
+          14.8478
+        ],
+        [
+          10.36,
+          16.6522
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "West basin mixer and mirror.001",
+      "kind": "fixtures",
+      "asset": "fixtures/vanity-basin-mixer-mirror",
+      "footprint": [
+        [
+          8.86,
+          19.6522
+        ],
+        [
+          8.86,
+          17.8478
+        ],
+        [
+          10.36,
+          17.8478
+        ],
+        [
+          10.36,
+          19.6522
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "West separate shower",
+      "kind": "fixtures",
+      "asset": "fixtures/shower-tray-screen-1500x1200",
+      "footprint": [
+        [
+          4.7001,
+          14.2528
+        ],
+        [
+          4.7001,
+          19.1806
+        ],
+        [
+          0.7499,
+          19.1806
+        ],
+        [
+          0.7499,
+          14.2528
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "West back to wall tub",
+      "kind": "fixtures",
+      "asset": "fixtures/back-to-wall-tub-72in",
+      "footprint": [
+        [
+          0.75,
+          23.25
+        ],
+        [
+          6.75,
+          23.25
+        ],
+        [
+          6.75,
+          26.25
+        ],
+        [
+          0.75,
+          26.25
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "West tub deck filler",
+      "kind": "fixtures",
+      "asset": "fixtures/deck-tub-filler-320",
+      "footprint": [
+        [
+          1.8077,
+          24.9928
+        ],
+        [
+          2.167,
+          24.9928
+        ],
+        [
+          2.167,
+          26.2395
+        ],
+        [
+          1.8077,
+          26.2395
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "West enclosed bidet toilet",
+      "kind": "fixtures",
+      "asset": "fixtures/compact-bidet-concept",
+      "footprint": [
+        [
+          8.3274,
+          23.7894
+        ],
+        [
+          9.6857,
+          23.7894
+        ],
+        [
+          9.6857,
+          26.086
+        ],
+        [
+          8.3274,
+          26.086
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "West bathroom linen",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-linen-cabinet-2ft",
+      "footprint": [
+        [
+          2.844,
+          19.75
+        ],
+        [
+          2.844,
+          21.75
+        ],
+        [
+          0.75,
+          21.75
+        ],
+        [
+          0.75,
+          19.75
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "East vanity drawers",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-drawer-base-2ft",
+      "footprint": [
+        [
+          55.445,
+          14.25
+        ],
+        [
+          55.445,
+          16.25
+        ],
+        [
+          53.39,
+          16.25
+        ],
+        [
+          53.39,
+          14.25
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "East vanity drawers.001",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-drawer-base-2ft",
+      "footprint": [
+        [
+          55.445,
+          16.25
+        ],
+        [
+          55.445,
+          18.25
+        ],
+        [
+          53.39,
+          18.25
+        ],
+        [
+          53.39,
+          16.25
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "East vanity drawers.002",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-drawer-base-2ft",
+      "footprint": [
+        [
+          55.445,
+          18.25
+        ],
+        [
+          55.445,
+          20.25
+        ],
+        [
+          53.39,
+          20.25
+        ],
+        [
+          53.39,
+          18.25
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "East basin mixer and mirror",
+      "kind": "fixtures",
+      "asset": "fixtures/vanity-basin-mixer-mirror",
+      "footprint": [
+        [
+          55.14,
+          14.8478
+        ],
+        [
+          55.14,
+          16.6522
+        ],
+        [
+          53.64,
+          16.6522
+        ],
+        [
+          53.64,
+          14.8478
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "East basin mixer and mirror.001",
+      "kind": "fixtures",
+      "asset": "fixtures/vanity-basin-mixer-mirror",
+      "footprint": [
+        [
+          55.14,
+          17.8478
+        ],
+        [
+          55.14,
+          19.6522
+        ],
+        [
+          53.64,
+          19.6522
+        ],
+        [
+          53.64,
+          17.8478
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "East separate shower",
+      "kind": "fixtures",
+      "asset": "fixtures/shower-tray-screen-1500x1200",
+      "footprint": [
+        [
+          59.2999,
+          19.1872
+        ],
+        [
+          59.2999,
+          14.2594
+        ],
+        [
+          63.2501,
+          14.2594
+        ],
+        [
+          63.2501,
+          19.1872
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "East back to wall tub",
+      "kind": "fixtures",
+      "asset": "fixtures/back-to-wall-tub-72in",
+      "footprint": [
+        [
+          57.25,
+          23.25
+        ],
+        [
+          63.25,
+          23.25
+        ],
+        [
+          63.25,
+          26.25
+        ],
+        [
+          57.25,
+          26.25
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "East tub deck filler",
+      "kind": "fixtures",
+      "asset": "fixtures/deck-tub-filler-320",
+      "footprint": [
+        [
+          58.3077,
+          24.9928
+        ],
+        [
+          58.667,
+          24.9928
+        ],
+        [
+          58.667,
+          26.2395
+        ],
+        [
+          58.3077,
+          26.2395
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "East enclosed bidet toilet",
+      "kind": "fixtures",
+      "asset": "fixtures/compact-bidet-concept",
+      "footprint": [
+        [
+          54.3274,
+          23.7894
+        ],
+        [
+          55.6857,
+          23.7894
+        ],
+        [
+          55.6857,
+          26.086
+        ],
+        [
+          54.3274,
+          26.086
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "East bathroom linen",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-linen-cabinet-2ft",
+      "footprint": [
+        [
+          61.156,
+          21.75
+        ],
+        [
+          61.156,
+          19.75
+        ],
+        [
+          63.25,
+          19.75
+        ],
+        [
+          63.25,
+          21.75
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Guest shower",
+      "kind": "fixtures",
+      "asset": "fixtures/shower-tray-screen-900",
+      "footprint": [
+        [
+          3.7329,
+          32.2671
+        ],
+        [
+          3.7329,
+          35.2264
+        ],
+        [
+          0.7671,
+          35.2264
+        ],
+        [
+          0.7671,
+          32.2671
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "Guest toilet",
+      "kind": "fixtures",
+      "asset": "fixtures/compact-bidet-concept",
+      "footprint": [
+        [
+          3.2106,
+          29.7774
+        ],
+        [
+          3.2106,
+          31.1357
+        ],
+        [
+          0.914,
+          31.1357
+        ],
+        [
+          0.914,
+          29.7774
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "Guest vanity base",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-drawer-base-2ft",
+      "footprint": [
+        [
+          2.945,
+          27.0
+        ],
+        [
+          2.945,
+          29.0
+        ],
+        [
+          0.89,
+          29.0
+        ],
+        [
+          0.89,
+          27.0
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "Guest basin mixer and mirror",
+      "kind": "fixtures",
+      "asset": "fixtures/vanity-basin-mixer-mirror",
+      "footprint": [
+        [
+          2.64,
+          27.0978
+        ],
+        [
+          2.64,
+          28.9022
+        ],
+        [
+          1.14,
+          28.9022
+        ],
+        [
+          1.14,
+          27.0978
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "Flush integrated 48 inch refrigerator freezer",
+      "kind": "appliances",
+      "asset": "appliances/smoked-oak-integrated-fridge-pair-48in-25in",
+      "footprint": [
+        [
+          48.75,
+          36.3812
+        ],
+        [
+          44.75,
+          36.3812
+        ],
+        [
+          44.75,
+          34.1667
+        ],
+        [
+          48.75,
+          34.1667
+        ]
+      ],
+      "rotation": 3.1415927410125732
+    },
+    {
+      "name": "Full depth refrigerator upper cabinet",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-fridge-overcabinet-48in-25in",
+      "footprint": [
+        [
+          48.75,
+          36.3599
+        ],
+        [
+          44.75,
+          36.3599
+        ],
+        [
+          44.75,
+          34.1667
+        ],
+        [
+          48.75,
+          34.1667
+        ]
+      ],
+      "rotation": 3.1415927410125732
+    },
+    {
+      "name": "Refrigerator adjacent landing drawer base",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-drawer-base-2ft",
+      "footprint": [
+        [
+          51.25,
+          36.3542
+        ],
+        [
+          49.25,
+          36.3542
+        ],
+        [
+          49.25,
+          34.25
+        ],
+        [
+          51.25,
+          34.25
+        ]
+      ],
+      "rotation": 3.1415927410125732
+    },
+    {
+      "name": "Public floor to ceiling bookcase",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-full-height-bookcase-2ft",
+      "footprint": [
+        [
+          53.25,
+          36.25
+        ],
+        [
+          51.25,
+          36.25
+        ],
+        [
+          51.25,
+          34.25
+        ],
+        [
+          53.25,
+          34.25
+        ]
+      ],
+      "rotation": 3.1415927410125732
+    },
+    {
+      "name": "Public floor to ceiling bookcase.001",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-full-height-bookcase-2ft",
+      "footprint": [
+        [
+          55.25,
+          36.25
+        ],
+        [
+          53.25,
+          36.25
+        ],
+        [
+          53.25,
+          34.25
+        ],
+        [
+          55.25,
+          34.25
+        ]
+      ],
+      "rotation": 3.1415927410125732
+    },
+    {
+      "name": "Cooking landing and storage drawers",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-drawer-base-2ft",
+      "footprint": [
+        [
+          61.1458,
+          40.25
+        ],
+        [
+          61.1458,
+          38.25
+        ],
+        [
+          63.25,
+          38.25
+        ],
+        [
+          63.25,
+          40.25
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Cooking landing and storage drawers.001",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-drawer-base-2ft",
+      "footprint": [
+        [
+          61.1458,
+          45.25
+        ],
+        [
+          61.1458,
+          43.25
+        ],
+        [
+          63.25,
+          43.25
+        ],
+        [
+          63.25,
+          45.25
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Cooking landing and storage drawers.002",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-drawer-base-2ft",
+      "footprint": [
+        [
+          61.1458,
+          47.25
+        ],
+        [
+          61.1458,
+          45.25
+        ],
+        [
+          63.25,
+          45.25
+        ],
+        [
+          63.25,
+          47.25
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Cooking oven base",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-oven-base-36in",
+      "footprint": [
+        [
+          61.25,
+          43.25
+        ],
+        [
+          61.25,
+          40.25
+        ],
+        [
+          63.25,
+          40.25
+        ],
+        [
+          63.25,
+          43.25
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Built in cooking oven",
+      "kind": "appliances",
+      "asset": "appliances/built-in-oven-30in",
+      "footprint": [
+        [
+          61.044,
+          43.0
+        ],
+        [
+          61.044,
+          40.5
+        ],
+        [
+          63.25,
+          40.5
+        ],
+        [
+          63.25,
+          43.0
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Induction cooktop 36 inch",
+      "kind": "appliances",
+      "asset": "appliances/induction-cooktop-36in",
+      "footprint": [
+        [
+          61.375,
+          43.25
+        ],
+        [
+          61.375,
+          40.25
+        ],
+        [
+          63.125,
+          40.25
+        ],
+        [
+          63.125,
+          43.25
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Island dishwasher",
+      "kind": "appliances",
+      "asset": "appliances/smoked-oak-panel-ready-dishwasher-24in",
+      "footprint": [
+        [
+          49.0125,
+          40.313
+        ],
+        [
+          50.9875,
+          40.313
+        ],
+        [
+          50.9875,
+          42.5
+        ],
+        [
+          49.0125,
+          42.5
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "Island sink base",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-sink-base-36in",
+      "footprint": [
+        [
+          51.0,
+          40.3958
+        ],
+        [
+          54.0,
+          40.3958
+        ],
+        [
+          54.0,
+          42.5
+        ],
+        [
+          51.0,
+          42.5
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "Island waste and recycling",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-waste-pullout-18in",
+      "footprint": [
+        [
+          54.0,
+          40.3958
+        ],
+        [
+          55.5,
+          40.3958
+        ],
+        [
+          55.5,
+          42.5
+        ],
+        [
+          54.0,
+          42.5
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "Island sink and mixer",
+      "kind": "fixtures",
+      "asset": "fixtures/kitchen-sink-mixer-650",
+      "footprint": [
+        [
+          51.3271,
+          40.565
+        ],
+        [
+          53.6729,
+          40.565
+        ],
+        [
+          53.6729,
+          42.5045
+        ],
+        [
+          51.3271,
+          42.5045
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "Island walnut counter seat",
+      "kind": "furniture",
+      "asset": "furniture/walnut-counter-stool",
+      "footprint": [
+        [
+          49.5,
+          44.0667
+        ],
+        [
+          51.0,
+          44.0667
+        ],
+        [
+          51.0,
+          45.5667
+        ],
+        [
+          49.5,
+          45.5667
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "Island walnut counter seat.001",
+      "kind": "furniture",
+      "asset": "furniture/walnut-counter-stool",
+      "footprint": [
+        [
+          52.25,
+          44.0667
+        ],
+        [
+          53.75,
+          44.0667
+        ],
+        [
+          53.75,
+          45.5667
+        ],
+        [
+          52.25,
+          45.5667
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "Island walnut counter seat.002",
+      "kind": "furniture",
+      "asset": "furniture/walnut-counter-stool",
+      "footprint": [
+        [
+          55.0,
+          44.0667
+        ],
+        [
+          56.5,
+          44.0667
+        ],
+        [
+          56.5,
+          45.5667
+        ],
+        [
+          55.0,
+          45.5667
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "Premium washer dryer stacked pair",
+      "kind": "appliances",
+      "asset": "appliances/premium-stacked-laundry-596",
+      "footprint": [
+        [
+          46.7277,
+          26.1056
+        ],
+        [
+          44.7723,
+          26.1056
+        ],
+        [
+          44.7723,
+          23.9961
+        ],
+        [
+          46.7277,
+          23.9961
+        ]
+      ],
+      "rotation": 3.141592653589793,
+      "loading_front_world_xy": [
+        0.0,
+        1.0
+      ],
+      "rear_service_gap_m": 0.075
+    },
+    {
+      "name": "Premium washer dryer stacked pair.001",
+      "kind": "appliances",
+      "asset": "appliances/premium-stacked-laundry-596",
+      "footprint": [
+        [
+          48.8777,
+          26.1056
+        ],
+        [
+          46.9223,
+          26.1056
+        ],
+        [
+          46.9223,
+          23.9961
+        ],
+        [
+          48.8777,
+          23.9961
+        ]
+      ],
+      "rotation": 3.141592653589793,
+      "loading_front_world_xy": [
+        0.0,
+        1.0
+      ],
+      "rear_service_gap_m": 0.075
+    },
+    {
+      "name": "Laundry stain sink base",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-sink-base-36in",
+      "footprint": [
+        [
+          48.1458,
+          33.0
+        ],
+        [
+          48.1458,
+          30.0
+        ],
+        [
+          50.25,
+          30.0
+        ],
+        [
+          50.25,
+          33.0
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Laundry stain sink and mixer",
+      "kind": "fixtures",
+      "asset": "fixtures/kitchen-sink-mixer-650",
+      "footprint": [
+        [
+          48.315,
+          32.6729
+        ],
+        [
+          48.315,
+          30.3271
+        ],
+        [
+          50.2545,
+          30.3271
+        ],
+        [
+          50.2545,
+          32.6729
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Pantry prep sink base",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-sink-base-36in",
+      "footprint": [
+        [
+          52.8542,
+          30.0
+        ],
+        [
+          52.8542,
+          33.0
+        ],
+        [
+          50.75,
+          33.0
+        ],
+        [
+          50.75,
+          30.0
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "Pantry prep sink and mixer",
+      "kind": "fixtures",
+      "asset": "fixtures/kitchen-sink-mixer-650",
+      "footprint": [
+        [
+          52.685,
+          30.3271
+        ],
+        [
+          52.685,
+          32.6729
+        ],
+        [
+          50.7455,
+          32.6729
+        ],
+        [
+          50.7455,
+          30.3271
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "Pantry reachable joined inside corner",
+      "kind": "cabinetry",
+      "asset": "cabinetry/notched-pantry-corner-36in",
+      "footprint": [
+        [
+          53.75,
+          26.75
+        ],
+        [
+          53.75,
+          29.75
+        ],
+        [
+          50.75,
+          29.75
+        ],
+        [
+          50.75,
+          26.75
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "Pantry upper appliance and dish storage",
+      "kind": "cabinetry",
+      "asset": "cabinetry/cream-inset-glazed-upper-36in",
+      "footprint": [
+        [
+          52.0017,
+          30.0
+        ],
+        [
+          52.0017,
+          33.0
+        ],
+        [
+          50.75,
+          33.0
+        ],
+        [
+          50.75,
+          30.0
+        ]
+      ],
+      "rotation": 1.5707963705062866
+    },
+    {
+      "name": "Pantry back reachable food shelf",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-pantry-shelf-2ft",
+      "footprint": [
+        [
+          55.75,
+          34.75
+        ],
+        [
+          57.75,
+          34.75
+        ],
+        [
+          57.75,
+          35.75
+        ],
+        [
+          55.75,
+          35.75
+        ]
+      ],
+      "rotation": 0.0
+    },
+    {
+      "name": "Pantry east food shelf",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-pantry-shelf-2ft",
+      "footprint": [
+        [
+          62.25,
+          28.75
+        ],
+        [
+          62.25,
+          26.75
+        ],
+        [
+          63.25,
+          26.75
+        ],
+        [
+          63.25,
+          28.75
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Pantry east food shelf.001",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-pantry-shelf-2ft",
+      "footprint": [
+        [
+          62.25,
+          30.75
+        ],
+        [
+          62.25,
+          28.75
+        ],
+        [
+          63.25,
+          28.75
+        ],
+        [
+          63.25,
+          30.75
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Pantry east food shelf.002",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-pantry-shelf-2ft",
+      "footprint": [
+        [
+          62.25,
+          32.75
+        ],
+        [
+          62.25,
+          30.75
+        ],
+        [
+          63.25,
+          30.75
+        ],
+        [
+          63.25,
+          32.75
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Pantry east food shelf.003",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-pantry-shelf-2ft",
+      "footprint": [
+        [
+          62.25,
+          34.75
+        ],
+        [
+          62.25,
+          32.75
+        ],
+        [
+          63.25,
+          32.75
+        ],
+        [
+          63.25,
+          34.75
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Butler island storage base",
+      "kind": "cabinetry",
+      "asset": "cabinetry/smoked-oak-drawer-base-2ft",
+      "footprint": [
+        [
+          56.6458,
+          31.75
+        ],
+        [
+          56.6458,
+          29.75
+        ],
+        [
+          58.75,
+          29.75
+        ],
+        [
+          58.75,
+          31.75
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Laundry above-sink household supplies",
+      "kind": "cabinetry",
+      "asset": "cabinetry/cream-inset-glazed-upper-36in",
+      "footprint": [
+        [
+          48.9986,
+          33.0
+        ],
+        [
+          48.9986,
+          30.0
+        ],
+        [
+          50.2503,
+          30.0
+        ],
+        [
+          50.2503,
+          33.0
+        ]
+      ],
+      "rotation": -1.5707963705062866
+    },
+    {
+      "name": "Entry closed coat and shoe storage",
       "kind": "cabinetry",
       "asset": "cabinetry/oak-wardrobe-2ft",
       "footprint": [
         [
-          10.606,
-          34.4
+          27.25,
+          2.844
         ],
         [
-          10.606,
-          32.4
+          25.25,
+          2.844
         ],
         [
-          12.7,
-          32.4
+          25.25,
+          0.75
         ],
         [
-          12.7,
-          34.4
+          27.25,
+          0.75
         ]
       ],
-      "rotation": -1.5707963705062866
+      "rotation": 3.1415927410125732
+    },
+    {
+      "name": "Entry closed coat and shoe storage.001",
+      "kind": "cabinetry",
+      "asset": "cabinetry/oak-wardrobe-2ft",
+      "footprint": [
+        [
+          29.25,
+          2.844
+        ],
+        [
+          27.25,
+          2.844
+        ],
+        [
+          27.25,
+          0.75
+        ],
+        [
+          29.25,
+          0.75
+        ]
+      ],
+      "rotation": 3.1415927410125732
+    },
+    {
+      "name": "Entry full length mirror",
+      "kind": "fixtures",
+      "asset": "fixtures/full-length-bronze-mirror-24x72",
+      "footprint": [
+        [
+          36.1,
+          0.7316
+        ],
+        [
+          38.1,
+          0.7316
+        ],
+        [
+          38.1,
+          0.83
+        ],
+        [
+          36.1,
+          0.83
+        ]
+      ],
+      "rotation": 0.0
     },
     {
       "name": "Living tailored linen sofa",
@@ -2144,20 +3136,20 @@
       "asset": "furniture/linen-three-seat-sofa",
       "footprint": [
         [
-          5.45,
-          54.1
+          1.05,
+          48.45
         ],
         [
-          5.45,
-          42.7
+          1.05,
+          37.05
         ],
         [
-          9.2038,
-          42.7
+          4.8038,
+          37.05
         ],
         [
-          9.2038,
-          54.1
+          4.8038,
+          48.45
         ]
       ],
       "rotation": -1.5707963705062866
@@ -2168,68 +3160,68 @@
       "asset": "furniture/oak-rounded-coffee-table",
       "footprint": [
         [
-          13.4,
-          46.25
+          10.1,
+          39.25
         ],
         [
-          13.4,
-          51.75
+          10.1,
+          44.75
         ],
         [
-          10.6,
-          51.75
+          7.3,
+          44.75
         ],
         [
-          10.6,
-          46.25
+          7.3,
+          39.25
         ]
       ],
       "rotation": 1.5707963705062866
     },
     {
-      "name": "Living conversation lounge chair",
+      "name": "Living conversation chair",
       "kind": "furniture",
       "asset": "furniture/coastal-outdoor-lounge-chair",
       "footprint": [
         [
-          18.8,
-          45.3
+          15.4,
+          37.7
         ],
         [
-          18.8,
-          48.3
+          15.4,
+          40.7
         ],
         [
-          15.6,
-          48.3
+          12.2,
+          40.7
         ],
         [
-          15.6,
-          45.3
+          12.2,
+          37.7
         ]
       ],
       "rotation": 1.5707963705062866
     },
     {
-      "name": "Living conversation lounge chair.001",
+      "name": "Living conversation chair.001",
       "kind": "furniture",
       "asset": "furniture/coastal-outdoor-lounge-chair",
       "footprint": [
         [
-          18.8,
-          51.6
+          15.4,
+          43.5
         ],
         [
-          18.8,
-          54.6
+          15.4,
+          46.5
         ],
         [
-          15.6,
-          54.6
+          12.2,
+          46.5
         ],
         [
-          15.6,
-          51.6
+          12.2,
+          43.5
         ]
       ],
       "rotation": 1.5707963705062866
@@ -2240,44 +3232,44 @@
       "asset": "furniture/woven-oatmeal-rug",
       "footprint": [
         [
-          2.0,
-          45.0
+          -1.5,
+          36.2
         ],
         [
-          22.0,
-          45.0
+          18.5,
+          36.2
         ],
         [
-          22.0,
-          57.0
+          18.5,
+          48.2
         ],
         [
-          2.0,
-          57.0
+          -1.5,
+          48.2
         ]
       ],
       "rotation": 0.0
     },
     {
-      "name": "Dining eight foot oak table",
+      "name": "Single dining oak table",
       "kind": "furniture",
       "asset": "furniture/oak-dining-table-8ft",
       "footprint": [
         [
-          30.0,
-          48.35
+          28.0,
+          40.15
         ],
         [
-          38.0,
-          48.35
+          36.0,
+          40.15
         ],
         [
-          38.0,
-          52.05
+          36.0,
+          43.85
         ],
         [
-          30.0,
-          52.05
+          28.0,
+          43.85
         ]
       ],
       "rotation": 0.0
@@ -2288,20 +3280,20 @@
       "asset": "furniture/oak-upholstered-dining-chair",
       "footprint": [
         [
-          31.9764,
-          48.075
+          29.9764,
+          39.875
         ],
         [
-          30.2236,
-          48.075
+          28.2236,
+          39.875
         ],
         [
-          30.2236,
-          46.315
+          28.2236,
+          38.115
         ],
         [
-          31.9764,
-          46.315
+          29.9764,
+          38.115
         ]
       ],
       "rotation": 3.1415927410125732
@@ -2312,20 +3304,20 @@
       "asset": "furniture/oak-upholstered-dining-chair",
       "footprint": [
         [
-          30.2236,
-          52.325
+          28.2236,
+          44.125
         ],
         [
-          31.9764,
-          52.325
+          29.9764,
+          44.125
         ],
         [
-          31.9764,
-          54.085
+          29.9764,
+          45.885
         ],
         [
-          30.2236,
-          54.085
+          28.2236,
+          45.885
         ]
       ],
       "rotation": 0.0
@@ -2336,20 +3328,20 @@
       "asset": "furniture/oak-upholstered-dining-chair",
       "footprint": [
         [
-          34.8764,
-          48.075
+          32.8764,
+          39.875
         ],
         [
-          33.1236,
-          48.075
+          31.1236,
+          39.875
         ],
         [
-          33.1236,
-          46.315
+          31.1236,
+          38.115
         ],
         [
-          34.8764,
-          46.315
+          32.8764,
+          38.115
         ]
       ],
       "rotation": 3.1415927410125732
@@ -2360,20 +3352,20 @@
       "asset": "furniture/oak-upholstered-dining-chair",
       "footprint": [
         [
-          33.1236,
-          52.325
+          31.1236,
+          44.125
         ],
         [
-          34.8764,
-          52.325
+          32.8764,
+          44.125
         ],
         [
-          34.8764,
-          54.085
+          32.8764,
+          45.885
         ],
         [
-          33.1236,
-          54.085
+          31.1236,
+          45.885
         ]
       ],
       "rotation": 0.0
@@ -2384,20 +3376,20 @@
       "asset": "furniture/oak-upholstered-dining-chair",
       "footprint": [
         [
-          37.7764,
-          48.075
+          35.7764,
+          39.875
         ],
         [
-          36.0236,
-          48.075
+          34.0236,
+          39.875
         ],
         [
-          36.0236,
-          46.315
+          34.0236,
+          38.115
         ],
         [
-          37.7764,
-          46.315
+          35.7764,
+          38.115
         ]
       ],
       "rotation": 3.1415927410125732
@@ -2408,695 +3400,167 @@
       "asset": "furniture/oak-upholstered-dining-chair",
       "footprint": [
         [
-          36.0236,
-          52.325
+          34.0236,
+          44.125
         ],
         [
-          37.7764,
-          52.325
+          35.7764,
+          44.125
         ],
         [
-          37.7764,
-          54.085
+          35.7764,
+          45.885
         ],
         [
-          36.0236,
-          54.085
+          34.0236,
+          45.885
         ]
       ],
       "rotation": 0.0
     },
     {
-      "name": "Entry coat wardrobe",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
+      "name": "Courtyard sectional north armless module",
+      "kind": "furniture",
+      "asset": "furniture/oak-outdoor-sectional-armless-36in",
       "footprint": [
         [
-          26.4,
-          2.494
+          32.5,
+          23.4928
         ],
         [
-          24.4,
-          2.494
+          29.5,
+          23.4928
         ],
         [
-          24.4,
-          0.4
+          29.5,
+          20.5253
         ],
         [
-          26.4,
-          0.4
+          32.5,
+          20.5253
         ]
       ],
       "rotation": 3.1415927410125732
     },
     {
-      "name": "Entry coat wardrobe.001",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-wardrobe-2ft",
+      "name": "Courtyard sectional north armless module.001",
+      "kind": "furniture",
+      "asset": "furniture/oak-outdoor-sectional-armless-36in",
       "footprint": [
         [
-          28.4,
-          2.494
+          35.5,
+          23.4928
         ],
         [
-          26.4,
-          2.494
+          32.5,
+          23.4928
         ],
         [
-          26.4,
-          0.4
+          32.5,
+          20.5253
         ],
         [
-          28.4,
-          0.4
+          35.5,
+          20.5253
         ]
       ],
       "rotation": 3.1415927410125732
     },
     {
-      "name": "West primary vanity drawers",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-drawer-base-2ft",
+      "name": "Courtyard sectional east armless module",
+      "kind": "furniture",
+      "asset": "furniture/oak-outdoor-sectional-armless-36in",
       "footprint": [
         [
-          10.405,
-          15.25
+          38.4928,
+          14.5
         ],
         [
-          10.405,
-          17.25
+          38.4928,
+          17.5
         ],
         [
-          8.35,
-          17.25
+          35.5253,
+          17.5
         ],
         [
-          8.35,
-          15.25
+          35.5253,
+          14.5
         ]
       ],
       "rotation": 1.5707963705062866
     },
     {
-      "name": "West primary vanity drawers.001",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-drawer-base-2ft",
+      "name": "Courtyard sectional east armless module.001",
+      "kind": "furniture",
+      "asset": "furniture/oak-outdoor-sectional-armless-36in",
       "footprint": [
         [
-          10.405,
-          17.25
+          38.4928,
+          17.5
         ],
         [
-          10.405,
-          19.25
+          38.4928,
+          20.5
         ],
         [
-          8.35,
-          19.25
+          35.5253,
+          20.5
         ],
         [
-          8.35,
-          17.25
+          35.5253,
+          17.5
         ]
       ],
       "rotation": 1.5707963705062866
     },
     {
-      "name": "West primary vanity drawers.002",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-drawer-base-2ft",
+      "name": "Courtyard sectional fitted corner",
+      "kind": "furniture",
+      "asset": "furniture/oak-outdoor-sectional-corner-36in",
       "footprint": [
         [
-          10.405,
-          19.25
+          38.5,
+          23.5
         ],
         [
-          10.405,
-          21.25
+          35.5,
+          23.5
         ],
         [
-          8.35,
-          21.25
+          35.5,
+          20.5
         ],
         [
-          8.35,
-          19.25
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "West primary basin mixer and mirror",
-      "kind": "fixtures",
-      "asset": "fixtures/vanity-basin-mixer-mirror",
-      "footprint": [
-        [
-          10.15,
-          15.7978
-        ],
-        [
-          10.15,
-          17.6022
-        ],
-        [
-          8.65,
-          17.6022
-        ],
-        [
-          8.65,
-          15.7978
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "West primary basin mixer and mirror.001",
-      "kind": "fixtures",
-      "asset": "fixtures/vanity-basin-mixer-mirror",
-      "footprint": [
-        [
-          10.15,
-          18.7978
-        ],
-        [
-          10.15,
-          20.6022
-        ],
-        [
-          8.65,
-          20.6022
-        ],
-        [
-          8.65,
-          18.7978
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "West primary separate72inch bathtub",
-      "kind": "fixtures",
-      "asset": "fixtures/freestanding-tub-72in",
-      "footprint": [
-        [
-          13.5,
-          15.5
-        ],
-        [
-          19.5,
-          15.5
-        ],
-        [
-          19.5,
-          18.5
-        ],
-        [
-          13.5,
-          18.5
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "West primary separate shower",
-      "kind": "fixtures",
-      "asset": "fixtures/shower-tray-screen-1500x1200",
-      "footprint": [
-        [
-          14.6828,
-          23.4249
-        ],
-        [
-          19.6106,
-          23.4249
-        ],
-        [
-          19.6106,
-          27.3751
-        ],
-        [
-          14.6828,
-          27.3751
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "West primary enclosed toilet",
-      "kind": "fixtures",
-      "asset": "fixtures/toilet-elongated",
-      "footprint": [
-        [
-          9.595,
-          25.115
-        ],
-        [
-          10.905,
-          25.115
-        ],
-        [
-          10.905,
-          27.6
-        ],
-        [
-          9.595,
-          27.6
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "West primary linen closet inside bath",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-linen-cabinet-2ft",
-      "footprint": [
-        [
-          12.57,
-          25.606
-        ],
-        [
-          14.57,
-          25.606
-        ],
-        [
-          14.57,
-          27.7
-        ],
-        [
-          12.57,
-          27.7
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "East primary vanity drawers",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-drawer-base-2ft",
-      "footprint": [
-        [
-          58.405,
-          15.25
-        ],
-        [
-          58.405,
-          17.25
-        ],
-        [
-          56.35,
-          17.25
-        ],
-        [
-          56.35,
-          15.25
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "East primary vanity drawers.001",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-drawer-base-2ft",
-      "footprint": [
-        [
-          58.405,
-          17.25
-        ],
-        [
-          58.405,
-          19.25
-        ],
-        [
-          56.35,
-          19.25
-        ],
-        [
-          56.35,
-          17.25
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "East primary vanity drawers.002",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-drawer-base-2ft",
-      "footprint": [
-        [
-          58.405,
-          19.25
-        ],
-        [
-          58.405,
-          21.25
-        ],
-        [
-          56.35,
-          21.25
-        ],
-        [
-          56.35,
-          19.25
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "East primary basin mixer and mirror",
-      "kind": "fixtures",
-      "asset": "fixtures/vanity-basin-mixer-mirror",
-      "footprint": [
-        [
-          58.15,
-          15.7978
-        ],
-        [
-          58.15,
-          17.6022
-        ],
-        [
-          56.65,
-          17.6022
-        ],
-        [
-          56.65,
-          15.7978
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "East primary basin mixer and mirror.001",
-      "kind": "fixtures",
-      "asset": "fixtures/vanity-basin-mixer-mirror",
-      "footprint": [
-        [
-          58.15,
-          18.7978
-        ],
-        [
-          58.15,
-          20.6022
-        ],
-        [
-          56.65,
-          20.6022
-        ],
-        [
-          56.65,
-          18.7978
-        ]
-      ],
-      "rotation": 1.5707963705062866
-    },
-    {
-      "name": "East primary separate72inch bathtub",
-      "kind": "fixtures",
-      "asset": "fixtures/freestanding-tub-72in",
-      "footprint": [
-        [
-          61.5,
-          15.5
-        ],
-        [
-          67.5,
-          15.5
-        ],
-        [
-          67.5,
-          18.5
-        ],
-        [
-          61.5,
-          18.5
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "East primary separate shower",
-      "kind": "fixtures",
-      "asset": "fixtures/shower-tray-screen-1500x1200",
-      "footprint": [
-        [
-          62.6828,
-          23.4249
-        ],
-        [
-          67.6106,
-          23.4249
-        ],
-        [
-          67.6106,
-          27.3751
-        ],
-        [
-          62.6828,
-          27.3751
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "East primary enclosed toilet",
-      "kind": "fixtures",
-      "asset": "fixtures/toilet-elongated",
-      "footprint": [
-        [
-          57.595,
-          25.115
-        ],
-        [
-          58.905,
-          25.115
-        ],
-        [
-          58.905,
-          27.6
-        ],
-        [
-          57.595,
-          27.6
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "East primary linen closet inside bath",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-linen-cabinet-2ft",
-      "footprint": [
-        [
-          60.57,
-          25.606
-        ],
-        [
-          62.57,
-          25.606
-        ],
-        [
-          62.57,
-          27.7
-        ],
-        [
-          60.57,
-          27.7
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "Guest bathroom shower",
-      "kind": "fixtures",
-      "asset": "fixtures/shower-tray-screen-900",
-      "footprint": [
-        [
-          16.6171,
-          32.6171
-        ],
-        [
-          19.5764,
-          32.6171
-        ],
-        [
-          19.5764,
-          35.5829
-        ],
-        [
-          16.6171,
-          35.5829
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "Guest bathroom toilet",
-      "kind": "fixtures",
-      "asset": "fixtures/toilet-elongated",
-      "footprint": [
-        [
-          13.895,
-          33.065
-        ],
-        [
-          15.205,
-          33.065
-        ],
-        [
-          15.205,
-          35.55
-        ],
-        [
-          13.895,
-          35.55
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "Guest bathroom vanity drawers",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-drawer-base-2ft",
-      "footprint": [
-        [
-          15.6,
-          30.555
-        ],
-        [
-          13.6,
-          30.555
-        ],
-        [
-          13.6,
-          28.5
-        ],
-        [
-          15.6,
-          28.5
+          38.5,
+          20.5
         ]
       ],
       "rotation": 3.1415927410125732
     },
     {
-      "name": "Guest bathroom basin",
-      "kind": "fixtures",
-      "asset": "fixtures/vanity-basin-mixer-mirror",
+      "name": "Courtyard conversation coffee table",
+      "kind": "furniture",
+      "asset": "furniture/oak-rounded-coffee-table",
       "footprint": [
         [
-          15.5022,
-          30.25
+          33.9,
+          13.75
         ],
         [
-          13.6978,
-          30.25
+          33.9,
+          19.25
         ],
         [
-          13.6978,
-          28.75
+          31.1,
+          19.25
         ],
         [
-          15.5022,
-          28.75
+          31.1,
+          13.75
         ]
       ],
-      "rotation": 3.1415927410125732
-    },
-    {
-      "name": "Laundry washer",
-      "kind": "appliances",
-      "asset": "appliances/front-loading-laundry-600",
-      "footprint": [
-        [
-          49.0157,
-          38.9795
-        ],
-        [
-          50.9843,
-          38.9795
-        ],
-        [
-          50.9843,
-          41.3499
-        ],
-        [
-          49.0157,
-          41.3499
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "Laundry dryer",
-      "kind": "appliances",
-      "asset": "appliances/front-loading-laundry-600",
-      "footprint": [
-        [
-          51.4157,
-          38.9795
-        ],
-        [
-          53.3843,
-          38.9795
-        ],
-        [
-          53.3843,
-          41.3499
-        ],
-        [
-          51.4157,
-          41.3499
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "Laundry household shelves",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-shelving-2ft",
-      "footprint": [
-        [
-          55.7,
-          36.0
-        ],
-        [
-          55.7,
-          34.0
-        ],
-        [
-          57.7,
-          34.0
-        ],
-        [
-          57.7,
-          36.0
-        ]
-      ],
-      "rotation": -1.5707963705062866
-    },
-    {
-      "name": "Laundry household shelves.001",
-      "kind": "cabinetry",
-      "asset": "cabinetry/oak-shelving-2ft",
-      "footprint": [
-        [
-          55.7,
-          38.0
-        ],
-        [
-          55.7,
-          36.0
-        ],
-        [
-          57.7,
-          36.0
-        ],
-        [
-          57.7,
-          38.0
-        ]
-      ],
-      "rotation": -1.5707963705062866
+      "rotation": 1.5707963705062866
     },
     {
       "name": "Rear garden outdoor sofa",
@@ -3104,20 +3568,20 @@
       "asset": "furniture/coastal-outdoor-sofa",
       "footprint": [
         [
-          57.0,
-          70.55
+          56.0,
+          59.55
         ],
         [
-          49.0,
-          70.55
+          48.0,
+          59.55
         ],
         [
-          49.0,
-          67.45
+          48.0,
+          56.45
         ],
         [
-          57.0,
-          67.45
+          56.0,
+          56.45
         ]
       ],
       "rotation": 3.1415927410125732
@@ -3128,20 +3592,20 @@
       "asset": "furniture/coastal-outdoor-lounge-chair",
       "footprint": [
         [
-          64.6,
-          65.5
+          62.6,
+          55.5
         ],
         [
-          64.6,
-          68.5
+          62.6,
+          58.5
         ],
         [
-          61.4,
-          68.5
+          59.4,
+          58.5
         ],
         [
-          61.4,
-          65.5
+          59.4,
+          55.5
         ]
       ],
       "rotation": 1.5707963705062866
@@ -3152,353 +3616,134 @@
       "asset": "furniture/oak-rounded-coffee-table",
       "footprint": [
         [
-          52.75,
-          64.6
+          51.25,
+          53.6
         ],
         [
-          58.25,
-          64.6
+          56.75,
+          53.6
         ],
         [
-          58.25,
-          67.4
+          56.75,
+          56.4
         ],
         [
-          52.75,
-          67.4
+          51.25,
+          56.4
         ]
       ],
       "rotation": 0.0
     },
     {
-      "name": "Terrace dining oak table",
-      "kind": "furniture",
-      "asset": "furniture/oak-dining-table-8ft",
-      "footprint": [
-        [
-          27.0,
-          65.15
-        ],
-        [
-          35.0,
-          65.15
-        ],
-        [
-          35.0,
-          68.85
-        ],
-        [
-          27.0,
-          68.85
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "Terrace dining chair",
-      "kind": "furniture",
-      "asset": "furniture/oak-upholstered-dining-chair",
-      "footprint": [
-        [
-          28.8764,
-          64.875
-        ],
-        [
-          27.1236,
-          64.875
-        ],
-        [
-          27.1236,
-          63.115
-        ],
-        [
-          28.8764,
-          63.115
-        ]
-      ],
-      "rotation": 3.1415927410125732
-    },
-    {
-      "name": "Terrace dining chair.001",
-      "kind": "furniture",
-      "asset": "furniture/oak-upholstered-dining-chair",
-      "footprint": [
-        [
-          27.1236,
-          69.125
-        ],
-        [
-          28.8764,
-          69.125
-        ],
-        [
-          28.8764,
-          70.885
-        ],
-        [
-          27.1236,
-          70.885
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "Terrace dining chair.002",
-      "kind": "furniture",
-      "asset": "furniture/oak-upholstered-dining-chair",
-      "footprint": [
-        [
-          31.8764,
-          64.875
-        ],
-        [
-          30.1236,
-          64.875
-        ],
-        [
-          30.1236,
-          63.115
-        ],
-        [
-          31.8764,
-          63.115
-        ]
-      ],
-      "rotation": 3.1415927410125732
-    },
-    {
-      "name": "Terrace dining chair.003",
-      "kind": "furniture",
-      "asset": "furniture/oak-upholstered-dining-chair",
-      "footprint": [
-        [
-          30.1236,
-          69.125
-        ],
-        [
-          31.8764,
-          69.125
-        ],
-        [
-          31.8764,
-          70.885
-        ],
-        [
-          30.1236,
-          70.885
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "Terrace dining chair.004",
-      "kind": "furniture",
-      "asset": "furniture/oak-upholstered-dining-chair",
-      "footprint": [
-        [
-          34.8764,
-          64.875
-        ],
-        [
-          33.1236,
-          64.875
-        ],
-        [
-          33.1236,
-          63.115
-        ],
-        [
-          34.8764,
-          63.115
-        ]
-      ],
-      "rotation": 3.1415927410125732
-    },
-    {
-      "name": "Terrace dining chair.005",
-      "kind": "furniture",
-      "asset": "furniture/oak-upholstered-dining-chair",
-      "footprint": [
-        [
-          33.1236,
-          69.125
-        ],
-        [
-          34.8764,
-          69.125
-        ],
-        [
-          34.8764,
-          70.885
-        ],
-        [
-          33.1236,
-          70.885
-        ]
-      ],
-      "rotation": 0.0
-    },
-    {
-      "name": "East cooking continuous stone",
+      "name": "West fitted double vanity",
       "kind": "counter",
       "rect": [
-        65.44897875447911,
-        46.49999886360068,
-        67.75119486130441,
-        57.799997605050955
+        8.550000003003698,
+        14.250000005006164,
+        10.749999619531506,
+        20.25000066581986
       ]
     },
     {
-      "name": "Honed stone cooking backsplash",
+      "name": "East fitted double vanity",
       "kind": "counter",
       "rect": [
-        67.66000131922443,
-        46.25000040049315,
-        67.75999945292635,
-        57.55000227079616
+        53.25000117144246,
+        14.250000005006164,
+        55.44999765911753,
+        20.25000066581986
       ]
     },
     {
-      "name": "Island preparation and social stone",
+      "name": "Guest vanity stone",
       "kind": "counter",
       "rect": [
-        57.2999944211304,
-        45.949999741681914,
-        61.000914085568404,
-        55.099997933455334
+        0.7499999848250641,
+        26.9999998448089,
+        2.9999999393002565,
+        29.000000065080137
       ]
     },
     {
-      "name": "West primary double vanity stone",
+      "name": "Refrigerator landing surface",
       "kind": "counter",
       "rect": [
-        8.25000012640565,
-        15.200001048290822,
-        10.500000374210787,
-        21.299999842806436
+        49.2500007309,
+        34.24999907886575,
+        51.25000095117123,
+        36.24999929913698
       ]
     },
     {
-      "name": "East primary double vanity stone",
+      "name": "Continuous cooking worktop",
       "kind": "counter",
       "rect": [
-        56.25000150184931,
-        15.200001048290822,
-        58.499997056375335,
-        21.299999842806436
+        61.16542916285397,
+        38.24999951940821,
+        63.24999601509314,
+        47.250000510628766
+      ]
+    },
+    {
+      "name": "Island preparation and seating stone",
+      "kind": "counter",
+      "rect": [
+        48.99999913893972,
+        40.40000006908507,
+        56.83333229205114,
+        43.89999732570698
+      ]
+    },
+    {
+      "name": "Laundry stain continuous fitted worktop",
+      "kind": "counter",
+      "rect": [
+        48.200001553913424,
+        30.000000175215753,
+        50.29999990788657,
+        33.0000005056226
+      ]
+    },
+    {
+      "name": "Pantry continuous corner return stone",
+      "kind": "counter",
+      "rect": [
+        50.75000089610342,
+        26.749998252848627,
+        53.74999809765753,
+        28.83333233710662
+      ]
+    },
+    {
+      "name": "Pantry continuous corner prep connection",
+      "kind": "counter",
+      "rect": [
+        50.74946899113692,
+        28.83333233710662,
+        52.83425173421544,
+        33.74999902379794
+      ]
+    },
+    {
+      "name": "Butler island fitted prep top",
+      "kind": "counter",
+      "rect": [
+        56.333329108130584,
+        29.749998583255476,
+        59.16666796826941,
+        31.749998803526708
       ]
     }
   ],
-  "site": [
-    {
-      "name": "Two parking spaces",
-      "kind": "parking",
-      "rect": [
-        71,
-        -30,
-        95,
-        28
-      ]
-    },
-    {
-      "name": "Rear terrace",
-      "kind": "terrace",
-      "rect": [
-        -1,
-        60,
-        69,
-        72.4
-      ]
-    },
-    {
-      "name": "Private entry path",
-      "kind": "path",
-      "rect": [
-        29.95,
-        -36,
-        38.05,
-        0
-      ]
-    },
-    {
-      "name": "Parking pedestrian link",
-      "kind": "path",
-      "rect": [
-        35,
-        -22.5,
-        79,
-        -17.5
-      ]
-    },
-    {
-      "name": "Road",
-      "kind": "road",
-      "rect": [
-        -41,
-        -50,
-        109,
-        -30
-      ]
-    },
-    {
-      "name": "Parking bay 1",
-      "kind": "parking",
-      "rect": [
-        73,
-        -9,
-        82,
-        11
-      ]
-    },
-    {
-      "name": "Parking bay 2",
-      "kind": "parking",
-      "rect": [
-        84,
-        -9,
-        93,
-        11
-      ]
-    },
-    {
-      "name": "West court planting",
-      "kind": "planting",
-      "rect": [
-        28.075,
-        13.5,
-        31.925,
-        32.5
-      ]
-    },
-    {
-      "name": "East court planting",
-      "kind": "planting",
-      "rect": [
-        36.075,
-        13.5,
-        39.925,
-        32.5
-      ]
-    },
-    {
-      "name": "Central maple planting",
-      "kind": "planting",
-      "rect": [
-        32.25,
-        22.25,
-        35.75,
-        25.75
-      ]
-    }
-  ],
+  "site": [],
   "plan_trees": [
     {
       "at": [
-        34,
-        24
+        28.8,
+        23.5
       ],
-      "radius": 7.1,
-      "name": "Japanese maple"
+      "radius": 3.35,
+      "name": "Patio-trained Meyer lemon, full native size; pruning/climate/root design unselected"
     }
   ],
   "roof": {
@@ -3506,14 +3751,74 @@
     "roof_ridge_ft": 18.5,
     "nominal_lining_eave_ft": 12.2,
     "nominal_lining_ridge_ft": 17.8,
-    "ridge_cover_underside_ft": 16.45,
+    "ridge_cover_underside_ft": 16.35,
     "rafter_cover_lower_chord_at_wall_ft": 10.73,
-    "rafter_peak_lower_chord_ft": 16.33,
+    "rafter_peak_lower_chord_ft": 16.2,
     "flat_bed_support_ft": 10,
     "connector_finished_ft": 12
   },
   "limitations": [
     "Site-specific concept only, not engineered or jurisdiction approved.",
     "Dimensions are gross wall grid unless specifically called clear."
-  ]
+  ],
+  "furnished_source": "Actual evaluated shared asset placements; planning reservations are separate",
+  "foundation": {
+    "finished_floor_ft": 0.0,
+    "exterior_grade_ft": -1.5,
+    "crawl_base_ft": -4.0,
+    "frame_underside_ft": -0.9,
+    "crawl_clear_height_ft": 3.1,
+    "court_terrace_ft": -0.08,
+    "root_soil_ft": -1.42,
+    "service_hatch_rect": [
+      0,
+      36.5,
+      0,
+      39.5
+    ],
+    "service_hatch_height_ft": 2.9,
+    "entry_ramp_rect": [
+      27.95,
+      -28,
+      36.05,
+      -4
+    ],
+    "entry_ramp_top_ft": [
+      -1.5,
+      -0.06
+    ],
+    "limitations": "Partly excavated kneeling crawlspace and dimensional service routes; foundation, drainage, HVAC and water systems unengineered",
+    "entry_landing_rect": [
+      27,
+      -4,
+      37,
+      0
+    ]
+  },
+  "auxiliary_service_enclosure": {
+    "gross_rect_ft": [
+      64,
+      30,
+      68,
+      34
+    ],
+    "gross_area_sqft": 16,
+    "finished_clear_ft": [
+      3,
+      3,
+      7
+    ],
+    "status": "Nonoccupied dimensional utility allowance; exact equipment and freeze-safe/air-managed system unselected"
+  },
+  "native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+  "courtyard_tree_soil": {
+    "top_ft": 1.1,
+    "rect_ft": [
+      26,
+      21,
+      29.3,
+      26
+    ],
+    "basis": "Raised soil within existing seat-height planter boundaries; ground-connected root zone, no crawlspace beneath"
+  }
 }

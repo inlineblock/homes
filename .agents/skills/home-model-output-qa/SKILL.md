@@ -35,6 +35,8 @@ Inspect paneled refrigerators obliquely to compare their finished panel plane wi
 
 Render PDF pages to images and inspect every page alongside its furnished plan: dimensions, labels, fixtures, openings, circulation, clipping, and embedded images must match the current scene. Fix defects and regenerate affected artifacts before promotion.
 
+Inspect cabinetry as complete runs in plan and oblique views. Verify inside-corner geometry/access, filler and end-panel allowances, aligned fronts, continuous counters/toe-kicks and reachable shelf contents. Exercise corner doors/mechanisms against neighboring pulls, drawers and the island; show actual usable storage instead of counting enclosed dead volume. Follow the [corner review](../../../docs/research/kitchen-bath-tiers.md#cabinet-runs-and-corners); Image Gen must preserve the resolved joinery.
+
 Promote only reviewed images and documents into stable `outputs/images/` and `outputs/plans/` filenames. Refresh dependent boards/previews, output index, home/root galleries, manifest, asset schedule, and design-review evidence together. Keep no output history/version folders; Git retains revisions. Report exactly which checks passed and which remain unresolved; neither rendering nor schema validation establishes engineering, code, or permit approval.
 
 ## Image Gen after native render review

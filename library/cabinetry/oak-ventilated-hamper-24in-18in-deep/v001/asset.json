@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "id": "cabinetry/oak-ventilated-hamper-24in-18in-deep",
+  "version": "v001",
+  "name": "oak ventilated hamper 24in 18in deep",
+  "units": "meters",
+  "dimensions_m": [
+    0.6096000075340271,
+    0.5006000250577927,
+    2.4384000301361084
+  ],
+  "bounds_m": {
+    "min": [
+      -0.30480000376701355,
+      -0.2720000147819519,
+      0.0
+    ],
+    "max": [
+      0.30480000376701355,
+      0.22860001027584076,
+      2.4384000301361084
+    ]
+  },
+  "state_bounds_m": {
+    "closed": {
+      "min": [
+        -0.30480000376701355,
+        -0.2720000147819519,
+        0.0
+      ],
+      "max": [
+        0.30480000376701355,
+        0.22860001027584076,
+        2.4384000301361084
+      ]
+    },
+    "open": {
+      "min": [
+        -0.30480000376701355,
+        -0.6276000142097473,
+        0.0
+      ],
+      "max": [
+        0.30480000376701355,
+        0.22860001027584076,
+        2.4384000301361084
+      ]
+    }
+  },
+  "nominal_carcass_dimensions_m": [
+    0.6096,
+    0.4572,
+    2.4384
+  ],
+  "blender": {
+    "collection": "oak-ventilated-hamper-24in-18in-deep | closed | v001",
+    "states": {
+      "closed": "oak-ventilated-hamper-24in-18in-deep | closed | v001",
+      "open": "oak-ventilated-hamper-24in-18in-deep | open | v001"
+    }
+  },
+  "placement": {
+    "origin": "Floor center nominal carcass XY Z0",
+    "front_direction": "-Y",
+    "up": "Z",
+    "allowed_scaling": "Rigid placement/rotation only; scale1"
+  },
+  "derived_from": {
+    "id": "cabinetry/oak-ventilated-hamper-2ft",
+    "version": "v001",
+    "changes": "Actual newly authored18in side/back/shelf panels and shortened drawer boxes or liner.24in width and full8ft tower; original34in hamper becomes8ft shelf tower. Same original bronze handle shape; no matrix scaling."
+  },
+  "dependencies": [
+    {
+      "id": "materials/coastal-white-oak",
+      "version": "v001"
+    }
+  ],
+  "installation": {
+    "mounting": "Level floor, host anti-tipfixing and tolerances",
+    "operating_envelope": {
+      "modeled_states": [
+        "closed",
+        "open"
+      ],
+      "intended_front_travel_m": 0.3556,
+      "operator_depth_beyond_open_front_m": 0.6,
+      "reserve_front_access_m": 0.9556,
+      "basis": "Actual original moving boxes shifted14in; separate600mm concept standing allowance; no manufacturer/hardware claim",
+      "host_open_state_checked": false
+    },
+    "service_requirements": [
+      "Host validates wall restraint, runner selection/loading, removal and usable standing space. Open front operation is not a simultaneous passing route."
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "rights": "Original Homes project geometry; attribution Homes project contributors",
+  "source": {
+    "kind": "original",
+    "generator": "tools/library/publish_shallow_dressing.py",
+    "command": "Blender -b --factory-startup --python tools/library/publish_shallow_dressing.py"
+  },
+  "software": {
+    "blender": "4.5.14 LTS"
+  },
+  "files": {
+    "blender": "oak-ventilated-hamper-24in-18in-deep.blend",
+    "preview": "preview.png",
+    "open_preview": "preview-open.png",
+    "validation": "validation.json"
+  }
+}

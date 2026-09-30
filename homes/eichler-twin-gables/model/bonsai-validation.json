@@ -1,9 +1,11 @@
 {
   "bonsai_import": "passed",
   "schema": "IFC4",
-  "imported_mesh_objects": 2000,
+  "imported_mesh_objects": 1966,
   "project": "Twin Gables Courtyard | Concept",
-  "source_blend_sha256": "de8b42f5d457c2332b92658a116c562ca89da1e44168826c2c78be50ccd2fe89",
-  "ifc_sha256": "43bf46d714d9a15f7335a9df71858ff59bf21875e8f8ef73190279bd715de6f2",
-  "limits": "Fresh import of classified concept meshes, not engineering or complete semantic BIM"
+  "source_blend_sha256": "7814870b835acdf6fec03e373c5314c20aa99422239274cc89677e08f5936257",
+  "ifc_sha256": "b200e5f71e045860c3f6603510d843387e26c2084e9de5689ead79ecacb35d0b",
+  "limits": "Fresh import of classified concept meshes, not engineering or complete semantic BIM",
+  "current_native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+  "metadata_equivalence": "metadata-equivalence.json"
 }

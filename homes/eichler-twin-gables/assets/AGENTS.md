@@ -1,0 +1,8 @@
+# Twin Gables asset adoption
+
+- Keep `README.md` as the actual adoption schedule for the reviewed native model, not a list of proposed purchases or candidate assets. Derive exact versions, instance counts and source hashes from the model owner's fresh-reopen receipts.
+- `project.json`, the saved native library links, `model/asset-pins.json` and this schedule must agree. Record direct components separately from linked material/hardware dependencies; do not count a transitive material as an installed appliance or cabinet.
+- Kitchen, butler-pantry and dressing cabinetry is fitted joinery. Reuse appropriate straight, corner and end modules with real dimensions; coordinate continuous fronts, toe-kicks, counters, fillers and door/drawer operation. Publish missing repeated components to the shared library before native adoption. Do not scale an unsuitable appliance or scatter generic boxes to fill a room.
+- Track new contributions and reused pins explicitly. Record bespoke fitted counters or enclosure geometry with its design reason; beds, plants, sinks, appliances and ordinary cabinet families remain shared assets.
+- Integrated refrigeration must use a cabinet-depth component and matching full-depth overhead joinery, with installation and opening allowances. Gable shades need operable native geometry and reachable controls. Record product selection and manufacturer-specific details as unresolved when only original generic concept geometry is available.
+- Preserve approved library versions. Improvements belong in a reviewed new version or family; update this home's pin only after inspecting the adopted result.

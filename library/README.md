@@ -269,7 +269,7 @@ Atrium 01 links four original roller-blind sizes, each with separate open and cl
 
 ## Dressing, library wall and utility options
 
-These original components are available as reviewed isolated assets for the compact Twin Gables layout study. They are **not yet adopted in a revised home**; the user is selecting a floor plan first. Actual host fit and operation must be checked after selection.
+These original components are available as reviewed shared assets. Compact Twin Gables uses selected dressing, library and laundry modules; its [actual adoption schedule](../homes/eichler-twin-gables/assets/README.md) identifies the exact versions and host checks. Availability in this catalog alone does not establish fit in another home.
 
 | Open dressing | Drawers and folded storage | Floor-to-ceiling bookcase | Premium laundry stack |
 | --- | --- | --- | --- |
@@ -295,3 +295,20 @@ Four original sink assemblies offer different uses; each links the same reusable
 | [![Slab backsplash with counter junction](surfaces/cream-veined-slab-backsplash-48x24/v001/installation-preview.png)](surfaces/cream-veined-slab-backsplash-48x24/v001/README.md) | [![Sage stacked tile above a counter](surfaces/sage-stacked-backsplash-12x24/v001/installation-preview.png)](surfaces/sage-stacked-backsplash-12x24/v001/README.md) | [![Ivory tile above a counter](surfaces/warm-ivory-handmade-tile-4in/v001/installation-preview.png)](surfaces/warm-ivory-handmade-tile-4in/v001/README.md) |
 
 Backsplash installation specimens show countertop joints and exposed-edge treatment using actual linked finishes. Backing, trims and counter supports in these specimens are illustrative host geometry, not included reusable assemblies. Heat/wet performance and installation suitability depend on selected products. Generators: `tools/library/publish_kitchen_sink_options.py` and `tools/library/publish_backsplash_options.py`; existing versions remain preserved.
+
+## Compact Twin Gables fitted options
+
+These original rigid components complete usable corners, shallow dressing storage, integrated refrigeration, bathing and privacy shading. They preserve their existing parent versions and link exact shared finishes. Native previews and fresh-link/operation receipts accompany each family; actual adoption is recorded in [Twin Gables](../homes/eichler-twin-gables/assets/README.md).
+
+| Flush refrigeration and full-depth upper | Usable pantry corner | U-shaped dressing corner | Courtyard sectional |
+| --- | --- | --- | --- |
+| [![Matching 25-inch refrigerator and upper enclosure](appliances/smoked-oak-integrated-fridge-pair-48in-25in/v001/preview-assembly.png)](appliances/smoked-oak-integrated-fridge-pair-48in-25in/v001/README.md) | [![Notched pantry cabinet with visible accessible shelves](cabinetry/notched-pantry-corner-36in/v001/preview.png)](cabinetry/notched-pantry-corner-36in/v001/README.md) | [![Open corner dressing storage](cabinetry/open-oak-closet-corner-24in/v001/preview.png)](cabinetry/open-oak-closet-corner-24in/v001/README.md) | [![Linked L-shaped outdoor seating](furniture/oak-outdoor-sectional-corner-36in/v001/preview-L-assembly.png)](furniture/oak-outdoor-sectional-corner-36in/v001/README.md) |
+
+- [48-inch integrated refrigerator pair](appliances/smoked-oak-integrated-fridge-pair-48in-25in/v001/README.md) and [matching full-depth overhead cabinet](cabinetry/smoked-oak-fridge-overcabinet-48in-25in/v001/README.md): 25-inch furniture depth including panels, aligned fronts and separate open native states. Pulls project beyond the panel. Manufacturer ventilation, hinge kits and installation remain unselected.
+- [36-inch notched pantry corner](cabinetry/notched-pantry-corner-36in/v001/README.md) and [24-inch open dressing corner](cabinetry/open-oak-closet-corner-24in/v001/README.md): real L-shaped shelves and accessible inner faces, rather than a solid box or counted dead corner.
+- [18-inch-deep dressing drawers](cabinetry/oak-dressing-drawers-shelves-24in-18in-deep/v001/README.md) and [shallow ventilated hamper](cabinetry/oak-ventilated-hamper-24in-18in-deep/v001/README.md): separate open collections, 14-inch travel and actual pull projections. Retain their operating and standing reservations.
+- [Back-to-wall 72-inch tub](fixtures/back-to-wall-tub-72in/v001/README.md), [deck-mounted filler](fixtures/deck-tub-filler-320/v001/README.md) and [compact bidet toilet concept](fixtures/compact-bidet-concept/v001/README.md): original unbranded geometry with actual cavities. They are not commercial CAD or product approvals; the host resolves plumbing, power, service, waterproofing and selected installation.
+- [Armless outdoor sectional module](furniture/oak-outdoor-sectional-armless-36in/v001/README.md) and [corner module](furniture/oak-outdoor-sectional-corner-36in/v001/README.md): coordinate an L-shaped seating group without merging a whole home's layout into the asset.
+- [Motorized gable-half shade](openings/twin-gable-half-shade-144p6in/v001/README.md) and [lower-window roller](openings/roller-79p2in-110p4in/v001/README.md): open and closed native collections with glazing coverage. Final supplier mechanisms, power and service access remain host/product decisions.
+
+Generators: `tools/library/publish_twin_gables_fitted.py`, `publish_twin_compact_refrigeration.py`, `publish_shallow_dressing.py` and `publish_modular_courtyard_seating.py`.

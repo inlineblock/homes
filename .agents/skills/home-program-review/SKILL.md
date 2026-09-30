@@ -31,6 +31,8 @@ For paneled integrated refrigeration, use the [flush-placement guidance](../../.
 
 ## Verify and record
 
+For fitted kitchen, pantry or laundry storage, follow [cabinet-run and corner guidance](../../../docs/research/kitchen-bath-tiers.md#cabinet-runs-and-corners). Review the complete run and enlarged joinery plan: corner access, module widths, fillers/end panels, continuous worktops, opening fronts and occupied aisles. Do not accept isolated collision-free boxes as a cabinet design. Record missing corner library assets for contribution rather than weakening the layout to fit the inventory.
+
 Inspect front, rear, side/roof and relevant interior renders alongside current drawings. Record observed defects, measured checks, fixes and remaining decisions in `design-review.md`; update `program.md`, `project.json` and the asset-use schedule together.
 
 Keep modeled geometry, dimensioned reservations, manufacturer selection, engineering, approval and field verification distinct. A route test is not accessibility approval. Open functional failures prevent a resolved review; unverified professional/site decisions remain explicit.

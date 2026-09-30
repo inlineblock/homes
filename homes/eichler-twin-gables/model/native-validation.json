@@ -1,180 +1,180 @@
 {
-  "model_sha256": "de8b42f5d457c2332b92658a116c562ca89da1e44168826c2c78be50ccd2fe89",
+  "model_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
   "blender": "4.5.14 LTS",
-  "area_sqft": 3360.0,
+  "area_sqft": 2920.0,
   "room_program": [
     [
       "Primary suite west",
       [
-        0,
-        0,
-        20,
-        15
+        0.75,
+        0.75,
+        19.25,
+        13.75
       ],
       "vault"
     ],
     [
-      "West dressing",
+      "West ensuite",
       [
-        0,
-        15,
-        8,
-        28
+        0.75,
+        14.25,
+        10.75,
+        26.25
       ],
       10
     ],
     [
-      "West ensuite",
+      "West dressing",
       [
-        8,
-        15,
-        20,
-        28
+        11.25,
+        14.25,
+        19.25,
+        23.25
       ],
       10
     ],
     [
       "Primary suite east",
       [
-        48,
-        0,
-        68,
-        15
+        44.75,
+        0.75,
+        63.25,
+        13.75
       ],
       "vault"
     ],
     [
-      "East dressing",
+      "East ensuite",
       [
-        48,
-        15,
-        56,
-        28
+        53.25,
+        14.25,
+        63.25,
+        26.25
       ],
       10
     ],
     [
-      "East ensuite",
+      "East dressing",
       [
-        56,
-        15,
-        68,
-        28
+        44.75,
+        14.25,
+        52.75,
+        23.25
       ],
       10
     ],
     [
       "Office / guest",
       [
-        0,
-        28,
-        20,
-        42
+        7.25,
+        26.75,
+        19.25,
+        35.25
+      ],
+      10
+    ],
+    [
+      "Office closet / study alcove",
+      [
+        11.25,
+        23.75,
+        19.25,
+        26.25
       ],
       10
     ],
     [
       "Guest bath",
       [
-        13,
-        28,
-        20,
-        36
+        0.75,
+        26.75,
+        6.75,
+        35.25
       ],
       10
     ],
     [
       "Laundry",
       [
-        48,
-        28,
-        58,
-        42
+        44.75,
+        23.75,
+        50.25,
+        33.75
       ],
       10
     ],
     [
-      "Pantry",
+      "Butlers pantry",
       [
-        58,
-        32,
-        68,
-        42
-      ],
-      10
-    ],
-    [
-      "Mechanical",
-      [
-        58,
-        28,
-        68,
-        32
+        50.75,
+        26.75,
+        63.25,
+        35.75
       ],
       10
     ],
     [
       "West gallery",
       [
-        20,
-        0,
-        24,
-        42
+        19.75,
+        0.75,
+        24.75,
+        35.25
       ],
       10
     ],
     [
       "East gallery",
       [
-        44,
-        0,
-        48,
-        42
+        39.25,
+        0.75,
+        44.25,
+        35.25
       ],
       10
     ],
     [
       "Entry",
       [
-        24,
-        0,
-        44,
-        6
+        25.25,
+        0.75,
+        38.75,
+        6.75
       ],
       12
     ],
     [
       "Living",
       [
-        0,
-        42,
-        24,
-        60
+        0.75,
+        36.25,
+        25.0,
+        49.25
       ],
       "vault"
     ],
     [
       "Dining",
       [
-        24,
-        42,
-        44,
-        60
+        25.0,
+        27.5,
+        39.0,
+        49.25
       ],
       12
     ],
     [
       "Kitchen",
       [
-        44,
-        42,
-        68,
-        60
+        39.0,
+        36.25,
+        63.25,
+        49.25
       ],
       "vault"
     ]
   ],
-  "scene_objects": 2424,
+  "scene_objects": 2484,
   "cameras": [
     "01-front",
     "02-rear",
@@ -184,19 +184,41 @@
     "06-courtyard",
     "07-primary",
     "08-primary-bath",
+    "13-dressing",
+    "15-butlers-pantry",
+    "19-laundry",
     "09-rear-terrace",
+    "10-roof-site",
     "11-east-primary",
     "12-east-bath",
     "14-bath-detail",
-    "13-dressing",
-    "10-roof-site"
+    "16-library-wall",
+    "17-wc-detail",
+    "18-office-guest",
+    "20-entry",
+    "21-gable-shades-closed",
+    "22-roof-section",
+    "23-crawl-access",
+    "24-east-dressing"
   ],
   "asset_links": [
+    {
+      "id": "materials/aged-brass",
+      "version": "v001",
+      "path": "../../library/materials/aged-brass/v001/aged-brass.blend",
+      "sha256": "91809fd13801b3da78f795dc47e554f53bfe3ca8dbe5ef90f301aaec157a1b65"
+    },
     {
       "id": "openings/angled-cedar-privacy-screen-2000x2800",
       "version": "v001",
       "path": "../../library/openings/angled-cedar-privacy-screen-2000x2800/v001/angled-cedar-privacy-screen-2000x2800.blend",
       "sha256": "3bd96390015b41efd4e8b36c54d6b07f13a8ffbaf442ae7b9e88caf15b67193b"
+    },
+    {
+      "id": "fixtures/back-to-wall-tub-72in",
+      "version": "v001",
+      "path": "../../library/fixtures/back-to-wall-tub-72in/v001/back-to-wall-tub-72in.blend",
+      "sha256": "22c0a1d86a524e610e748b8b643c169bbc8a7ab592fd6a743c6228083bae15bd"
     },
     {
       "id": "hardware/bar-pull-satin-bronze",
@@ -265,6 +287,30 @@
       "sha256": "6ee0e89f44d0befb4d0721aa455c1b900f9f0033a69fa5d73cc37f53562eb6b5"
     },
     {
+      "id": "fixtures/compact-bidet-concept",
+      "version": "v001",
+      "path": "../../library/fixtures/compact-bidet-concept/v001/compact-bidet-concept.blend",
+      "sha256": "cbd53accfe5f5d8b72a3476a4c8f69e54181ebba432ffc63afb9422a20f70012"
+    },
+    {
+      "id": "materials/cream-cabinet-enamel",
+      "version": "v001",
+      "path": "../../library/materials/cream-cabinet-enamel/v001/cream-cabinet-enamel.blend",
+      "sha256": "fe57ac853800d89416b026103c0cfb67555afa0cc6a8c2ce224ec2444c6c7f60"
+    },
+    {
+      "id": "cabinetry/cream-inset-glazed-upper-36in",
+      "version": "v001",
+      "path": "../../library/cabinetry/cream-inset-glazed-upper-36in/v001/cream-inset-glazed-upper-36in.blend",
+      "sha256": "8fe6dbd8ff0c9f2693e513e8b2fa82fdc18bcbb45b8a0e4502ad636a049d1157"
+    },
+    {
+      "id": "fixtures/deck-tub-filler-320",
+      "version": "v001",
+      "path": "../../library/fixtures/deck-tub-filler-320/v001/deck-tub-filler-320.blend",
+      "sha256": "33f43ce30622fe19bc38b8951c99b91edb9c99d52d85c758e4510cddfcfd5a55"
+    },
+    {
       "id": "hardware/door-lever-satin-bronze",
       "version": "v001",
       "path": "../../library/hardware/door-lever-satin-bronze/v001/door-lever-satin-bronze.blend",
@@ -277,16 +323,16 @@
       "sha256": "53adcc099ade06885990a9447b0782317d1614ad8efa349a7a35aa41c176cb91"
     },
     {
-      "id": "fixtures/freestanding-tub-72in",
+      "id": "hardware/flush-pull-satin-bronze",
       "version": "v001",
-      "path": "../../library/fixtures/freestanding-tub-72in/v001/freestanding-tub-72in.blend",
-      "sha256": "efdd8229a1bb95728403707696f0bdacf54ccf0dfa03a3335ba0aa6ace081117"
+      "path": "../../library/hardware/flush-pull-satin-bronze/v001/flush-pull-satin-bronze.blend",
+      "sha256": "04e41981f803b21b570a518503772ed77f488d5c6c61e4156e5ee378093d4f0d"
     },
     {
-      "id": "appliances/front-loading-laundry-600",
+      "id": "fixtures/full-length-bronze-mirror-24x72",
       "version": "v001",
-      "path": "../../library/appliances/front-loading-laundry-600/v001/front-loading-laundry-600.blend",
-      "sha256": "db5e664d6685252a9214a96406ac6a4193ecb7848108a3c751d28ed4158c4373"
+      "path": "../../library/fixtures/full-length-bronze-mirror-24x72/v001/full-length-bronze-mirror-24x72.blend",
+      "sha256": "6d696599116176a46b0877cc1c51122ad6d5773335b3dc120d42db80d2775384"
     },
     {
       "id": "surfaces/honed-limestone-paver-4ft",
@@ -295,22 +341,28 @@
       "sha256": "b12c1a0a3fc1d1dae16a1c87135b5b7cf486dc82fad6165ae3a52e3414b408ee"
     },
     {
+      "id": "surfaces/honed-limestone-wall-panel-4x2",
+      "version": "v001",
+      "path": "../../library/surfaces/honed-limestone-wall-panel-4x2/v001/honed-limestone-wall-panel-4x2.blend",
+      "sha256": "591cbaa48b25c0615107d048572243b4a629d0fdb1cf9e82fc25bca55525552a"
+    },
+    {
       "id": "appliances/induction-cooktop-36in",
       "version": "v001",
       "path": "../../library/appliances/induction-cooktop-36in/v001/induction-cooktop-36in.blend",
       "sha256": "7d21dd9ab4d086e30b783027c6f7426fe43f7823e90805780a3e481296d87e3a"
     },
     {
-      "id": "landscape/japanese-laceleaf-maple",
-      "version": "v001",
-      "path": "../../library/landscape/japanese-laceleaf-maple/v001/japanese-laceleaf-maple.blend",
-      "sha256": "7466bded96b40f9d3c8fb4fe760ecff3478d3e0fd24cbddd52ee3c63ba75f6bf"
-    },
-    {
       "id": "fixtures/kitchen-sink-mixer-650",
       "version": "v002",
       "path": "../../library/fixtures/kitchen-sink-mixer-650/v002/kitchen-sink-mixer-650.blend",
       "sha256": "3335b5ed6ae652446300e01555328d2e21d6ae81b7f4471f79f941bffde28f20"
+    },
+    {
+      "id": "landscape/lemon-tree",
+      "version": "v001",
+      "path": "../../library/landscape/lemon-tree/v001/lemon-tree.blend",
+      "sha256": "9acca1bcf0d186b46773d10237c5b7b3542976d07b61067f23d3aa3d9d89a1b9"
     },
     {
       "id": "fixtures/lighting-recessed-downlight-3in",
@@ -325,6 +377,12 @@
       "sha256": "7c04b4320d3538c3aab2fd908cae1b733136a4868d891681754a84dd6f291738"
     },
     {
+      "id": "cabinetry/notched-pantry-corner-36in",
+      "version": "v001",
+      "path": "../../library/cabinetry/notched-pantry-corner-36in/v001/notched-pantry-corner-36in.blend",
+      "sha256": "500e2a61b5107a3d9b46cc25acdbd74d194bdf9861201b8a90d3b73b19cb9aa2"
+    },
+    {
       "id": "furniture/oak-dining-table-8ft",
       "version": "v001",
       "path": "../../library/furniture/oak-dining-table-8ft/v001/oak-dining-table-8ft.blend",
@@ -335,6 +393,18 @@
       "version": "v001",
       "path": "../../library/cabinetry/oak-drawer-base-2ft/v001/oak-drawer-base-2ft.blend",
       "sha256": "917240ff1861839ad0ba2cc7aa6355c8705526ce4e0657a4d9fa184814633860"
+    },
+    {
+      "id": "cabinetry/oak-dressing-drawers-shelves-24in-18in-deep",
+      "version": "v001",
+      "path": "../../library/cabinetry/oak-dressing-drawers-shelves-24in-18in-deep/v001/oak-dressing-drawers-shelves-24in-18in-deep.blend",
+      "sha256": "1cba345fe5101f74090ad2c2dea4dedd9d0a97ea3c1b4e3f2fcf3021d948e865"
+    },
+    {
+      "id": "cabinetry/oak-full-height-bookcase-2ft",
+      "version": "v001",
+      "path": "../../library/cabinetry/oak-full-height-bookcase-2ft/v001/oak-full-height-bookcase-2ft.blend",
+      "sha256": "9d0d50f1b9fc67d90cb0782bc2b79b0cd6cd8229ad587b51e2fa981d13d66636"
     },
     {
       "id": "cabinetry/oak-linen-cabinet-2ft",
@@ -355,10 +425,34 @@
       "sha256": "f41a484de4f6e5c8251641910b5935cdbaa51210334b1027925b42fb66727166"
     },
     {
+      "id": "cabinetry/oak-open-double-hang-2ft",
+      "version": "v001",
+      "path": "../../library/cabinetry/oak-open-double-hang-2ft/v001/oak-open-double-hang-2ft.blend",
+      "sha256": "1af5a5f838492ccdf8682651e2fecb21e2092174f5d23c2813dda8f84304d7ea"
+    },
+    {
+      "id": "cabinetry/oak-open-long-hang-2ft",
+      "version": "v001",
+      "path": "../../library/cabinetry/oak-open-long-hang-2ft/v001/oak-open-long-hang-2ft.blend",
+      "sha256": "e6fb1ffcbbc650fe492a56a5349b9b265d0d5ce4dd5830b50d792f53c5c96f19"
+    },
+    {
       "id": "furniture/oak-open-nightstand",
       "version": "v001",
       "path": "../../library/furniture/oak-open-nightstand/v001/oak-open-nightstand.blend",
       "sha256": "574fcfd3b9c7ef966e12166b3459a188d8d83424d6c499badf8a73c2f431ee9b"
+    },
+    {
+      "id": "furniture/oak-outdoor-sectional-armless-36in",
+      "version": "v001",
+      "path": "../../library/furniture/oak-outdoor-sectional-armless-36in/v001/oak-outdoor-sectional-armless-36in.blend",
+      "sha256": "68c507083e4a7b0762f2c888e5c9bb9d6ec2ffed93b7b6638b47220aee8da9e4"
+    },
+    {
+      "id": "furniture/oak-outdoor-sectional-corner-36in",
+      "version": "v001",
+      "path": "../../library/furniture/oak-outdoor-sectional-corner-36in/v001/oak-outdoor-sectional-corner-36in.blend",
+      "sha256": "11579e4c660be9cbadabca6ffb98ec20a060b6cf6925ac8b2fb1950d75413251"
     },
     {
       "id": "furniture/oak-rounded-coffee-table",
@@ -367,16 +461,22 @@
       "sha256": "ae1ea50fce66217e66bdfc995996f361e5362c5616eb630c66238bfa998cc929"
     },
     {
-      "id": "cabinetry/oak-shelving-2ft",
+      "id": "cabinetry/oak-shoe-tower-2ft",
       "version": "v001",
-      "path": "../../library/cabinetry/oak-shelving-2ft/v001/oak-shelving-2ft.blend",
-      "sha256": "05165cfbf2bc95d570ec79dcdd404f8f63babda448a778399cb72ec98d0dcbf4"
+      "path": "../../library/cabinetry/oak-shoe-tower-2ft/v001/oak-shoe-tower-2ft.blend",
+      "sha256": "c044a7a280db4cb2bffd27861cf80c2a40e20d5e2173179f1cb02202c80315c3"
     },
     {
       "id": "furniture/oak-upholstered-dining-chair",
       "version": "v001",
       "path": "../../library/furniture/oak-upholstered-dining-chair/v001/oak-upholstered-dining-chair.blend",
       "sha256": "ce9c973cfa586d41dcefbd6de99cde72a76e8f17c3c17d4f02ef63556a2fb3ac"
+    },
+    {
+      "id": "cabinetry/oak-ventilated-hamper-24in-18in-deep",
+      "version": "v001",
+      "path": "../../library/cabinetry/oak-ventilated-hamper-24in-18in-deep/v001/oak-ventilated-hamper-24in-18in-deep.blend",
+      "sha256": "c042beefab6af55e9507a26eff0612b16fc9bfbb63b8a43f7fa0124f60d92833"
     },
     {
       "id": "cabinetry/oak-wardrobe-2ft",
@@ -403,10 +503,34 @@
       "sha256": "63508ff52ab2591cad1cbcb864a028b4d81794125bd937dccbabaf000ce2a453"
     },
     {
+      "id": "cabinetry/open-oak-closet-corner-24in",
+      "version": "v001",
+      "path": "../../library/cabinetry/open-oak-closet-corner-24in/v001/open-oak-closet-corner-24in.blend",
+      "sha256": "cdfaa23919877d0669eaf9d60b2747efeb27cd9d1e72804f9dfe954f67444bfd"
+    },
+    {
       "id": "landscape/ornamental-grass-clump",
       "version": "v002",
       "path": "../../library/landscape/ornamental-grass-clump/v002/ornamental-grass-clump.blend",
       "sha256": "a53f2d7150afffa77295d3ebff7fb9b12539d19f1287fe810e6c5c87dfc94e7c"
+    },
+    {
+      "id": "appliances/premium-stacked-laundry-596",
+      "version": "v001",
+      "path": "../../library/appliances/premium-stacked-laundry-596/v001/premium-stacked-laundry-596.blend",
+      "sha256": "7106e4121d2f0386d02a308e9b15926c0ff68eb113b8ece9510f15075b211b12"
+    },
+    {
+      "id": "openings/roller-79p2in-110p4in",
+      "version": "v001",
+      "path": "../../library/openings/roller-79p2in-110p4in/v001/roller-79p2in-110p4in.blend",
+      "sha256": "3d6c8b2d4c58d7a1c15f0a8cc1477aa920f90718d9971ae1b263aa77dc14892b"
+    },
+    {
+      "id": "hardware/round-knob-aged-brass-1p125in",
+      "version": "v001",
+      "path": "../../library/hardware/round-knob-aged-brass-1p125in/v001/round-knob-aged-brass-1p125in.blend",
+      "sha256": "c92ea960c45cab3db40a8faf667418bea8aa1eeb7899a1cba6413ad40b080b39"
     },
     {
       "id": "landscape/sage-shrub",
@@ -433,6 +557,18 @@
       "sha256": "eddd78e4535c53861a608968f8c777d1fa08cc5b45a8af79557d2315089459cb"
     },
     {
+      "id": "cabinetry/smoked-oak-fridge-overcabinet-48in-25in",
+      "version": "v001",
+      "path": "../../library/cabinetry/smoked-oak-fridge-overcabinet-48in-25in/v001/smoked-oak-fridge-overcabinet-48in-25in.blend",
+      "sha256": "e6f6e550eebb4e9458f65e9203ef145bf7788513fc71cf13da2d46dbd3d4c741"
+    },
+    {
+      "id": "appliances/smoked-oak-integrated-fridge-pair-48in-25in",
+      "version": "v001",
+      "path": "../../library/appliances/smoked-oak-integrated-fridge-pair-48in-25in/v001/smoked-oak-integrated-fridge-pair-48in-25in.blend",
+      "sha256": "927e63fe16cc3f4e050d60e35472e96b5a7a0c3cea7637ff2bbb50c3e083c7fb"
+    },
+    {
       "id": "cabinetry/smoked-oak-oven-base-36in",
       "version": "v001",
       "path": "../../library/cabinetry/smoked-oak-oven-base-36in/v001/smoked-oak-oven-base-36in.blend",
@@ -443,12 +579,6 @@
       "version": "v001",
       "path": "../../library/appliances/smoked-oak-panel-ready-dishwasher-24in/v001/smoked-oak-panel-ready-dishwasher-24in.blend",
       "sha256": "5263065a4cf6b4cf06f1ccd40e35e7d7a9ae4de2e6af41e8fd0dfd7ba9d5ff69"
-    },
-    {
-      "id": "appliances/smoked-oak-panel-ready-fridge-48in",
-      "version": "v001",
-      "path": "../../library/appliances/smoked-oak-panel-ready-fridge-48in/v001/smoked-oak-panel-ready-fridge-48in.blend",
-      "sha256": "5cdaa612d9fa43c5946ea0c27788359efa0d8a87525fadfaf6401161f14b5fed"
     },
     {
       "id": "cabinetry/smoked-oak-pantry-shelf-2ft",
@@ -475,10 +605,10 @@
       "sha256": "2ef1a4667c2c6f672ef5b7269a529a9624b6ea82f24fd4647a3b9bc4b1972ce5"
     },
     {
-      "id": "fixtures/toilet-elongated",
+      "id": "openings/twin-gable-half-shade-144p6in",
       "version": "v001",
-      "path": "../../library/fixtures/toilet-elongated/v001/toilet-elongated.blend",
-      "sha256": "9f0b645716077ce4b85707495294a5287a9b4dfa73a90a5b57f46ad29a8a3dab"
+      "path": "../../library/openings/twin-gable-half-shade-144p6in/v001/twin-gable-half-shade-144p6in.blend",
+      "sha256": "8820c2b28bd6a6488d7b075aefdd3d3e3248f4e8708b47452a4bdbec603d0446"
     },
     {
       "id": "fixtures/vanity-basin-mixer-mirror",

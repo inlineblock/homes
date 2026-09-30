@@ -1,0 +1,12 @@
+{
+  "basin_opening_ray_checked": false,
+  "through_drain_not_modeled": false,
+  "fresh_linked_instance_checked": true,
+  "ray_opening_checked": true,
+  "fresh_reopen": true,
+  "bounds_checked": true,
+  "dependencies_resolved": true,
+  "native_CPU_preview": true,
+  "host_integration_checked": false,
+  "native_sha256": "500e2a61b5107a3d9b46cc25acdbd74d194bdf9861201b8a90d3b73b19cb9aa2"
+}

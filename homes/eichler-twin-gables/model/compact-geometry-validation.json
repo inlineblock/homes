@@ -1,0 +1,1081 @@
+{
+  "dependencies": [
+    {
+      "path": "library/materials/aged-brass/v001/aged-brass.blend",
+      "sha256": "91809fd13801b3da78f795dc47e554f53bfe3ca8dbe5ef90f301aaec157a1b65"
+    },
+    {
+      "path": "library/openings/angled-cedar-privacy-screen-2000x2800/v001/angled-cedar-privacy-screen-2000x2800.blend",
+      "sha256": "3bd96390015b41efd4e8b36c54d6b07f13a8ffbaf442ae7b9e88caf15b67193b"
+    },
+    {
+      "path": "library/fixtures/back-to-wall-tub-72in/v001/back-to-wall-tub-72in.blend",
+      "sha256": "22c0a1d86a524e610e748b8b643c169bbc8a7ab592fd6a743c6228083bae15bd"
+    },
+    {
+      "path": "library/hardware/bar-pull-satin-bronze/v001/bar-pull-satin-bronze.blend",
+      "sha256": "b8f002f4b5ffc139fad0c3fbaf6b5af41b0b509f22b18d00aac543fabab09147"
+    },
+    {
+      "path": "library/landscape/broad-canopy-oak/v001/broad-canopy-oak.blend",
+      "sha256": "4627efe4276b6b4d10469574eb1ec2298d3fec301601fc9ca622d3ba76a88555"
+    },
+    {
+      "path": "library/materials/bronze-gray-standing-seam/v001/bronze-gray-standing-seam.blend",
+      "sha256": "3fc2f9e7a5ab6d958e5472212bc1cfb13a425271a396a1ebd842e6b2adaf4650"
+    },
+    {
+      "path": "library/appliances/built-in-oven-30in/v001/built-in-oven-30in.blend",
+      "sha256": "4eb8322faac8c525989c955670cc1b6acf208aa0cf207fc047d3810c58f41935"
+    },
+    {
+      "path": "library/assemblies/cedar-steel-beam-cover-300x400/v001/cedar-steel-beam-cover-300x400.blend",
+      "sha256": "535204acf23b67cbafb9ed4883d55ab871c82d1df13f3587cb281a90f14b4b05"
+    },
+    {
+      "path": "library/materials/charcoal-facade-panel/v001/charcoal-facade-panel.blend",
+      "sha256": "f76ea666644d231f96296ab7688ad3194557c269ed25c6c56b9955c3fcd990e9"
+    },
+    {
+      "path": "library/materials/charcoal-standing-seam/v002/charcoal-standing-seam.blend",
+      "sha256": "8b29753fdd25e1ce1e961a247bea394934aa93caa9b17d32411b3b7b4e5d970e"
+    },
+    {
+      "path": "library/materials/coastal-honed-limestone/v001/coastal-honed-limestone.blend",
+      "sha256": "d48d36f0e76c274334346f0f133cd256676242c72200f0d5c826a49d51874162"
+    },
+    {
+      "path": "library/furniture/coastal-outdoor-lounge-chair/v001/coastal-outdoor-lounge-chair.blend",
+      "sha256": "aef2a991c01bef4608969d0cee26a759cf6878d0c02df6172d0cb6cb83bf9711"
+    },
+    {
+      "path": "library/furniture/coastal-outdoor-sofa/v001/coastal-outdoor-sofa.blend",
+      "sha256": "6e1e7c7131aed807b8331d2dc0f741efca9800d6bbe516b3c46e55e2c2b9d7c7"
+    },
+    {
+      "path": "library/materials/coastal-white-oak/v001/coastal-white-oak.blend",
+      "sha256": "6ee0e89f44d0befb4d0721aa455c1b900f9f0033a69fa5d73cc37f53562eb6b5"
+    },
+    {
+      "path": "library/fixtures/compact-bidet-concept/v001/compact-bidet-concept.blend",
+      "sha256": "cbd53accfe5f5d8b72a3476a4c8f69e54181ebba432ffc63afb9422a20f70012"
+    },
+    {
+      "path": "library/materials/cream-cabinet-enamel/v001/cream-cabinet-enamel.blend",
+      "sha256": "fe57ac853800d89416b026103c0cfb67555afa0cc6a8c2ce224ec2444c6c7f60"
+    },
+    {
+      "path": "library/cabinetry/cream-inset-glazed-upper-36in/v001/cream-inset-glazed-upper-36in.blend",
+      "sha256": "8fe6dbd8ff0c9f2693e513e8b2fa82fdc18bcbb45b8a0e4502ad636a049d1157"
+    },
+    {
+      "path": "library/fixtures/deck-tub-filler-320/v001/deck-tub-filler-320.blend",
+      "sha256": "33f43ce30622fe19bc38b8951c99b91edb9c99d52d85c758e4510cddfcfd5a55"
+    },
+    {
+      "path": "library/hardware/door-lever-satin-bronze/v001/door-lever-satin-bronze.blend",
+      "sha256": "48e9268756f5e31521b71bfa74a1fcd3e5bc0f86ba2221dabb9679baba503b37"
+    },
+    {
+      "path": "library/landscape/flowering-perennial-clump/v001/flowering-perennial-clump.blend",
+      "sha256": "53adcc099ade06885990a9447b0782317d1614ad8efa349a7a35aa41c176cb91"
+    },
+    {
+      "path": "library/hardware/flush-pull-satin-bronze/v001/flush-pull-satin-bronze.blend",
+      "sha256": "04e41981f803b21b570a518503772ed77f488d5c6c61e4156e5ee378093d4f0d"
+    },
+    {
+      "path": "library/fixtures/full-length-bronze-mirror-24x72/v001/full-length-bronze-mirror-24x72.blend",
+      "sha256": "6d696599116176a46b0877cc1c51122ad6d5773335b3dc120d42db80d2775384"
+    },
+    {
+      "path": "library/surfaces/honed-limestone-paver-4ft/v001/honed-limestone-paver-4ft.blend",
+      "sha256": "b12c1a0a3fc1d1dae16a1c87135b5b7cf486dc82fad6165ae3a52e3414b408ee"
+    },
+    {
+      "path": "library/surfaces/honed-limestone-wall-panel-4x2/v001/honed-limestone-wall-panel-4x2.blend",
+      "sha256": "591cbaa48b25c0615107d048572243b4a629d0fdb1cf9e82fc25bca55525552a"
+    },
+    {
+      "path": "library/appliances/induction-cooktop-36in/v001/induction-cooktop-36in.blend",
+      "sha256": "7d21dd9ab4d086e30b783027c6f7426fe43f7823e90805780a3e481296d87e3a"
+    },
+    {
+      "path": "library/fixtures/kitchen-sink-mixer-650/v002/kitchen-sink-mixer-650.blend",
+      "sha256": "3335b5ed6ae652446300e01555328d2e21d6ae81b7f4471f79f941bffde28f20"
+    },
+    {
+      "path": "library/landscape/lemon-tree/v001/lemon-tree.blend",
+      "sha256": "9acca1bcf0d186b46773d10237c5b7b3542976d07b61067f23d3aa3d9d89a1b9"
+    },
+    {
+      "path": "library/fixtures/lighting-recessed-downlight-3in/v001/lighting-recessed-downlight-3in.blend",
+      "sha256": "6dc13157472109ec534b33bed53bff58456485fce4183d2ae18889feeb675e25"
+    },
+    {
+      "path": "library/furniture/linen-three-seat-sofa/v001/linen-three-seat-sofa.blend",
+      "sha256": "7c04b4320d3538c3aab2fd908cae1b733136a4868d891681754a84dd6f291738"
+    },
+    {
+      "path": "library/cabinetry/notched-pantry-corner-36in/v001/notched-pantry-corner-36in.blend",
+      "sha256": "500e2a61b5107a3d9b46cc25acdbd74d194bdf9861201b8a90d3b73b19cb9aa2"
+    },
+    {
+      "path": "library/furniture/oak-dining-table-8ft/v001/oak-dining-table-8ft.blend",
+      "sha256": "c73a04577bca8baa0fa589dba31cb0abc052b3c206938ffb151ce92d88f56d47"
+    },
+    {
+      "path": "library/cabinetry/oak-drawer-base-2ft/v001/oak-drawer-base-2ft.blend",
+      "sha256": "917240ff1861839ad0ba2cc7aa6355c8705526ce4e0657a4d9fa184814633860"
+    },
+    {
+      "path": "library/cabinetry/oak-dressing-drawers-shelves-24in-18in-deep/v001/oak-dressing-drawers-shelves-24in-18in-deep.blend",
+      "sha256": "1cba345fe5101f74090ad2c2dea4dedd9d0a97ea3c1b4e3f2fcf3021d948e865"
+    },
+    {
+      "path": "library/cabinetry/oak-full-height-bookcase-2ft/v001/oak-full-height-bookcase-2ft.blend",
+      "sha256": "9d0d50f1b9fc67d90cb0782bc2b79b0cd6cd8229ad587b51e2fa981d13d66636"
+    },
+    {
+      "path": "library/cabinetry/oak-linen-cabinet-2ft/v001/oak-linen-cabinet-2ft.blend",
+      "sha256": "2f088748453bb05c4fbd5c4293a999ccc86f68e40c7220cca1d7cb13c44934d7"
+    },
+    {
+      "path": "library/furniture/oak-linen-king-bed/v001/oak-linen-king-bed.blend",
+      "sha256": "6b5659876fad5be81ba62cd627e2fd14bfcf9d1e56838551c4ce3b32632f7112"
+    },
+    {
+      "path": "library/furniture/oak-linen-queen-bed/v001/oak-linen-queen-bed.blend",
+      "sha256": "f41a484de4f6e5c8251641910b5935cdbaa51210334b1027925b42fb66727166"
+    },
+    {
+      "path": "library/cabinetry/oak-open-double-hang-2ft/v001/oak-open-double-hang-2ft.blend",
+      "sha256": "1af5a5f838492ccdf8682651e2fecb21e2092174f5d23c2813dda8f84304d7ea"
+    },
+    {
+      "path": "library/cabinetry/oak-open-long-hang-2ft/v001/oak-open-long-hang-2ft.blend",
+      "sha256": "e6fb1ffcbbc650fe492a56a5349b9b265d0d5ce4dd5830b50d792f53c5c96f19"
+    },
+    {
+      "path": "library/furniture/oak-open-nightstand/v001/oak-open-nightstand.blend",
+      "sha256": "574fcfd3b9c7ef966e12166b3459a188d8d83424d6c499badf8a73c2f431ee9b"
+    },
+    {
+      "path": "library/furniture/oak-outdoor-sectional-armless-36in/v001/oak-outdoor-sectional-armless-36in.blend",
+      "sha256": "68c507083e4a7b0762f2c888e5c9bb9d6ec2ffed93b7b6638b47220aee8da9e4"
+    },
+    {
+      "path": "library/furniture/oak-outdoor-sectional-corner-36in/v001/oak-outdoor-sectional-corner-36in.blend",
+      "sha256": "11579e4c660be9cbadabca6ffb98ec20a060b6cf6925ac8b2fb1950d75413251"
+    },
+    {
+      "path": "library/furniture/oak-rounded-coffee-table/v001/oak-rounded-coffee-table.blend",
+      "sha256": "ae1ea50fce66217e66bdfc995996f361e5362c5616eb630c66238bfa998cc929"
+    },
+    {
+      "path": "library/cabinetry/oak-shoe-tower-2ft/v001/oak-shoe-tower-2ft.blend",
+      "sha256": "c044a7a280db4cb2bffd27861cf80c2a40e20d5e2173179f1cb02202c80315c3"
+    },
+    {
+      "path": "library/furniture/oak-upholstered-dining-chair/v001/oak-upholstered-dining-chair.blend",
+      "sha256": "ce9c973cfa586d41dcefbd6de99cde72a76e8f17c3c17d4f02ef63556a2fb3ac"
+    },
+    {
+      "path": "library/cabinetry/oak-ventilated-hamper-24in-18in-deep/v001/oak-ventilated-hamper-24in-18in-deep.blend",
+      "sha256": "c042beefab6af55e9507a26eff0612b16fc9bfbb63b8a43f7fa0124f60d92833"
+    },
+    {
+      "path": "library/cabinetry/oak-wardrobe-2ft/v001/oak-wardrobe-2ft.blend",
+      "sha256": "634c769ae2083b4f8a7a7fccc429e60cfe09efe52603142c838528f063a4fb7a"
+    },
+    {
+      "path": "library/furniture/oak-writing-desk/v001/oak-writing-desk.blend",
+      "sha256": "37e236056a26968a9c6a49bc5cfe3ebfa71b256e01fb1af123b39305eb5815b5"
+    },
+    {
+      "path": "library/materials/olive-linen/v001/olive-linen.blend",
+      "sha256": "4875448b7aac5b85965d40f26dff01d5de58bdcf6f0cc26af06ad5f49b33b24b"
+    },
+    {
+      "path": "library/fixtures/opal-globe-pendant/v001/opal-globe-pendant.blend",
+      "sha256": "63508ff52ab2591cad1cbcb864a028b4d81794125bd937dccbabaf000ce2a453"
+    },
+    {
+      "path": "library/cabinetry/open-oak-closet-corner-24in/v001/open-oak-closet-corner-24in.blend",
+      "sha256": "cdfaa23919877d0669eaf9d60b2747efeb27cd9d1e72804f9dfe954f67444bfd"
+    },
+    {
+      "path": "library/landscape/ornamental-grass-clump/v002/ornamental-grass-clump.blend",
+      "sha256": "a53f2d7150afffa77295d3ebff7fb9b12539d19f1287fe810e6c5c87dfc94e7c"
+    },
+    {
+      "path": "library/appliances/premium-stacked-laundry-596/v001/premium-stacked-laundry-596.blend",
+      "sha256": "7106e4121d2f0386d02a308e9b15926c0ff68eb113b8ece9510f15075b211b12"
+    },
+    {
+      "path": "library/openings/roller-79p2in-110p4in/v001/roller-79p2in-110p4in.blend",
+      "sha256": "3d6c8b2d4c58d7a1c15f0a8cc1477aa920f90718d9971ae1b263aa77dc14892b"
+    },
+    {
+      "path": "library/hardware/round-knob-aged-brass-1p125in/v001/round-knob-aged-brass-1p125in.blend",
+      "sha256": "c92ea960c45cab3db40a8faf667418bea8aa1eeb7899a1cba6413ad40b080b39"
+    },
+    {
+      "path": "library/landscape/sage-shrub/v002/sage-shrub.blend",
+      "sha256": "c430d840ddf7a7a19f51c794def1e5389d104e84b193f706f56d4a2e95f0a506"
+    },
+    {
+      "path": "library/fixtures/shower-tray-screen-1500x1200/v001/shower-tray-screen-1500x1200.blend",
+      "sha256": "53d72596dd9810a2ff41278817fe4cdaf80270afca685595abda3463f32f7092"
+    },
+    {
+      "path": "library/fixtures/shower-tray-screen-900/v001/shower-tray-screen-900.blend",
+      "sha256": "f2183671f4d103c8682149b42ee0564176e76aec2df91b1d19395029716c97a3"
+    },
+    {
+      "path": "library/cabinetry/smoked-oak-drawer-base-2ft/v001/smoked-oak-drawer-base-2ft.blend",
+      "sha256": "eddd78e4535c53861a608968f8c777d1fa08cc5b45a8af79557d2315089459cb"
+    },
+    {
+      "path": "library/cabinetry/smoked-oak-fridge-overcabinet-48in-25in/v001/smoked-oak-fridge-overcabinet-48in-25in.blend",
+      "sha256": "e6f6e550eebb4e9458f65e9203ef145bf7788513fc71cf13da2d46dbd3d4c741"
+    },
+    {
+      "path": "library/appliances/smoked-oak-integrated-fridge-pair-48in-25in/v001/smoked-oak-integrated-fridge-pair-48in-25in.blend",
+      "sha256": "927e63fe16cc3f4e050d60e35472e96b5a7a0c3cea7637ff2bbb50c3e083c7fb"
+    },
+    {
+      "path": "library/cabinetry/smoked-oak-oven-base-36in/v001/smoked-oak-oven-base-36in.blend",
+      "sha256": "57ac289f30e397a465670be279317b7cc6b822d514bd4d6936ec3eac2e05cdce"
+    },
+    {
+      "path": "library/appliances/smoked-oak-panel-ready-dishwasher-24in/v001/smoked-oak-panel-ready-dishwasher-24in.blend",
+      "sha256": "5263065a4cf6b4cf06f1ccd40e35e7d7a9ae4de2e6af41e8fd0dfd7ba9d5ff69"
+    },
+    {
+      "path": "library/cabinetry/smoked-oak-pantry-shelf-2ft/v001/smoked-oak-pantry-shelf-2ft.blend",
+      "sha256": "c53aec5c8139696bcdcdde32d92d9b13182e3f498685042651ce7eb55746ea3e"
+    },
+    {
+      "path": "library/cabinetry/smoked-oak-sink-base-36in/v001/smoked-oak-sink-base-36in.blend",
+      "sha256": "6212cec1dec95e15cd20512b4391b9a6115ed177c25594416a6c14ef8adbbc6c"
+    },
+    {
+      "path": "library/cabinetry/smoked-oak-waste-pullout-18in/v001/smoked-oak-waste-pullout-18in.blend",
+      "sha256": "3b4a285256924c5ac2a04c9dea31467d88a7f4411a823101a952465fccec1651"
+    },
+    {
+      "path": "library/materials/smoked-oak/v001/smoked-oak.blend",
+      "sha256": "2ef1a4667c2c6f672ef5b7269a529a9624b6ea82f24fd4647a3b9bc4b1972ce5"
+    },
+    {
+      "path": "library/openings/twin-gable-half-shade-144p6in/v001/twin-gable-half-shade-144p6in.blend",
+      "sha256": "8820c2b28bd6a6488d7b075aefdd3d3e3248f4e8708b47452a4bdbec603d0446"
+    },
+    {
+      "path": "library/fixtures/vanity-basin-mixer-mirror/v001/vanity-basin-mixer-mirror.blend",
+      "sha256": "42b3f83db777dd8e1ff7e713d30f704bac26b45baead775e3c1480a89d07a464"
+    },
+    {
+      "path": "library/appliances/wall-hood-36in/v001/wall-hood-36in.blend",
+      "sha256": "61a6861085f22f311d32fbe8ba3619473178b6b4ff00122944440f22ae1ca9c2"
+    },
+    {
+      "path": "library/furniture/walnut-counter-stool/v001/walnut-counter-stool.blend",
+      "sha256": "6da3981eaf1b6a6465163f581c51772704d7358d3fb808a9e0706761421d71f4"
+    },
+    {
+      "path": "library/materials/warm-limestone-plaster/v001/warm-limestone-plaster.blend",
+      "sha256": "28298beb36102d8ebdc52ddebb7d38dbffe70c9162f6bd9033a4436c9708be57"
+    },
+    {
+      "path": "library/materials/warm-vertical-cedar/v003/warm-vertical-cedar.blend",
+      "sha256": "3e4563ecc55a891119e5eb62bbf8dcfe7183a48876bfd8619e446c20e6eef49c"
+    },
+    {
+      "path": "library/furniture/woven-oatmeal-rug/v001/woven-oatmeal-rug.blend",
+      "sha256": "bf14f88ad22dbfb89aed827508643ed8cae2774e1d9c3a2d4ea743c1234fcb63"
+    },
+    {
+      "path": "library/materials/woven-oatmeal/v001/woven-oatmeal.blend",
+      "sha256": "f1831f58b7dd8d568a6e21a12fad49a71ffa78d68b4557f019cbd26a855db47f"
+    }
+  ],
+  "model": "model/eichler-twin-gables.blend",
+  "model_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+  "blender_version": "4.5.14 LTS",
+  "evaluated_meshes": 35256,
+  "checks": [
+    {
+      "name": "Measured enclosed planning floor area",
+      "measured": 2920.0,
+      "passed": true,
+      "basis": "Four actual evaluated floor meshes; wall allowances included; court, terraces, parking and overhang excluded."
+    },
+    {
+      "name": "West finished gallery",
+      "measured": 60.0,
+      "passed": true,
+      "basis": "Evaluated fixed partition and full projected courtyard frame geometry, including parked track casing."
+    },
+    {
+      "name": "West bedroom retained bed-arrangement depth",
+      "measured": 13.0,
+      "passed": true,
+      "basis": "Actual service partition finish face to agreed .75ft front finished face; bed itself measured separately."
+    },
+    {
+      "name": "West bed headboard backing",
+      "measured": {
+        "bed_bounds_ft": [
+          [
+            0.9160000085830688,
+            3.508333444595337,
+            0.0
+          ],
+          [
+            8.246000289916992,
+            10.491666793823242,
+            3.7699999809265137
+          ]
+        ],
+        "gap_ft": 0.166
+      },
+      "passed": true,
+      "basis": "Actual linked bed mesh extreme at solid exterior headboard wall; aesthetic alignment requires image review."
+    },
+    {
+      "name": "West dressing closed-front aisle",
+      "measured": 52.291,
+      "passed": true,
+      "basis": "Actual evaluated side storage including pulls; nominal 8x9 room still requires finished wall/door confirmation."
+    },
+    {
+      "name": "West dressing operable drawer evidence",
+      "measured": 6,
+      "passed": true,
+      "basis": "Actual linked drawer-front mesh presence; dynamic travel is reported separately, not inferred from host boxes."
+    },
+    {
+      "name": "East finished gallery",
+      "measured": 60.0,
+      "passed": true,
+      "basis": "Evaluated fixed partition and full projected courtyard frame geometry, including parked track casing."
+    },
+    {
+      "name": "East bedroom retained bed-arrangement depth",
+      "measured": 13.0,
+      "passed": true,
+      "basis": "Actual service partition finish face to agreed .75ft front finished face; bed itself measured separately."
+    },
+    {
+      "name": "East bed headboard backing",
+      "measured": {
+        "bed_bounds_ft": [
+          [
+            55.753997802734375,
+            3.508333444595337,
+            0.0
+          ],
+          [
+            63.08399963378906,
+            10.491666793823242,
+            3.7699999809265137
+          ]
+        ],
+        "gap_ft": 0.166
+      },
+      "passed": true,
+      "basis": "Actual linked bed mesh extreme at solid exterior headboard wall; aesthetic alignment requires image review."
+    },
+    {
+      "name": "East dressing closed-front aisle",
+      "measured": 52.291,
+      "passed": true,
+      "basis": "Actual evaluated side storage including pulls; nominal 8x9 room still requires finished wall/door confirmation."
+    },
+    {
+      "name": "East dressing operable drawer evidence",
+      "measured": 6,
+      "passed": true,
+      "basis": "Actual linked drawer-front mesh presence; dynamic travel is reported separately, not inferred from host boxes."
+    },
+    {
+      "name": "West compact WC actual finish faces",
+      "measured": {
+        "width_inches": 42.0,
+        "depth_inches": 66.0,
+        "standing_ahead_inches": 36.47
+      },
+      "passed": true,
+      "basis": "Actual evaluated compartment walls and bidet fixture bounds; standing allowance is a concept reservation, product and code unresolved."
+    },
+    {
+      "name": "East compact WC actual finish faces",
+      "measured": {
+        "width_inches": 42.0,
+        "depth_inches": 66.0,
+        "standing_ahead_inches": 36.47
+      },
+      "passed": true,
+      "basis": "Actual evaluated compartment walls and bidet fixture bounds; standing allowance is a concept reservation, product and code unresolved."
+    },
+    {
+      "name": "Kitchen stone-to-stone working aisle inches",
+      "measured": 51.985,
+      "passed": true,
+      "basis": "Evaluated beveled worktop extremes."
+    },
+    {
+      "name": "Pantry actual west work aisle inches",
+      "measured": 41.989,
+      "passed": true,
+      "basis": "Evaluated worktop extremes including overhangs."
+    },
+    {
+      "name": "Pantry actual east shelf aisle inches",
+      "measured": 37.0,
+      "passed": true,
+      "basis": "Evaluated shelf mesh and island stone extreme; 12in shelf expected."
+    },
+    {
+      "name": "Pantry shelf actual depth inches",
+      "measured": 12.0,
+      "passed": true,
+      "basis": "Measured evaluated shelf depth, never scaled nominal module claim."
+    },
+    {
+      "name": "Laundry wet-wall operator route inches",
+      "measured": 41.4,
+      "passed": true,
+      "basis": "Actual sink worktop versus opposing installed fixed geometry, or west finished wall if removed."
+    },
+    {
+      "name": "Actual laundry machine mesh evidence",
+      "measured": [
+        {
+          "host": "Premium washer dryer stacked pair",
+          "mesh": "Lower washer front sheet with real drum opening"
+        },
+        {
+          "host": "Premium washer dryer stacked pair",
+          "mesh": "Upper heat-pump dryer front sheet with real drum opening"
+        },
+        {
+          "host": "Premium washer dryer stacked pair.001",
+          "mesh": "Lower washer front sheet with real drum opening"
+        },
+        {
+          "host": "Premium washer dryer stacked pair.001",
+          "mesh": "Upper heat-pump dryer front sheet with real drum opening"
+        }
+      ],
+      "passed": true,
+      "basis": "Both evaluated linked stacks must expose washer and dryer meshes; not count host labels."
+    },
+    {
+      "name": "Upper room separation sampled geometry",
+      "measured": [
+        {
+          "x_ft": 2,
+          "y_ft": 14,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 2,
+          "y_ft": 26.5,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 2,
+          "y_ft": 35.5,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 6,
+          "y_ft": 14,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 6,
+          "y_ft": 26.5,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 6,
+          "y_ft": 35.5,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 12.5,
+          "y_ft": 14,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 12.5,
+          "y_ft": 35.5,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 18,
+          "y_ft": 14,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 18,
+          "y_ft": 35.5,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 46,
+          "y_ft": 14,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 51.5,
+          "y_ft": 14,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 58,
+          "y_ft": 14,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 58,
+          "y_ft": 26.5,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 62,
+          "y_ft": 14,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 62,
+          "y_ft": 26.5,
+          "z_ft": 12.5,
+          "blocked": true
+        },
+        {
+          "x_ft": 12.5,
+          "y_ft": 14,
+          "z_ft": 15,
+          "blocked": true
+        },
+        {
+          "x_ft": 51.5,
+          "y_ft": 14,
+          "z_ft": 15,
+          "blocked": true
+        }
+      ],
+      "passed": true,
+      "basis": "BVH rays through actual roof-height partition meshes below lining; finite geometric isolation check, no acoustic performance claim."
+    },
+    {
+      "name": "Sampled actual room finished overhead geometry",
+      "measured": [
+        {
+          "room": "West ensuite",
+          "height_ft": 10.0,
+          "first_fixed_mesh": "West ensuite finished flat ceiling",
+          "minimum_ft": 10
+        },
+        {
+          "room": "East ensuite",
+          "height_ft": 10.0,
+          "first_fixed_mesh": "East ensuite finished flat ceiling",
+          "minimum_ft": 10
+        },
+        {
+          "room": "West dressing",
+          "height_ft": 10.0,
+          "first_fixed_mesh": "West dressing finished flat ceiling",
+          "minimum_ft": 10
+        },
+        {
+          "room": "East dressing",
+          "height_ft": 10.0,
+          "first_fixed_mesh": "East dressing finished flat ceiling",
+          "minimum_ft": 10
+        },
+        {
+          "room": "Office",
+          "height_ft": 10.0,
+          "first_fixed_mesh": "Office / guest finished flat ceiling",
+          "minimum_ft": 10
+        },
+        {
+          "room": "Entry",
+          "height_ft": 12.0,
+          "first_fixed_mesh": "Low link cedar ceiling",
+          "minimum_ft": 12
+        },
+        {
+          "room": "Dining",
+          "height_ft": 12.0,
+          "first_fixed_mesh": "Dining finished flat ceiling",
+          "minimum_ft": 12
+        },
+        {
+          "room": "West primary vault",
+          "height_ft": 16.35,
+          "first_fixed_mesh": "Cover bottom soffit",
+          "minimum_ft": 13
+        },
+        {
+          "room": "East primary vault",
+          "height_ft": 16.35,
+          "first_fixed_mesh": "Cover bottom soffit",
+          "minimum_ft": 13
+        },
+        {
+          "room": "Living vault",
+          "height_ft": 16.35,
+          "first_fixed_mesh": "Cover bottom soffit",
+          "minimum_ft": 13
+        },
+        {
+          "room": "Kitchen vault",
+          "height_ft": 16.35,
+          "first_fixed_mesh": "Cover bottom soffit",
+          "minimum_ft": 13
+        }
+      ],
+      "passed": true,
+      "basis": "Native upward rays include covers and actual lighting; finite sample locations, no whole-room headroom or structural claim."
+    },
+    {
+      "name": "Crawlspace lowest modeled floor structure clear feet",
+      "measured": 3.1,
+      "passed": true,
+      "basis": "Actual evaluated joist/subfloor bottom minus sealed ground top; services may reduce clearance later."
+    },
+    {
+      "name": "Normal shade control reachable reservations",
+      "measured": {
+        "count": 6,
+        "height_ft": [
+          3.15,
+          3.6,
+          3.15,
+          3.6,
+          3.6,
+          3.6
+        ]
+      },
+      "passed": true,
+      "basis": "Measured modeled wall/bedside control reservations; selected equipment and wiring remain unresolved."
+    },
+    {
+      "name": "Gable shade native operating variants",
+      "measured": {
+        "instances": 8,
+        "closed_variants": [
+          "left-closed",
+          "right-closed",
+          "left-closed",
+          "right-closed",
+          "left-closed",
+          "right-closed",
+          "left-closed",
+          "right-closed"
+        ]
+      },
+      "passed": true,
+      "basis": "Saved native open-state geometry linked; closed-state fit and light/privacy require separate variant geometry and images."
+    },
+    {
+      "name": "Flush fridge upper front alignment inches",
+      "measured": 0.256,
+      "passed": true,
+      "basis": "Actual evaluated closed panels including handle projection, conservative .72in tolerance."
+    },
+    {
+      "name": "Courtyard actual side slider clear arrival",
+      "measured": [
+        {
+          "side": "West",
+          "actual_unfilled_pane_interval_ft": [
+            15.08,
+            18.92
+          ],
+          "occupied_pane_intervals_ft": [
+            [
+              7.060000419616699,
+              10.940000534057617
+            ],
+            [
+              11.0600004196167,
+              14.9399995803833
+            ],
+            [
+              19.060001373291016,
+              22.940000534057617
+            ],
+            [
+              23.059999465942383,
+              26.940000534057617
+            ]
+          ],
+          "arrival_selected_interval_ft": [
+            15.08,
+            18.08
+          ],
+          "arrival_width_ft": 3.0,
+          "arrival_depth_ft": 3,
+          "mesh_obstructions": []
+        },
+        {
+          "side": "East",
+          "actual_unfilled_pane_interval_ft": [
+            11.08,
+            14.92
+          ],
+          "occupied_pane_intervals_ft": [
+            [
+              7.060000419616699,
+              10.940000534057617
+            ],
+            [
+              15.0600004196167,
+              18.940000534057617
+            ],
+            [
+              19.060001373291016,
+              22.940000534057617
+            ],
+            [
+              23.059999465942383,
+              26.940000534057617
+            ]
+          ],
+          "arrival_selected_interval_ft": [
+            11.08,
+            14.08
+          ],
+          "arrival_width_ft": 3.0,
+          "arrival_depth_ft": 3,
+          "mesh_obstructions": []
+        }
+      ],
+      "passed": true,
+      "basis": "Open interval derived from actual evaluated glazing-pane intervals, allowing frame noses;3x3ft arrival volume within its lower edge tested against actual courtyard furniture, planting and planter edges. Not a full accessible-route or selected slider approval."
+    },
+    {
+      "name": "Courtyard actual tree versus glazing and seating",
+      "measured": {
+        "tree_bounds_ft": [
+          [
+            25.308151245117188,
+            20.26858139038086,
+            1.100000023841858
+          ],
+          [
+            32.008705139160156,
+            26.79427719116211,
+            8.444981575012207
+          ]
+        ],
+        "triangle_intersections": []
+      },
+      "passed": true,
+      "basis": "Actual evaluated linked citrus triangle BVH versus installed glazed tracks/frames/panes and sectional meshes; mature growth, root containment and climate still unresolved."
+    },
+    {
+      "name": "Drawer open-front and concept operator geometry",
+      "measured": [
+        {
+          "host": "West WIC mixed storage 16.25",
+          "travel_inches": 14.0,
+          "operator_inches": 23.62,
+          "operator_basis": "600mm single-person standing depth beyond actual fully translated drawer and pull; original800mm asset value is an unselected generic target, not a product minimum",
+          "front_collisions": [],
+          "operator_intersections": []
+        },
+        {
+          "host": "West WIC back-wall drawers",
+          "travel_inches": 14.0,
+          "operator_inches": 23.62,
+          "operator_basis": "600mm single-person standing depth beyond actual fully translated drawer and pull; original800mm asset value is an unselected generic target, not a product minimum",
+          "front_collisions": [],
+          "operator_intersections": []
+        },
+        {
+          "host": "East WIC mixed storage 16.25",
+          "travel_inches": 14.0,
+          "operator_inches": 23.62,
+          "operator_basis": "600mm single-person standing depth beyond actual fully translated drawer and pull; original800mm asset value is an unselected generic target, not a product minimum",
+          "front_collisions": [],
+          "operator_intersections": []
+        },
+        {
+          "host": "East WIC back-wall drawers",
+          "travel_inches": 14.0,
+          "operator_inches": 23.62,
+          "operator_basis": "600mm single-person standing depth beyond actual fully translated drawer and pull; original800mm asset value is an unselected generic target, not a product minimum",
+          "front_collisions": [],
+          "operator_intersections": []
+        },
+        {
+          "host": "Refrigerator adjacent landing drawer base",
+          "travel_inches": 19.69,
+          "operator_inches": 23.62,
+          "operator_basis": "600mm single-person standing depth beyond actual fully translated drawer and pull; original800mm asset value is an unselected generic target, not a product minimum",
+          "front_collisions": [],
+          "operator_intersections": []
+        },
+        {
+          "host": "Cooking landing and storage drawers",
+          "travel_inches": 19.69,
+          "operator_inches": 23.62,
+          "operator_basis": "600mm single-person standing depth beyond actual fully translated drawer and pull; original800mm asset value is an unselected generic target, not a product minimum",
+          "front_collisions": [],
+          "operator_intersections": []
+        },
+        {
+          "host": "Cooking landing and storage drawers.001",
+          "travel_inches": 19.69,
+          "operator_inches": 23.62,
+          "operator_basis": "600mm single-person standing depth beyond actual fully translated drawer and pull; original800mm asset value is an unselected generic target, not a product minimum",
+          "front_collisions": [],
+          "operator_intersections": []
+        },
+        {
+          "host": "Cooking landing and storage drawers.002",
+          "travel_inches": 19.69,
+          "operator_inches": 23.62,
+          "operator_basis": "600mm single-person standing depth beyond actual fully translated drawer and pull; original800mm asset value is an unselected generic target, not a product minimum",
+          "front_collisions": [],
+          "operator_intersections": []
+        },
+        {
+          "host": "Butler island storage base",
+          "travel_inches": 19.69,
+          "operator_inches": 23.62,
+          "operator_basis": "600mm single-person standing depth beyond actual fully translated drawer and pull; original800mm asset value is an unselected generic target, not a product minimum",
+          "front_collisions": [],
+          "operator_intersections": []
+        }
+      ],
+      "passed": true,
+      "basis": "Actual evaluated movable drawer fronts translated by pinned asset travel, BVH intersections with installed meshes; conservative operator box, individually operated."
+    },
+    {
+      "name": "Pocket leaves in real cut cavities",
+      "measured": [
+        {
+          "leaf": "laundry-entry recessed sliding leaf",
+          "clear_inches": 33.5,
+          "parked_leaf_wall_triangle_intersections": 0
+        },
+        {
+          "leaf": "west-ensuite-entry recessed sliding leaf",
+          "clear_inches": 33.5,
+          "parked_leaf_wall_triangle_intersections": 0
+        },
+        {
+          "leaf": "east-ensuite-entry recessed sliding leaf",
+          "clear_inches": 33.5,
+          "parked_leaf_wall_triangle_intersections": 0
+        },
+        {
+          "leaf": "guest-bath-entry recessed sliding leaf",
+          "clear_inches": 33.5,
+          "parked_leaf_wall_triangle_intersections": 0
+        },
+        {
+          "leaf": "west-wc-entry recessed sliding leaf",
+          "clear_inches": 30.5,
+          "parked_leaf_wall_triangle_intersections": 0
+        },
+        {
+          "leaf": "east-wc-entry recessed sliding leaf",
+          "clear_inches": 30.5,
+          "parked_leaf_wall_triangle_intersections": 0
+        }
+      ],
+      "passed": true,
+      "basis": "Actual parked leaf mesh against actual boolean-cut host partition BVH; declared opening endpoints minus measured modeled retrieval nose. Plumbing/electrical services remain unmodeled."
+    },
+    {
+      "name": "Fridge actual 110 degree state and operator gap",
+      "measured": {
+        "open_bounds_ft": [
+          [
+            43.96220016479492,
+            34.166664123535156,
+            0.0
+          ],
+          [
+            49.537803649902344,
+            38.007110595703125,
+            7.0
+          ]
+        ],
+        "leaf_handle_collisions": [],
+        "operator_inches": 28.71
+      },
+      "passed": true,
+      "basis": "Actual linked open-state leaf/handle triangles checked by BVH; available forward standing depth to actual island stone, .6m concept allowance; intermediate sweep remains untested."
+    },
+    {
+      "name": "Gable shade actual closed variant profile",
+      "measured": [
+        {
+          "host": "Front motorized gable shade",
+          "closed_mesh_bounds_ft": [
+            [
+              0.3704724609851837,
+              -0.04404199868440628,
+              10.300000190734863
+            ],
+            [
+              12.479528427124023,
+              0.28404200077056885,
+              17.30000114440918
+            ]
+          ],
+          "profile_outliers": 0
+        },
+        {
+          "host": "Front motorized gable shade.001",
+          "closed_mesh_bounds_ft": [
+            [
+              12.520471572875977,
+              -0.04404199868440628,
+              10.300000190734863
+            ],
+            [
+              24.629528045654297,
+              0.28404200077056885,
+              17.30000114440918
+            ]
+          ],
+          "profile_outliers": 0
+        },
+        {
+          "host": "Rear motorized gable shade",
+          "closed_mesh_bounds_ft": [
+            [
+              0.3704724609851837,
+              49.71595764160156,
+              10.300000190734863
+            ],
+            [
+              12.479528427124023,
+              50.044044494628906,
+              17.30000114440918
+            ]
+          ],
+          "profile_outliers": 0
+        },
+        {
+          "host": "Rear motorized gable shade.001",
+          "closed_mesh_bounds_ft": [
+            [
+              12.520471572875977,
+              49.71595764160156,
+              10.300000190734863
+            ],
+            [
+              24.629528045654297,
+              50.044044494628906,
+              17.30000114440918
+            ]
+          ],
+          "profile_outliers": 0
+        },
+        {
+          "host": "Front motorized gable shade.002",
+          "closed_mesh_bounds_ft": [
+            [
+              39.3704719543457,
+              -0.04404199868440628,
+              10.300000190734863
+            ],
+            [
+              51.47952651977539,
+              0.28404200077056885,
+              17.30000114440918
+            ]
+          ],
+          "profile_outliers": 0
+        },
+        {
+          "host": "Front motorized gable shade.003",
+          "closed_mesh_bounds_ft": [
+            [
+              51.52047348022461,
+              -0.04404199868440628,
+              10.300000190734863
+            ],
+            [
+              63.62953186035156,
+              0.28404200077056885,
+              17.30000114440918
+            ]
+          ],
+          "profile_outliers": 0
+        },
+        {
+          "host": "Rear motorized gable shade.002",
+          "closed_mesh_bounds_ft": [
+            [
+              39.3704719543457,
+              49.71595764160156,
+              10.300000190734863
+            ],
+            [
+              51.47952651977539,
+              50.044044494628906,
+              17.30000114440918
+            ]
+          ],
+          "profile_outliers": 0
+        },
+        {
+          "host": "Rear motorized gable shade.003",
+          "closed_mesh_bounds_ft": [
+            [
+              51.52047348022461,
+              49.71595764160156,
+              10.300000190734863
+            ],
+            [
+              63.62953186035156,
+              50.044044494628906,
+              17.30000114440918
+            ]
+          ],
+          "profile_outliers": 0
+        }
+      ],
+      "passed": true,
+      "basis": "Fresh linked closed variant evaluated vertices compared to native pitched gable geometry; finite geometric fit, no claimed optical blackout or product approval."
+    }
+  ],
+  "failures": [],
+  "limitations": [
+    "Actual mesh evaluation and finite rays establish concept geometry only.",
+    "No engineering, acoustic, manufacturer, waterproofing, code or site approval.",
+    "Intermediate appliance sweeps, pocket-cavity service conflicts, full occupied routes and optical shade privacy require additional geometry checks and visual review.",
+    "No renders inspected by this script; visual QA is a separate gate."
+  ]
+}

@@ -1,48 +1,61 @@
-# Twin Gables Courtyard — design review
+# Twin Gables Courtyard — compact revision review
 
-Status: interior corrections in progress following user review. The earlier 14-view / eight-study gallery remains the published baseline until the revised model and outputs are reviewed. Its earlier checks missed floating headboards, loss of basin approach from ensuite door swings, and poor dressing quality; those are open failures, not accepted concept limitations. Pantry functionality and WC proportions/plan legibility are also being revised. Measurements below describe that prior baseline until replaced by current evidence.
+Status: reviewed compact architectural concept. Fresh native and asset checks, 31 measured geometry checks, classified IFC schema/Bonsai reopening, 14 native presentation views, all four drawing sheets and eight photographic studies are complete. The earlier 3,360-sq-ft model and layout options are superseded; their old receipts do not validate this revision.
 
-## Accepted design
+## Current design and area
 
-Two broad, parallel Eichler-inspired gables sit over full-height walls. The opaque center entry and screened front bedrooms protect street privacy; the internal courtyard and glazed rear public rooms provide the open garden character. The side uses straight continuous ridges, common eaves and repeated structural bays instead of the rejected irregular side concept.
+The selected compact A direction retains two broad parallel Eichler gables, vaulted front bedrooms, private lower front glazing, an opaque arrival and vaulted rear living/kitchen rooms. Full-height separating assemblies close the former upper connection between the bedrooms and other rooms. Motorized gable and lower-window shades have modeled open and closed collections and reachable control reservations.
 
-The 68 × 60 ft planning floorplate excludes a 20 × 36 ft open-air courtyard, yielding **3,360 sq ft gross planning area**, including wall allowances. It is not a net usable-area schedule or a survey of exterior cladding faces. Parking, terraces, courtyard and overhangs are excluded.
+The main planning floorplate is **64 × 50 ft**, less a **14 × 20 ft open courtyard**, giving **2,920 sq ft gross enclosed main-house area** including wall allowances. This is 120 sq ft above the initial 2,800-sq-ft target to retain the five-foot galleries and actual equipment/cabinet circulation. A separate, unoccupied **4 × 4 ft gross utility enclosure adds 16 sq ft**, giving 2,936 sq ft combined enclosed concept area. Courtyard, parking, terraces and roof overhangs are excluded. These are not net usable or surveyed external-face areas.
 
-## Household completeness
+[The compact dimensional contract](compact-design.md) and `tools/twin_gables/compact_design.py` govern the active layout. Option B is rejected because its front gable light reached support rooms; C is withdrawn. Earlier comparison drawings remain explicitly superseded studies.
 
-Both primary suites have actual king beds, fitted walk-in clothes storage, double vanity basins, a separate tub and shower, an enclosed toilet room with pocket entry, and a closed linen cabinet inside the bathroom. The office/guest room has a desk, guest bed and storage but is not counted as a third dedicated bedroom. A third full bathroom serves guests.
+## Household and fitted-room corrections
 
-The kitchen includes a 36-inch induction cooktop, separate built-in oven, hood, 48-inch panel-ready refrigerator, dishwasher, sink, waste pullout, drawer storage and fitted walk-in pantry. Laundry and mechanical/service reservations are modeled. Two marked parking spaces connect to the entry walk on an illustrative level site.
+Both primary bedrooms are 18 ft 6 in × 13 ft finished clear and retain individual vaults. Their king beds back solid walls. Each suite has an 8 × 9 ft U-shaped dressing room with usable corners, hanging storage, shallow drawer/hamper variants, shoes and a full-length mirror. Each 10 × 12 ft ensuite has a six-foot double vanity, separate shower, deliberately placed back-to-wall tub and filler, internal linen storage and a compact 42 × 66 in toilet enclosure with a pocket entry. Bidet toilets are original generic concept assets; the preferred TOTO reference is not a selected installation.
 
-## Review evidence and corrections
+The office/guest room has a queen bed, desk and fitted clothes storage; it is not counted as a third dedicated bedroom. One central dining table serves the public rooms. Arrival includes fitted coat, shoe and drop storage outside the two five-foot finished-clear galleries.
 
-Independent program and visual reviewers inspected the furnished plan and first native views. The plan clearly distinguishes both complete suites, public rooms, pantry, laundry, guest accommodation and courtyard circulation. Native review identified oversized rugs, door/cabinet conflicts, obstructing context trees, cropped facade views, exposed hollow beam-cover ends, roof-cover intersections, a poorly visible cooktop and a driveway-to-road gap. These findings were corrected in the native source before photographic finishing. Bathroom render states also move both levers and the latch spindle with the closed leaf; the dressing view uses a recorded camera position inside the aisle.
+The kitchen has an induction cooktop, separate oven, extraction, sink, dishwasher, waste/storage drawers and a true 25-inch-deep paneled refrigeration pair. Its matching overhead cabinet is full depth. The fridge, pantry entrance and six-foot bookcase form coordinated rear joinery. The butler pantry uses an accessible notched corner, joined preparation counters, a compact island and reachable perimeter shelves. Two washer/dryer stacks provide four machines; laundry and pantry sinks face opposite sides of their shared wet wall. Exact equipment, ventilation, plumbing, power and service details remain unselected.
 
-`model/functional-validation.json` measures evaluated geometry and sampled operating envelopes, including galleries, clothes-storage aisles, WC compartments, linen/shower bounds, kitchen aisles, interior door sweeps, appliance openings and finished headroom. All 21 measured checks pass against frozen native SHA `de8b42f5d457c2332b92658a116c562ca89da1e44168826c2c78be50ccd2fe89`. These are finite generic-geometry checks, not manufacturer or code compliance. Separate fresh reopening and repository checks pass. IFC4 schema validation reports zero errors, and fresh Bonsai import contains 2,000 mesh objects.
+The courtyard has a sectional seating group, an offset lemon-tree concept and planting with clear slider arrival space. The final citrus placement corrected actual mesh intersections with glazing and seating. Climate suitability, mature spread and root containment are unresolved site decisions.
 
-## Reviewed visual tour
+## Native geometry evidence
 
-Native views: private front, rear garden elevation, useful side elevation, vaulted living, complete kitchen, courtyard, both primary bedrooms and bathrooms, rear terrace, roof/site relationship, dressing storage and bathroom linen detail. Plans: furnished ground floor and coordinated roof/section/site sheet.
+Current native SHA-256: `732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e`. The independent fresh-Blender review passed **31 of 31 finite geometry checks** without changing the model or linked dependencies. It evaluates real meshes, translated drawer fronts, pocket cavities, source shade variants and sampled room-boundary rays; it is not manufacturer, acoustic, structural or code approval.
 
-Eight photographic studies were derived from the reviewed native front, rear, side, living, kitchen, courtyard, primary bedroom and bathroom views. Each selected image and native source has a verified hash and actual prompt in [photo provenance](outputs/photo-provenance.json). The side study was corrected to remove an invented paved strip. Other studies preserve the modeled architecture, camera and equipment while enriching surface detail, lighting, landscape and incidental decoration. Native images and plans govern dimensions and modeled scope.
+Measured examples:
 
-## Measured concept clearances
+| Feature | Actual measured concept result |
+| --- | --- |
+| Both courtyard galleries | 60 in clear |
+| Dressing closed-front aisles | 52.29 in including actual selected pulls |
+| Toilet compartments | 42 × 66 in inside clear; about 36.47 in ahead of the fixture |
+| Main kitchen working aisle | 51.99 in between evaluated stone edges |
+| Pantry work / shelf aisles | 41.99 / 37 in |
+| Laundry wet-wall route | 41.4 in |
+| Closed fridge / upper alignment | About 0.26 in between evaluated front envelopes |
+| Fridge open-state standing allowance | 28.71 in at the tested 110° state |
+| Crawl clearance before future services | 3.1 ft below the lowest modeled floor structure |
 
-- Both toilet rooms: about 4.15 × 6.25 ft inside clear, with modeled pocket recesses.
-- Both bathroom linen cabinets: closed 24 × 24 × 96 in units with shelves; approximately 1.35 in nominal separation from the shower envelope.
-- Walk-in closed-handle aisles: west 40.34 in, east 38.54 in; one open wardrobe leaf leaves about 28.94/27.14 in respectively. Opposing leaves are operated separately. These are not accessible-dressing-room approvals.
-- Enclosed courtyard galleries: approximately 48.72 in clear at measured frames. Kitchen counter working aisle: approximately 53.38 in, with appliance checks recorded separately.
-- Flat support/office ceilings: 10 ft. Entry and dining: about 12 ft. Vault lining: 12.2–17.8 ft; lower rafter-cover datums about 10.73–16.33 ft and ridge-cover underside 16.45 ft. Named native headroom rays are in the functional receipt.
+Drawer tests use 600 mm concept standing depth beyond fully translated fronts. Tested pocket entries retain 33.5 in clear at main bath/laundry leaves and 30.5 in at WC leaves. Intermediate fridge sweeps and selected-product drawer removal are not certified by the sampled 110° state.
 
-## Shared assets and evidence
+Support-room flat ceilings measure 10 ft; entry/dining measure 12 ft. Sampled bedroom/living/kitchen vault rays reach the cover soffit at about 16.35 ft. Roof lining datums are 12.2–17.8 ft; these samples do not assert that every point in a vault has the same clear height.
 
-The saved model has 55 pinned relative library dependencies and 465 actual instances across 44 component families. The hollow wood-look beam cover and closed linen cabinet are new reusable library contributions. Column solids are explicitly identified as appearance proxies; they are not detailed hollow post assemblies. The asset schedule discloses generic planting variations.
+The raised-floor concept uses finished floor 0 ft, illustrative exterior grade −1.5 ft, crawl base −4 ft and floor-structure underside −0.9 ft. The courtyard terrace is near the interior floor at −0.08 ft, with lower planting soil. Access, sealed-ground and drainage geometry are concept reservations; soil, groundwater, foundation engineering and a complete moisture-control assembly remain unverified.
 
-- [Native reopening](model/native-validation.json) and [functional measurements](model/functional-validation.json)
-- [Repository checks](model/repository-validation.json) and [actual asset adoption](model/asset-adoption-review.json)
-- [IFC validation](model/ifc-validation.json) and [Bonsai reopening](model/bonsai-validation.json)
-- [Plan source and output hashes](outputs/plans/plan-source.json), [render states](outputs/render-receipt.json), and [output review](model/output-validation.json)
+## Delivery evidence
+
+The final receipts and gallery were promoted after their exact hashes and actual images were reviewed. Native renders retain recorded camera, operating state and frozen-model hash. Photographic studies use those reviewed native renders as their references, retain exact prompts/source/image hashes, and do not count as native design evidence. Floor-plan and detail sheets use the actual exported native footprint/openings rather than the withdrawn proposal bounds.
+
+The final delivery includes the native Blender model, classified IFC concept geometry, dimensioned furnished plan/details/roof/foundation sheets, fourteen native room and feature views, and eight photographic studies. IFC4 schema review reports zero errors; fresh Bonsai import contains 1,966 meshes. Fresh native reopening resolves all 75 relative library versions; the actual asset audit records 375 tagged instances across 61 component families with zero failures.
+
+The first three renders and the IFC export retain their actual original snapshot SHA `7814870b835acdf6fec03e373c5314c20aa99422239274cc89677e08f5936257`. The subsequent native adds only four floor-area classification properties. [Verified metadata equivalence](model/metadata-equivalence.json) records identical world geometry/transforms/topology and camera/light/material/dependency fingerprints; maximum world-coordinate difference is zero and the maximum UV serialization delta is 2.384 × 10⁻⁷ within the 10⁻⁶ tolerance. Original source hashes are preserved rather than relabeled.
+
+Evidence: [native reopening](model/native-validation.json), [31 measured checks](model/compact-geometry-validation.json), [asset adoption](model/asset-adoption-review.json), [scoped repository review](model/repository-validation.json), [IFC schema](model/ifc-validation.json), [Bonsai import](model/bonsai-validation.json), [render states and hashes](outputs/render-receipt.json), [plan sources](outputs/plans/plan-source.json), [photographic prompts/hashes](outputs/photo-provenance.json) and [output review](model/output-validation.json).
 
 ## Concept limits
 
-The steel framing and wood-look covers are architectural assumptions, not engineered sizes or connections. Site, climate, survey, local approvals, thermal/fire assemblies, glazing/roof products, weathering, drainage discharge and service sizing are unverified. Product selection must resolve installation gaps, operating requirements and tolerances. Clerestory perimeter/jamb closures and weather seals remain schematic; bright edge reveals in native views are not a verified weather-tight assembly. Bedroom escape-opening selection remains unverified. Parking is a level-site planning allowance, not a surveyed turning or setback study. Classified IFC geometry and dimensioned concept drawings are not permit or construction documentation.
+The steel framing and wood-look covers are architectural assumptions, not engineered member sizes, connections, fire protection or thermal details. Full-height geometry does not establish acoustic performance; sealed assemblies, penetrations and selected doors remain to be designed. Shade geometry does not establish certified blackout or nighttime privacy performance.
+
+The site, climate, survey, grading, drainage discharge, root space, local approvals, roof/glazing products and services sizing remain unverified. Equipment and original shared fixture geometry are unbranded concepts, not selected product CAD. Waterproofing, safe access, appliance ventilation, intermediate operating sweeps, installation tolerances and replacement routes require product/site coordination. Native/IFC models and dimensioned concept drawings are not permit or construction documents.

@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "id": "cabinetry/smoked-oak-fridge-overcabinet-48in-25in",
+  "version": "v001",
+  "name": "smoked oak fridge overcabinet 48in 25in",
+  "units": "meters",
+  "dimensions_m": [
+    1.2192000150680542,
+    0.6685000360012054,
+    0.914400041103363
+  ],
+  "bounds_m": {
+    "min": [
+      -0.6096000075340271,
+      -0.351000040769577,
+      0.0
+    ],
+    "max": [
+      0.6096000075340271,
+      0.3174999952316284,
+      0.914400041103363
+    ]
+  },
+  "nominal_size_m": [
+    1.2192,
+    0.635,
+    0.9144
+  ],
+  "state_bounds_m": {
+    "closed": {
+      "min": [
+        -0.6096000075340271,
+        -0.351000040769577,
+        0.0
+      ],
+      "max": [
+        0.6096000075340271,
+        0.3174999952316284,
+        0.914400041103363
+      ]
+    },
+    "open": {
+      "min": [
+        -0.7579452395439148,
+        -0.8824642896652222,
+        0.0
+      ],
+      "max": [
+        0.75794517993927,
+        0.3174999952316284,
+        0.914400041103363
+      ]
+    }
+  },
+  "blender": {
+    "collection": "smoked-oak-fridge-overcabinet-48in-25in | closed | v001",
+    "states": {
+      "closed": "smoked-oak-fridge-overcabinet-48in-25in | closed | v001",
+      "open": "smoked-oak-fridge-overcabinet-48in-25in | open | v001"
+    }
+  },
+  "placement": {
+    "origin": "Floor center XY; base Z0",
+    "front_direction": "-Y; width X; Z up",
+    "allowed_scaling": "Rigid translation and rotation only; choose one declared state, no scaling"
+  },
+  "installation": {
+    "panel_front_plane_y_m": -0.3175,
+    "rear_plane_y_m": 0.3175,
+    "furniture_enclosure_depth_m": 0.635,
+    "body_depth_m": null,
+    "mounting": "Supported level base with host restraint and selected-product ventilation/service strategy. Upper requires independent structural support and fixing, not reliance on refrigerator top.",
+    "operating_envelope": {
+      "modeled_states": [
+        "closed",
+        "open"
+      ],
+      "door_open_degrees": 100,
+      "state_bounds_m": {
+        "closed": {
+          "min": [
+            -0.6096000075340271,
+            -0.351000040769577,
+            0.0
+          ],
+          "max": [
+            0.6096000075340271,
+            0.3174999952316284,
+            0.914400041103363
+          ]
+        },
+        "open": {
+          "min": [
+            -0.7579452395439148,
+            -0.8824642896652222,
+            0.0
+          ],
+          "max": [
+            0.75794517993927,
+            0.3174999952316284,
+            0.914400041103363
+          ]
+        }
+      },
+      "reserve_operator_beyond_open_geometry_m": 0.6,
+      "side_hinge_relief_m_each": 0.15,
+      "basis": "Actual original concept leaf and handle transforms; conservative additional standing/hinge allowance, exact product unselected.",
+      "host_open_state_checked": false,
+      "swept_bounds_m": {
+        "min": [
+          -0.7579452395439148,
+          -0.8932206630706787,
+          0.0
+        ],
+        "max": [
+          0.75794517993927,
+          0.3174999952316284,
+          0.914400041103363
+        ]
+      },
+      "sweep_sampling_degrees": 1
+    },
+    "service": [
+      "Host supplies power, optional water/drain and accessible isolation.",
+      "Exact product, hinge kit, drawer/bin removal, ventilation paths and anti-tip fixing require coordination.",
+      "Keep front grille removable and upper access safe; upper must not block required heat-release or service paths."
+    ],
+    "furniture_depth_excludes_handles": true,
+    "furniture_bounds_m": {
+      "min": [
+        -0.6096000075340271,
+        -0.3174999952316284,
+        0.0
+      ],
+      "max": [
+        0.6096000075340271,
+        0.3174999952316284,
+        0.914400041103363
+      ]
+    },
+    "closed_handle_projection_m": 0.03350004076957702,
+    "overcabinet_alignment": {
+      "base_z_on_fridge_m": 2.1336,
+      "panel_face_y_m": -0.3175,
+      "rear_plane_y_m": 0.3175,
+      "assembled_height_m": 3.048
+    },
+    "safe_upper_access": "Cabinet base is 2133.6mm when assembled; upper shelves are occasional storage. Host must provide safe supported access equipment and clear floor space, not chair climbing."
+  },
+  "dependencies": [
+    {
+      "id": "materials/smoked-oak",
+      "version": "v001",
+      "path": "../../../materials/smoked-oak/v001/smoked-oak.blend"
+    }
+  ],
+  "derived_from": null,
+  "source": {
+    "kind": "original",
+    "generator": "tools/library/publish_twin_compact_refrigeration.py",
+    "command": "blender -b --factory-startup --python tools/library/publish_twin_compact_refrigeration.py -- --publish --asset smoked-oak-fridge-overcabinet-48in-25in"
+  },
+  "license": "CC-BY-4.0",
+  "rights": "Original Homes project contributors geometry; attribution Homes project contributors. No third-party CAD or product branding.",
+  "software": {
+    "blender": "4.5.14 LTS"
+  },
+  "files": {
+    "blender": "smoked-oak-fridge-overcabinet-48in-25in.blend",
+    "preview": "preview.png",
+    "open_preview": "preview-open.png",
+    "validation": "validation.json"
+  },
+  "limitations": "Generic concept assembly, not selected commercial refrigerator or cabinet hardware. Aperture, performance, exact clearances and host integration remain to be verified. Shallow dimensions are authored at real size, never achieved by scaling a deeper refrigerator."
+}

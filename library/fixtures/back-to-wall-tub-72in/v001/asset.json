@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "fixtures/back-to-wall-tub-72in",
+  "version": "v001",
+  "name": "back to wall tub 72in",
+  "units": "meters",
+  "dimensions_m": [
+    1.8287999629974365,
+    0.9143999814987183,
+    0.6096000075340271
+  ],
+  "bounds_m": {
+    "min": [
+      -0.9143999814987183,
+      -0.45719999074935913,
+      0.0
+    ],
+    "max": [
+      0.9143999814987183,
+      0.45719999074935913,
+      0.6096000075340271
+    ]
+  },
+  "state_bounds_m": {
+    "default": {
+      "min": [
+        -0.9143999814987183,
+        -0.45719999074935913,
+        0.0
+      ],
+      "max": [
+        0.9143999814987183,
+        0.45719999074935913,
+        0.6096000075340271
+      ]
+    }
+  },
+  "blender": {
+    "collection": "back-to-wall-tub-72in | default | v001",
+    "states": {
+      "default": "back-to-wall-tub-72in | default | v001"
+    }
+  },
+  "placement": {
+    "origin": "Floor center XY",
+    "front": "-Y",
+    "up": "Z",
+    "allowed_scaling": "Rigid placement only; scale1"
+  },
+  "source": {
+    "kind": "original",
+    "generator": "tools/library/publish_twin_gables_fitted.py",
+    "command": "Blender -b --factory-startup --python tools/library/publish_twin_gables_fitted.py"
+  },
+  "license": "CC-BY-4.0",
+  "rights": "Original geometry; attribution Homes project contributors; no third-party CAD",
+  "files": {
+    "blender": "back-to-wall-tub-72in.blend",
+    "preview": "preview.png",
+    "validation": "validation.json"
+  },
+  "software": {
+    "blender": "4.5.14 LTS"
+  },
+  "installation": {
+    "host_open_state_checked": false,
+    "mounting": "Host resolves support, fixing, power/plumbing and exact selected-product service requirements",
+    "operating_envelope": {
+      "basis": "Actual original concept mesh",
+      "states": [
+        "default"
+      ]
+    },
+    "service_reservations_m": {
+      "host_to_resolve": true
+    }
+  },
+  "nominal_size_m": [
+    1.8288,
+    0.9144,
+    0.6096
+  ],
+  "dependencies": [],
+  "derived_from": {
+    "id": "fixtures/freestanding-tub-72in",
+    "version": "v001",
+    "changes": "Original shell retained with solid rear infill deck for back-to-wall contact."
+  },
+  "rear_contact_y_m": 0.4572,
+  "filler_bore_center_m": [
+    -0.55,
+    0.412,
+    0.6096
+  ],
+  "filler_bore_radius_m": 0.022,
+  "drain_status": "Original visible drain cap; through-pipe/plumbing not modeled"
+}

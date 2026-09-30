@@ -1,135 +1,108 @@
-# Twin Gables Courtyard — program
+# Twin Gables Courtyard — coordinated compact program
 
-## Brief and evidence
+## Brief and evidence state
 
-Selected concept: a new Eichler-influenced courtyard home with two restrained, parallel gables on full-height walls, a private front, generous rear garden connection and a consistent side elevation. It is not a steep cabin A-frame. The user approved the front/back character, requested correction of the irregular side, taller vaults, 10–12 ft finished flat ceilings and assumed steel framing concealed with wood-look beam covers.
+The user resumed modeling. Compact A is the starting direction; B is rejected and C is withdrawn. Preserve two equal primary suites, a proper office/guest room, three full bathrooms, one occupied level, private arrival and the accepted twin-gable exterior character.
 
-The current user requirement is **two primary bedrooms, each with its own ensuite, walk-in closet, bathroom linen closet and enclosed toilet room**, plus a proper separate office/guest room. Both ensuites retain the repository's premium double vanity, separate tub and separate shower. The selected layout provides two dedicated bedrooms, a furnished office/guest room with clothes storage, three full bathrooms, one occupied level and two illustrative open-forecourt parking spaces. The office can host guests; it is not described as a third dedicated bedroom. Size is flexible and follows useful rooms. No site, jurisdiction, orientation, household accessibility brief or construction budget is verified.
+`tools/twin_gables/compact_design.py` owns the revised dimensioned contract. Its **64 × 50-ft envelope** less **14 × 20-ft open courtyard** gives **2,920 sq ft gross enclosed**, including wall allowances and excluding courtyard. This is **120 sq ft / about 4.3% above** the approximate 2,800-sq-ft target, and **440 sq ft smaller** than the previous 3,360-sq-ft model. Do not call the new design exactly 2,800 sq ft. Room dimensions below are source reservations at finished faces, not field measurements or product approvals.
 
-**Current size target:** approximately **2,800 sq ft**, with both courtyard and rooms reduced thoughtfully. The working convention is gross enclosed planning area including wall allowances and excluding the open courtyard; this stated assumption is carried into all three layout alternatives and may be revised by the user. The previous 68 × 60-ft / 3,360-sq-ft layout is superseded as the current sizing solution. Do not adopt revised dimensions until the user selects a layout direction. Use meters in the native model (1 ft = 0.3048 m).
+**Current evidence:** revised dimensional/furnished-plan coordination is in progress; native adoption, measured functional review and fresh visuals establish completion later. The former native model/photos/site remain the superseded baseline until replacements pass review. Do not reuse old native hashes, object counts or the earlier 21-check pass statement as proof of this revision.
 
-**Evidence state — active interior revision:** this program records the current requirements and coordinated layout proposal. Earlier native/gallery reviews do not establish that this revision is complete. Beds, bathroom door operation, WC proportions, dressing interiors, butler’s pantry, laundry and the public-facing bookcase wall are being revised together. Final asset pins, dimensions, native hash and measured checks must be reconciled after the new model is frozen. Manufacturer selection, engineering, approvals and field verification remain separate.
+Assumptions: an illustrative wooded site, one occupied level, two open parking spaces and no enclosed garage. Survey, climate, orientation, jurisdiction, accessibility brief, budget, structural/MEP design and products remain unverified. Native units are meters; presentation is feet/inches (1 ft = 0.3048 m).
 
-### Current user-directed corrections
+## Finished-face coordinate schedule
 
-- Put both primary bed headboards against deliberate solid backing and align bedside tables with pillows; no accidental floating beds.
-- Choose every bathroom door’s hinge, swing or actual pocket individually. Preserve a usable person’s standing/approach space at basins and fixtures, not merely nonoverlapping furniture boxes.
-- Use smaller, comfortable WC enclosures with clearly drawn toilet bowls/tanks, inside dimensions and pocket/swing graphics. Retain privacy, cleaning and actual toilet approach.
-- Make both walk-ins premium dressing rooms with mixed hanging, drawers, shoes, hamper, mirror and task lighting. Measure a person dressing with drawers open; closed cabinet aisles alone are insufficient.
-- Provide a large butler’s pantry with a useful island, appliance/work counter and as much **reachable, usable** perimeter shelving as fits with proper aisles and service access.
-- Equip the laundry with **two stacked washer/dryer pairs (four machines)**, a utility/stain sink and increased usable storage. Add a **prep sink in the butler’s pantry** opposite the shared wet wall where practical. Final equipment envelopes, doors and service fronts govern the layout; neither sink is optional.
-- Move the laundry’s north wall south by 2 ft. Turn the reclaimed strip into integrated floor-to-ceiling bookcases facing the kitchen/great room, coordinated as continuous built-in joinery rather than freestanding shelves.
+Source origin is the front-west envelope corner; X runs east, Y toward the rear. Exact source coordinates govern if this readable schedule and implementation ever differ.
 
-## Coordinate schedule
-
-The former coordinates are deliberately not carried forward as current dimensions. Three reviewed furnished 2D alternatives are available in [the layout comparison](outputs/plans/layout-options/README.md); each is exactly 2,800 sq ft enclosed on its planning grid. No option has been adopted into the native model. Retain these functional allocations; final `design.py` and the furnished plan govern the adopted dimensions.
-
-| Zone | Required functions and fit checks |
-| --- | --- |
-| Two primary bedrooms | Both king beds at deliberate solid headboard backing, pillow-aligned nightstands, bedside/foot circulation, privacy/daylight and direct access to each suite’s dressing/bathing. |
-| Two premium walk-ins | Mixed hanging, drawers, folded items, shoes, hamper, mirror and task light; actual open-drawer dressing use. Reduce unused area rather than shrinking asset scale. |
-| Two redesigned ensuites | Double basins, separate tub and shower, smaller useful enclosed WC and linen inside each bath. Resolve each door independently. |
-| Office/guest and hall bath | Proper desk, guest bed and storage; separate guest-accessible full shower bath without crossing a primary suite. |
-| Courtyard and enclosed routes | Smaller planted open courtyard, private opaque front entry, coat/drop, bright enclosed routes and clear arrival. Do not use a smaller court as a reason to pinch both galleries. |
-| Public rooms | Useful living seating, occupied dining and complete kitchen, sized around real furniture and operation rather than empty room labels. |
-| Butler’s pantry | Island, prep sink, appliance/work counter, reachable perimeter storage and service access. Preserve distinct work, shelf-access and end routes. |
-| Premium laundry | Two stacked washer/dryer pairs, utility/stain sink, folding and increased storage; four machines and both sinks remain required. |
-| Public-facing bookcases | Keep the user’s 2-ft laundry-wall retreat/reclaimed-strip intent as the support band is reworked; integrated floor-to-ceiling joinery faces kitchen/great room. |
-| Mechanical/services | Preserve equipment fronts, removal path and coordinated shared wet-wall reservations without treating service area as storage. |
-
-**Preliminary area budget, not a final schedule:** both suites about 900–940 sq ft combined; public rooms about 900–1,000; laundry/pantry/bookcases/mechanical about 280–330; office/guest plus hall bath about 190–220; foyer/galleries about 350–400. The ranges overlap a roughly 2,800-sq-ft target but must be reconciled by actual walls and furniture. They are not permission to omit the pantry island, two laundry stacks, either required sink or a suite fixture.
-
-### Door and window coordination
-
-Use 36-in room-door opening targets, with larger entry as above, and check clear opening after frames; do not infer accessibility compliance. Place hinges to avoid wardrobe fronts, fixtures and other doors. Pocket doors need real unobstructed pockets, without pipes, switches or cabinet supports. Baths and bedrooms have their own closable doors. Bathroom access never crosses the other suite.
-
-Front glazing uses controlled clerestories, selective side views and wood-look privacy screens; there is no exposed all-glass central street-to-living sightline. The solid entry opens to the courtyard reveal. Outer side windows share head datums and align with room/structural bays; bathroom glass is screened or high and obscured. Both bedrooms need useful daylight plus a locally verified escape/opening strategy. A nominal triangular clerestory alone does not demonstrate sleeping-room egress. Rear glass can be broad because privacy is assumed toward an illustrative garden; no actual neighbor relationship is verified.
-
-## Ceiling and roof schedule
-
-| Zone | Selected finished clear-height intent | Coordination |
+| Space | Source reservation / intent | Required use |
 | --- | --- | --- |
-| Both front primary bedrooms | Vaulted under the two main roofs | Deliberate exception to a flat bedroom ceiling: high front gable glass illuminates occupied rooms rather than a sealed attic. |
-| Office, bathrooms and closets | 10 ft finished flat | Datum to lowest fixed ceiling/soffit; reductions require explicit redesign or a recorded exception. |
-| Galleries | 10 ft finished flat | Preserve bright, generous circulation with the 4-ft clear target retained and rechecked after the revision. |
-| Foyer/front connector | 12 ft nominal finished flat | Preserve the 12-ft connector ceiling and recheck any changed fixed element; this is a design datum, not a new ray measurement. |
-| Pantry and laundry | 10 ft finished flat | Reserve service distribution above the finished plane. |
-| Living and kitchen gables | 12.9-ft eave architectural datum; 18.5-ft ridge | Current shared roof source reserves approximately 12.2-ft eave / 17.8-ft ridge lining planes. Cover lower-chord design datums are approximately 10.73 ft at the low rafter end, 16.33 ft at the rafter peak and 16.45 ft beneath ridge covers. Retain these cover/roof relationships and refresh the native headroom checks after the revised interior is frozen; these datums are not whole-room clear-height measurements. |
-| Dining/rear center connector | 12 ft finished flat target | Simple lower linking volume with positive drainage; no third competing gable. |
+| Primary west | X 0.75–19.25; Y 0.75–13.75: **18′6″ × 13′** | King at solid west headboard wall, aligned nightstands, useful front gable daylight and vault. |
+| Primary east | X 44.75–63.25; Y 0.75–13.75: **18′6″ × 13′** | Equal suite, mirrored solid east headboard backing. |
+| West dressing | X 11.25–19.25; Y 14.25–23.25: **8′ × 9′** | U-shaped mixed hanging/drawers/shoes/hamper, actual rear corners, mirror/task lighting. |
+| East dressing | X 44.75–52.75; Y 14.25–23.25: **8′ × 9′** | Equal standard and operation review. |
+| West ensuite | X 0.75–10.75; Y 14.25–26.25: **10′ × 12′** | Double vanity, separate tub/shower, linen and compact bidet WC. |
+| East ensuite | X 53.25–63.25; Y 14.25–26.25: **10′ × 12′** | Equal complete program, mirrored layout/individual door check. |
+| Toilet rooms | Each **3′6″ × 5′6″ clear** | Privacy/use/cleaning, pocket operation; premium bidet fixture product unselected. |
+| West gallery | X 19.75–24.75; Y 0.75–35.25: **5′ finished clear** | Clear enclosed route, measured after frame/wall/fixed projections. |
+| East gallery | X 39.25–44.25; Y 0.75–35.25: **5′ finished clear** | Equal route. Four feet is the user project minimum, not a code claim. |
+| Entry | X 25.25–38.75; Y 0.75–6.75: **13′6″ × 6′** | Opaque front door, recessed coats/shoes, bench/drop/mirror, courtyard reveal. |
+| Office/guest | X 7.25–19.25; Y 26.75–35.25: **12′ × 8′6″** main room | Real queen bed, desk/chair and direct wardrobe operation, recognizable plan symbols. |
+| Office closet/study alcove | X 11.25–19.25; Y 23.75–26.25: **8′ × 2′6″** | Deliberate fitted guest closet and useful extension of the office. |
+| Guest bath | X 0.75–6.75; Y 26.75–35.25: **6′ × 8′6″** | Full shower bath, vanity, toilet/exhaust and dry approach; hall access outside primary suites. |
+| Laundry | X 44.75–50.25; Y 23.75–33.75: **5′6″ × 10′** | Two stacked pairs, required stain sink, storage/folding and equipment use/removal. |
+| Butler pantry | X 50.75–63.25; Y 26.75–35.75: **12′6″ × 9′** bounding reservation | West prep/sink run, southwest usable L corner, shallow north/east food shelves, compact island; north joinery recess reduces usable area locally. |
+| Living | X 0.75–25; Y 36.25–49.25: **24′3″ × 13′** | Useful conversation seating and clear garden route. |
+| Dining | X 25–39; Y 27.5–49.25: **14′ × 21′9″** | One dining zone, courtyard-to-garden connection, occupied chair routes. |
+| Kitchen | X 39–63.25; Y 36.25–49.25: **24′3″ × 13′** | Fitted appliance/tall wall, cooking run, useful sink island and occupied stools. |
+| Courtyard | X 25–39; Y 7–27: **14′ × 20′**, 280 sq ft | Sectional/seating, one tree/root reservation, planting and both side sliders with clear approaches. |
 
-Parallel pavilion ridges run front to back; their revised positions follow the resized footprint. The selected roof has full-height walls, broad triangular ends and one continuous pitch/eave line per pavilion. Concept steel columns/rafters carry wood-look covers; **steel sizes, connections, fire protection, deflection and cover support are unengineered**. Do not describe the visible covers as load-bearing timber. Leave real assembly depth rather than treating ridge height as finished headroom. Coordinate drains/downpipes and service terminations with openings and screens.
+Support boundaries are staggered to use the area behind the shorter dressing rooms. Bounding room rectangles are not storage/circulation capacity: measure the actual recesses, furnishings and doorway fronts. Pantry joinery at its northwest/north edge is especially important; do not count the tall-wall recess as empty pantry floor.
 
-## Kitchen and food storage — required
+## Kitchen, tall wall and butler pantry
 
-- Provide a reviewed shared **36-in induction cooktop, 30-in built-in oven and 36-in extraction hood** arrangement. A second oven is optional and excluded from the baseline; the initial design still has a real oven.
-- Include **48-in panel-ready refrigerator/freezer**, real sink/mixer, 24-in dishwasher, waste/recycling pullout, deep cookware drawers, dish/cutlery storage and fitted pantry. Actual library pins belong in `project.json` and `assets/README.md`.
-- Replan the cooking run and useful kitchen island within the smaller public room. Fit sink, dishwasher, waste and drawers without arbitrary asset scaling; previous island coordinates are not frozen. Retain at least **48 in between installed working fronts**. Check real fridge depth/handles, hinges and open-door envelopes separately; nominal cabinetry dimensions do not prove usable space.
-- Put sink, dishwasher and bins in actual open cabinet bays, with a true sink opening. Provide at least 36 in useful preparation surface, proper cooking/refrigerator landing surfaces and reachable storage.
-- Three stools require 24-in places, actual knee recesses and **44 in or more behind occupied seating** where people pass. Keep the gallery/dining route independent of appliance operation. Test pantry access with the dishwasher and fridge open.
-- The butler’s pantry dimensions are under recheck with the smaller footprint; the earlier 13 × 10-ft proposal is not frozen. Fit a modest but useful central prep/storage island, appliance counter, **prep sink**, shallow reachable food shelves and deliberate deep storage where needed. Coordinate the prep sink with the required laundry utility sink across the shared wall where the operating layout permits; this is a plumbing-zone concept, not engineered pipe routing. Do not call nominal cabinet frontage usable shelf capacity; record real shelf dimensions, count, contents and reach.
-- Measure island-to-counter work aisle, island-to-shelf access aisle, end routes, entry, drawers and appliance use separately. A starting target is 42 in at the active counter and 36 in at general access, adjusted for the selected equipment/person scenario. These are planning targets, not code approvals. Shrink/reconfigure the island or shift storage if useful circulation fails.
-- Preserve a clear maintenance/removal route to the mechanical reservation. Cabinetry cannot conceal the service panels or occupy the required operator/removal zone.
-- Give the hood an identified chase to an exterior termination without clashing with the steel or beam covers. Induction does not remove extraction requirements. Exact product clearances, airflows, makeup air and electrical design remain unselected.
+Provide the complete induction cooking/oven/externally ducted extraction set, 48-in integrated refrigerator/freezer, real sink, 24-in dishwasher, waste/recycling, cookware/dish/cutlery storage, useful prep and landing surfaces. Existing compatible equipment pins may be reused; exact adoption belongs in `project.json` and `assets/README.md`.
 
-## Both primary suites — required and equal functional standard
+The refrigerator moves to the public-facing tall-cabinet wall beside the books and pantry entry. The revised concept reserves a genuine **25-in installation depth**, a matching finished front, full-depth above-fridge cabinetry, proper fillers and a real wall setback. Preserve ventilation, shutoffs, service and full door/handle/drawer-removal use. A panel-ready name or closed-box fit does not establish product compatibility; never compress the old deep asset to make it appear integrated.
 
-Each suite must have a real king-bed layout with bedside furniture, accessible bed sides and foot, usable walk-in clothes storage, and its own complete ensuite. Do not satisfy the second suite with a secondary-room compromise.
+The main island is an 8-ft-long fitted sink/storage/social assembly with a 42-in worktop depth. The current reservation begins at Y 40.4 ft after allowing for 40-mm tall-wall handles, preserving approximately **48 in at that working front**. Its rear ends at Y 43.9; rear glazing finished face Y 49.25 leaves **64.2 in**, or approximately **44.2 in behind a 20-in occupied stool allowance**. Verify actual adopted pulls/seat positions, side working aisle, dishwasher/waste travel, fridge use and pantry access in native geometry; these source calculations are not a native pass.
 
-Each resized walk-in must remain a planned dressing room. Replace repeated closed wardrobe rows with a coordinated mix of long hanging, double/short hanging, folded-item drawers, shoe shelves, hamper, mirror and integrated task light. Record storage capacity by type for **each** suite, exact shared component versions and accessible fronts. Test the longest drawer and a person standing at it, nearby hanging access and the bedroom/closet doorway. Do not install a decorative closet island or bench that consumes the dressing route.
+The pantry uses a coordinated west preparation/sink run and **southwest L corner**, with shallow north/east shelves. Draw the corner's notched footprint, access fronts, continuous worktop, fillers and reachable contents. The island is deliberately compact: about **34 × 24 in** after the adopted counter overhang/real depth was included, rather than forcing a nominal 36-in box into the finished aisle. Target at least **42 in at the active west counter** and **36 in at shelf/end routes**; actual east aisle is approximately 37 in at the source reservation. Model open drawers and a standing user, including sequential corner use, before accepting fit.
 
-Each thoughtfully resized ensuite retains two basins, a 72 × 36-in separate tub, separate shower, enclosed toilet room and linen cupboard inside the bath. Reduce the WC’s surplus floor area only after fitting the actual toilet, cleaning access, standing place and door. Record the final **clear inside** WC dimensions rather than keeping the previous larger enclosure as an assumed premium requirement.
+Pair the pantry prep sink and required laundry stain sink across the shared wet wall. Host cabinets/worktops must provide actual bowl openings, faucet reach, trap/support volume and reachable plumbing/service access. The sinks serve different functions; neither is optional. Shared-wall adjacency is a services reservation, not engineered plumbing.
 
-### Bathroom opening schedule — individually resolved
+## Suites, dressing and bathrooms
 
-| Opening | Required decision and evidence |
+Each king bed uses the actual library footprint and sits at deliberate solid headboard backing with a small documented gap. Preserve side/foot routes, align nightstands with pillows and keep bed hardware clear of window shades. Do not shrink or stretch furniture to satisfy a room label.
+
+Each 8-ft-wide U walk-in has two nominal 24-in-deep side runs and a **4-ft center aisle**, before any drawer/handle/clothes projection. The 9-ft depth replaces the earlier long closets and returns useful area to support rooms. Complete the back wall with coordinated corners and mixed storage; record hanging rail length, drawer/folded capacity, shoe/hamper storage, mirror and task lights for each suite. Test drawers fully open with a person standing, clothes projection and entry operation. No decorative closet island/bench is needed.
+
+Each 10 × 12-ft ensuite contains two basins with mirrors/task lights, separate 72 × 36-in tub, separate shower, linen inside the bathroom and a compact enclosed toilet room. Compose the tub along a deliberate wall/daylight relationship with a reachable filler, dry entry and cleanable/installed surround. Fit shower controls/entry and vanity fronts rather than scattering fixtures through a large room. Bathroom windows use high/obscured or screened glazing plus controllable opaque night privacy; evaluate actual bathing, showering, dressing and toileting sightlines. A decorative screen alone does not establish privacy.
+
+The toilet rooms reserve **42 × 66 in clear**. Premium bidet/integrated washlet toilets are preferred; TOTO is a reference, not a manufacturer-exact model or selected installation. Draw the fixture, cleaning gaps, standing approach, water/power access and pocket door clearly. These compartments are part of two ensuites, not additional full bathrooms.
+
+| Opening | Required operation and review |
 | --- | --- |
-| West bedroom → ensuite | Select hinge/swing or full pocket after checking the occupied basin approach, tub and the person entering. Show closed, intermediate and fully open states. |
-| East bedroom → ensuite | Resolve independently against that room’s entry and fixtures; do not copy a swing solely because the other suite uses it. |
-| Each ensuite → WC | Choose outward or pocket operation that preserves privacy, toilet approach and cleaning. Record clear dimensions, opening and travel. |
-| Gallery → hall bath | Keep both the hall route and occupied fixture standing positions usable; coordinate its pocket/leaf with adjacent walls and storage. |
+| Each bedroom → ensuite | Explicit pocket direction/cavity from the dimensional source; check full travel, privacy latch/retrieval and person entering with occupied vanity/bathing zone. |
+| Each ensuite → WC | Pocket opening/host wall, usable clear passage, privacy, toilet approach and retrieval pull; no oversized empty enclosure. |
+| Gallery → laundry | Pocket clear of wet-wall services, machines and installed cabinets; equipment replacement route preserved. |
+| Office/hall → guest bath | Individually resolved pocket, cavity and occupied fixture clearance; ordinary guests do not enter a primary suite. |
+| Suite/office entries | Explicit hinges/swings, intermediate/full opening and clear gallery route; source orientation rather than a generic decorative angle. |
 
-If a pocket is chosen, model its actual unobstructed cavity and full travel, provide retrieval pull/privacy latch and access, and keep plumbing, switches and cabinet fixing clear. A surface barn door is not the default solution. No default decorative 55-degree leaf may stand in for an operation review. The floor plan must show a recognizable toilet tank/bowl, enclosure boundaries, inside dimensions and unmistakable door graphics. WC rooms remain part of their ensuites, not additional full baths.
+A real pocket needs unobstructed cavity/travel without pipes, switches or cabinet fixings. Barn doors are disfavored. Geometric noncollision alone does not establish occupied fixture use or acoustics.
 
-Basin, tub, shower and linen placement must agree with the new door and WC geometry. Keep the two basins comfortably separated, preserve dry standing space and towel/storage access, and coordinate mirrors/task light, shower controls and bath/WC exhaust. Product selection and hot-water demand remain unresolved engineering decisions.
+## Laundry, arrival and services
 
-## Office, guest bath and household support
+Laundry contains **two original generic premium compact stacks**, each one washer plus heat-pump dryer, four machines total. Reference asset dimensions are 596 × 643 mm per body and approximately 1,711 mm stacked geometry with an 1,800-mm installation-height allowance. Current exact product/stacking kit is unselected. Preserve rear services, door sweep plus a person/basket, upper-unit reach, stain sink and storage use. Approved kits, floor support, heat dissipation, condensate and electrical/water/drain details remain product/system decisions.
 
-The resized office/guest room must hold a proper desk/chair, a real guest bed and usable clothes storage. Test the actual selected furniture together rather than inheriting the previous room’s dimensions. Test working and guest-sleeping modes together with wardrobe operation. Keep the hall bathroom entrance outside the office, usable by daytime guests without entering a bedroom.
+The northern two-foot strip forms integrated full-height public bookcases alongside the kitchen tall wall. Align bases/fronts/vertical divisions/top closure and provide a real partition behind them. Upper shelves may require occasional safe access; do not imply every 10-ft shelf is daily reachable.
 
-| Provision | Selected concept / remaining check |
+The opaque entry receives recessed coats/shoes, a bench and small keys/mail/mirror surface. Keep both 5-ft galleries unobstructed. Parking and pedestrian paths remain illustrative outdoor allocations, outside enclosed area; native arrival review must use parked cars and real opening/approach envelopes.
+
+Reserve building-service locations, front access and replacement routes explicitly; neither pantry storage nor an unverified generic cupboard proves HVAC/water-heating fit. Water demand, heating/cooling/ventilation, electrical panel/data/alarms, hood/bath exhaust, fresh air, moisture and condensate strategies remain to be sized. Fireplace, pool, garage, extra oven and second kitchen/dishwasher are not required by this brief.
+
+## Heights, vault enclosure and shading
+
+| Zone | Clear-height/design intent |
 | --- | --- |
-| Hall bathroom | Resized full shower bath: toilet, vanity, shower, exhaust and dry standing area. The shared 900-mm shower, toilet and vanity are modeled; no secondary tub is necessary because both suites have tubs. |
-| Coats, shoes and bags | Foyer side alcoves leave the center entry and both gallery connections clear. |
-| Linen and cleaning | Separate linen cupboard inside **each ensuite**, plus laundry household/cleaning storage. A mechanical service rectangle is not general storage. |
-| Laundry | **Two stacked washer/dryer pairs, four machines total**, utility/stain sink, folding and increased usable household storage are required. Check all machine doors, upper-unit reach, sink operation, baskets, storage fronts and equipment service/removal. Selected products and approved stacking kits govern dimensions; generic models do not establish installation approval. Replan the preliminary room if it fails. |
-| Seamless bookcase wall | Fill the reclaimed northern 2-ft strip with coordinated floor-to-ceiling joinery facing the public room; align fronts, bases, vertical divisions and top closure. Reuse or publish suitable shared modules and check nearby kitchen/dining circulation. |
-| Building services | Resize the service reservation with the equipment allowance and maintenance/removal route; do not assume the old room or panel dimensions remain valid. Keep the adjoining pantry service approach free and preserve equipment-removal routes. This is not a claim that selected HVAC, water heating and ventilation equipment fits or is sized. Heat-pump water-heater airflow/volume needs a real selected solution. |
-| Electrical/data/alarms | Reserve reachable panel/network/service locations and appliance loads; coordinate detectors, outlets and lighting. A lighting layout is not an electrical design. |
-| Parking | Two 9 × 20-ft marked passenger-car bays on a 24 × 58-ft open paved forecourt, with side margins, a gap between bays and a separate 5-ft-wide pedestrian link. No carport roof is modeled. Outside enclosed area; real vehicles/open-door envelopes, turning, setbacks and site fit remain unverified. |
-| Outdoor living | Central protected garden and generous rear terrace with dining/lounge zones and clear door routes. Grade and drainage are illustrative, not surveyed. |
-| Fireplace | Optional and excluded from the baseline. A future addition needs fuel/type, actual clearances and coordinated vent/exit route. |
-| Garage, pool, second kitchen, second dishwasher, extra oven | Excluded from baseline; not requested and not needed for the selected program. |
-| Climate/envelope | Unknown site/climate. Coherent roof collection/overflow, shading, wall build-up and service routes are required concept provisions; capacities/performance/approvals remain professional checks. |
+| Front primary bedrooms | Vaulted, with gable light serving the occupied bedroom. |
+| Rear living/kitchen | Vaulted; shared roof datums approximately 12.9-ft eave and 18.5-ft ridge. |
+| Office, baths, dressing, laundry, pantry and galleries | 10-ft finished flat, measured after any fixed soffit/services. |
+| Entry and center dining connector | Approximately 12-ft finished flat. |
 
-## Library selection record
+Roof lining is nominally 12.2-ft eave / 17.8-ft ridge before local beam-cover reductions. Record actual clear heights to the lowest relevant fixed element, not a whole-room claim based on ridge height. Structure is concept steel with nonstructural wood-look covers; member sizes/connections/fire/thermal design is unengineered.
 
-These component families are the starting inventory. The revised dressing, pantry and full-height bookcase assemblies must reuse compatible library options or publish missing repeatable variants; record final exact pins in `assets/README.md` and `project.json`. Existing appliance/bath pins are not proof that the revised host installation passes.
+Close private-room boundaries to the roof assembly, including above lower service ceilings and around beam/service penetrations. Retain the room vaults; do not flatten bedrooms to solve the prior connecting upper void. Geometric closure does not establish an acoustic rating; assemblies, doors and penetrations need specification.
 
-- `appliances/induction-cooktop-36in/v001`, `built-in-oven-30in/v001`, `wall-hood-36in/v001`.
-- `appliances/smoked-oak-panel-ready-fridge-48in/v001`, `smoked-oak-panel-ready-dishwasher-24in/v001`.
-- `cabinetry/smoked-oak-pantry-shelf-2ft/v001` (24-in module, 12-in shelf depth), `oak-wardrobe-2ft/v001` (nominal 24-in bay/depth plus projecting handles).
-- `fixtures/shower-tray-screen-1500x1200/v001` for both ensuites and `shower-tray-screen-900/v001` for the hall bath; `freestanding-tub-72in/v001`, `toilet-elongated/v001`, `vanity-basin-mixer-mirror/v001` (host counter/cabinet modeled).
-- `cabinetry/oak-linen-cabinet-2ft/v001` inside both ensuites and `appliances/front-loading-laundry-600/v001` for generic laundry equipment.
+Provide motorized custom gable shades with reachable wall/bedside controls and separate lower-window shading. Coordinate actual shaped-glass divisions, cassettes/stack, power and maintenance. Inspect open/closed shading and nighttime bedroom privacy before ImageGen. Exact products, darkness/light gaps and installation remain unverified.
 
-## Acceptance routes and proof
+## Raised floor and courtyard relationship
 
-Before a resolved concept claim, inspect the furnished plan and native scene and measure: parked car → sheltered solid entry → coat/drop → either enclosed gallery → living/dining; **each** primary bedroom → its own WIC → its own bathroom fixtures/WC/linen; office → hall bath; laundry → both suites; refrigerator → prep → cooking → dining; sink → open dishwasher/waste; pantry → kitchen; living/dining → rear terrace; each occupied room → plausible outdoor escape route.
+Develop raised framed floors over an accessible crawlspace/service zone. The model owner coordinates actual floor/grade/crawl datums, foundations/beam obstructions, access hatch or service pit, pipe slopes/shutoffs and moisture strategy. Prefer near-level courtyard terrace access with lower planting/root zones. Show thresholds, drainage/overflow and soil separation in section; a raised house does not automatically require a step at each slider. Foundation/site/climate/soil/accessibility and waterproofing remain unverified professional decisions.
 
-Record smallest actual clear widths, open door/drawer states, each WIC's usable storage and aisle, desk/guest-bed operation, appliance landing surfaces, bath/WC/shower access, service/removal fronts and finished ceiling/beam-cover heights. Review front, back and both sides together. A route target, attractive image or complete checklist does not by itself close native-model review.
+## Native review and delivery
 
+Inspect the furnished coordination plan before the native build, then review source and actual adopted library bounds together. Required evidence includes headboard gaps/nightstands; both 5-ft finished galleries; both 8-ft U closets and actual drawer/dressing use; bathroom/WC door and cleaning/standing positions; fitted pantry corners/counters/island aisles; two laundry stacks and paired sinks; flush fridge/full-depth upper/hinges; guest bed/desk/closet; entry furnishings; service/removal access; enclosure to roof and motorized shading; crawlspace/court thresholds.
 
-## Revision verification gate
+Reopen native/IFC and reconcile matching hashes, dependencies, measured receipts and plan source. Inspect actual front/rear/side/site, courtyard, kitchen/living, both suite/bath views, dressing, pantry, laundry and bookcase/tall-wall images. Functional failures prevent review closure. Product/site/engineering limitations remain labeled.
 
-The previous frozen scene and its 21-check receipt are **superseded for this active revision**. Do not reuse their hash, object/dependency counts or pass statement as evidence for the changed model. On the new freeze, verify matching native/functional receipt hashes and reconcile every changed room, door, asset, drawing and photographic study.
-
-Required additional evidence: headboard-to-solid-wall gaps and bedside alignment; occupied basin/door operation; smaller WC dimensions and legible graphics; each dressing storage type and open-drawer standing space; pantry island/counter/shelf aisles and service route; two stacked laundry pairs, required utility sink and pantry prep sink, machine-door/operator/service use; public-facing bookcase dimensions, height and circulation. Keep geometric samples, visual review and professional/product verification distinct.
+After reviewed native renders, complete the generous photographic ImageGen tour and existing collection entry/page refresh. Home README/output index retain the complete gallery, occupied-level plan and signature views. Root catalog remains the compact one-photo/one-plan directory. Prior gallery/website images remain baseline evidence until new reviewed files are promoted.

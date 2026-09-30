@@ -9,91 +9,120 @@
       "path": "outputs/images/01-front.png",
       "caption": "Private front arrival, twin gables and timber-covered framing",
       "view": "exterior",
-      "sha256": "f11c6919235f386ba0268e251bd42715edcd0cb79de1c7b161e4141a30e6ffe3",
+      "sha256": "b2d5f1243d50d45eaf6790ee5a2ee6c7faf8c080167a0000d5afd721b8f7b9d9",
+      "source_model_sha256": "7814870b835acdf6fec03e373c5314c20aa99422239274cc89677e08f5936257",
+      "operating_state": "canonical",
+      "metadata_equivalence": "model/metadata-equivalence.json",
       "exterior_role": "arrival"
     },
     {
       "path": "outputs/images/02-rear.png",
       "caption": "Vaulted living and kitchen opening to the rear garden terrace",
       "view": "exterior",
-      "sha256": "24cc9d3c94a23cb89ffbc8869c08f11be1f641862df5132224cba56fd33f55d0",
+      "sha256": "658cbee27f2c673bb3123eb123cfbaa4e58949c7c3ffc5f686cbc70b4a96f33c",
+      "source_model_sha256": "7814870b835acdf6fec03e373c5314c20aa99422239274cc89677e08f5936257",
+      "operating_state": "canonical",
+      "metadata_equivalence": "model/metadata-equivalence.json",
       "exterior_role": "outdoor"
     },
     {
       "path": "outputs/images/03-side.png",
       "caption": "Coordinated side elevation, consistent eaves and window rhythm",
       "view": "exterior",
-      "sha256": "680fae1680f765ce2e10905caa4277d410dde38e3fcf391ed0e047825b7b0f25",
+      "sha256": "d34b4a7cb1aef36eb53019adb86b480f145b16af5f4474b66bf7d2e0f214edd7",
+      "source_model_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "operating_state": "canonical",
       "exterior_role": "site"
     },
     {
       "path": "outputs/images/04-living.png",
       "caption": "Vaulted living room and garden connection",
       "view": "interior",
-      "sha256": "04766e9e107b3b64afb4ae9c120200e47c28ffb7f1cc70451480eb111b7fd825"
+      "sha256": "25c6b69c5619f305f2b8a25ca7c40e2607810dd0e4e60b10fa4f5495dcd0a304",
+      "source_model_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "operating_state": "canonical"
     },
     {
       "path": "outputs/images/05-kitchen.png",
       "caption": "Complete kitchen, preparation island and fitted storage",
       "view": "interior",
-      "sha256": "0e2cdcd9f8f1d49aa8ce18a764817c3822eaf60adca7747e54f93eef2995d7ad"
+      "sha256": "955e5b1079b30842187c7aa74013016b987209130765c559ea3c712d2956403c",
+      "source_model_sha256": "7814870b835acdf6fec03e373c5314c20aa99422239274cc89677e08f5936257",
+      "operating_state": "canonical",
+      "metadata_equivalence": "model/metadata-equivalence.json"
     },
     {
       "path": "outputs/images/06-courtyard.png",
       "caption": "Open-air courtyard and sheltered internal galleries",
       "view": "exterior",
-      "sha256": "7cf118a4d0c89567372f271e3c1531cc0e421f7ce0627ae9aad2ebef9aad0e98",
+      "sha256": "1788140e44a8159c1c4039ffc45a1f7259318db40717bf3cdf565c9e67a41d7b",
+      "source_model_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "operating_state": "canonical",
       "exterior_role": "outdoor"
     },
     {
       "path": "outputs/images/07-primary.png",
       "caption": "Vaulted primary bedroom with screened street-facing glazing",
       "view": "interior",
-      "sha256": "7d8e10e7ec66e0379458566c6154175717cf24f1d301d81935cb2635c612f079"
+      "sha256": "ff0c0e9ed62789987fb6bede424280b88f913c21a7338bc177d0f71e3333926e",
+      "source_model_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "operating_state": "canonical"
     },
     {
       "path": "outputs/images/08-primary-bath.png",
       "caption": "Primary ensuite double vanity and bathing finishes",
       "view": "interior",
-      "sha256": "462f711b79fecfe7303a433f96563f7fe936a614ed70f9b11f5a02509f49bdd8"
-    },
-    {
-      "path": "outputs/images/09-rear-terrace.png",
-      "caption": "Rear terrace for outdoor dining and sitting",
-      "view": "exterior",
-      "sha256": "b61efa248d0cea9c88d2b0bf70516560b6b5ff833c722ff38cc143fb34e0a8df",
-      "exterior_role": "outdoor"
-    },
-    {
-      "path": "outputs/images/11-east-primary.png",
-      "caption": "Second equally complete primary bedroom",
-      "view": "interior",
-      "sha256": "7bd56756d62c560898f26d73a17eafb9af659e0c88af94a274a1fad6a93fc324"
-    },
-    {
-      "path": "outputs/images/12-east-bath.png",
-      "caption": "Matching double vanity in the second primary ensuite",
-      "view": "interior",
-      "sha256": "47ac7fbcc814032d50f8e37a110a7ee2d50b5a04aec00b2284af4310988ac0a3"
-    },
-    {
-      "path": "outputs/images/14-bath-detail.png",
-      "caption": "Closed bathroom linen closet beside the separate shower",
-      "view": "interior",
-      "sha256": "69caf5167b479266a647e781d22831c51e7d48fdebdbb2a21c5f6d3018e5af14"
+      "sha256": "0fc67533d0c613659120f0c4dc683c8145fd8cc8e1f3463d0ec47117daa4fc54",
+      "source_model_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "operating_state": "canonical"
     },
     {
       "path": "outputs/images/13-dressing.png",
-      "caption": "Walk-in clothes storage with a usable central aisle",
+      "caption": "Fitted dressing room with mixed hanging, drawers and shoe storage",
       "view": "interior",
-      "sha256": "e834f4db5a67c0dcc730ea55438891280fc823395dc0246a6b691e21f9dbb3bf"
+      "sha256": "f73c60fbebb2fe640cac86c0a1a28f7a7cc8ae06ae8b4a307257135e2b3fb214",
+      "source_model_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "operating_state": "canonical"
     },
     {
-      "path": "outputs/images/10-roof-site.png",
-      "caption": "Two parallel roof ridges and the open courtyard",
-      "view": "exterior",
-      "sha256": "40e39cd408101c38a9d45040f185715b282039f571a85177972e4ca41aa6fe9d",
-      "exterior_role": "site"
+      "path": "outputs/images/15-butlers-pantry.png",
+      "caption": "Butler pantry with preparation island, sink and perimeter storage",
+      "view": "interior",
+      "sha256": "a1013a3ba6971f0c95c89fece044393e601275145610bbe6a2f763f37909dcbe",
+      "source_model_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "operating_state": "canonical"
+    },
+    {
+      "path": "outputs/images/16-library-wall.png",
+      "caption": "Seamless full-height bookcases facing the shared living space",
+      "view": "interior",
+      "sha256": "5b4c42f32d0fe3282d9c808128a4790d0f39663e50ccf4caba99a0d952712f5a",
+      "source_model_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "operating_state": "canonical"
+    },
+    {
+      "path": "outputs/images/19-laundry.png",
+      "caption": "Two laundry stacks, stain-treatment sink and household storage",
+      "view": "interior",
+      "sha256": "e4315e43920c867d432226f2fd664f53ba9c23662706928d9a7e4c2230cca4f9",
+      "source_model_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "operating_state": "canonical"
+    },
+    {
+      "path": "outputs/images/20-entry.png",
+      "caption": "Courtyard arrival with fitted coat, shoe and drop storage",
+      "view": "interior",
+      "sha256": "820eb41cc54685c7352d642e12acfe66c801d0461ee10a2962f57b6081f741cd",
+      "source_model_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "operating_state": "canonical"
+    },
+    {
+      "path": "outputs/images/21-gable-shades-closed.png",
+      "caption": "Motorized gable and lower-window shades in their closed state",
+      "view": "interior",
+      "sha256": "b98bc80331e1f8de31cfada1610fc04b055c32582d633a3a5fd154122088b328",
+      "source_model_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "operating_state": "shades-closed"
     }
   ],
   "plans": [
@@ -121,13 +150,33 @@
     },
     {
       "id": "dual-suites",
-      "label": "Two primary suites with ensuite and walk-in storage",
+      "label": "Two primary suites with ensuite and fitted dressing storage",
       "renders": [
         "outputs/images/07-primary.png",
         "outputs/images/08-primary-bath.png",
-        "outputs/images/12-east-bath.png",
-        "outputs/images/13-dressing.png",
-        "outputs/images/14-bath-detail.png"
+        "outputs/images/13-dressing.png"
+      ]
+    },
+    {
+      "id": "butler-pantry",
+      "label": "Fitted butler pantry",
+      "renders": [
+        "outputs/images/15-butlers-pantry.png"
+      ]
+    },
+    {
+      "id": "library-wall",
+      "label": "Built-in library and kitchen joinery",
+      "renders": [
+        "outputs/images/16-library-wall.png"
+      ]
+    },
+    {
+      "id": "gable-shading",
+      "label": "Operable gable shading",
+      "renders": [
+        "outputs/images/07-primary.png",
+        "outputs/images/21-gable-shades-closed.png"
       ]
     }
   ],
@@ -135,85 +184,85 @@
     "path": "outputs/images/photo-hero.png",
     "caption": "Private timber arrival beneath the twin gables",
     "source_render": "outputs/images/01-front.png",
-    "source_sha256": "f11c6919235f386ba0268e251bd42715edcd0cb79de1c7b161e4141a30e6ffe3",
-    "image_sha256": "b850f2ec8b4ef2cfbe56b6cae09e1cc24d44feee16317789e7f582323c45d62e",
+    "source_sha256": "b2d5f1243d50d45eaf6790ee5a2ee6c7faf8c080167a0000d5afd721b8f7b9d9",
+    "image_sha256": "7dcfaa948e87144d645a26e11fb8a930c821b4e8c786b8a2296dbb859c865517",
     "kind": "ai-photographic-study",
-    "tool": "ImageGen (built-in)",
+    "tool": "image_gen.imagegen built-in edit, referenced_image_paths",
     "provenance": "outputs/photo-provenance.json"
   },
   "photographic_exteriors": [
     {
       "path": "outputs/images/photo-rear.png",
-      "caption": "The glazed rear elevation opens to the garden terrace",
+      "caption": "Garden-facing living and kitchen beneath separate vaults",
       "source_render": "outputs/images/02-rear.png",
-      "source_sha256": "24cc9d3c94a23cb89ffbc8869c08f11be1f641862df5132224cba56fd33f55d0",
-      "image_sha256": "a46e151f936b005eea020dfb287d664ed9db09a2c2f9e41040f47ada74f9f9d6",
+      "source_sha256": "658cbee27f2c673bb3123eb123cfbaa4e58949c7c3ffc5f686cbc70b4a96f33c",
+      "image_sha256": "381470b9051b40b2b1bbde98b9e2b0db1f35715363442cecb133b00580b10c41",
       "kind": "ai-photographic-study",
-      "tool": "ImageGen (built-in)",
+      "tool": "image_gen.imagegen built-in edit, referenced_image_paths",
       "provenance": "outputs/photo-provenance.json"
     },
     {
       "path": "outputs/images/photo-side.png",
-      "caption": "A continuous roofline and measured side-window rhythm",
+      "caption": "Continuous eaves and a coordinated side-window rhythm",
       "source_render": "outputs/images/03-side.png",
-      "source_sha256": "680fae1680f765ce2e10905caa4277d410dde38e3fcf391ed0e047825b7b0f25",
-      "image_sha256": "a0c5c08500536a566f406a1a6a354508903273b65d5869f70f95522cfc5861c6",
+      "source_sha256": "d34b4a7cb1aef36eb53019adb86b480f145b16af5f4474b66bf7d2e0f214edd7",
+      "image_sha256": "40637c9c7459f690bb6414e464e3edfb88d5020e427db1eabaa55b3feec32aab",
       "kind": "ai-photographic-study",
-      "tool": "ImageGen (built-in)",
+      "tool": "image_gen.imagegen built-in edit, referenced_image_paths",
       "provenance": "outputs/photo-provenance.json"
     },
     {
       "path": "outputs/images/photo-courtyard.png",
-      "caption": "A private planted courtyard between glazed galleries",
+      "caption": "Compact planted courtyard and sectional seating",
       "source_render": "outputs/images/06-courtyard.png",
-      "source_sha256": "7cf118a4d0c89567372f271e3c1531cc0e421f7ce0627ae9aad2ebef9aad0e98",
-      "image_sha256": "b712d6d52cfeb11230eb38ce7039e801378a3b1b8bdf74850f206f9877cec9b0",
+      "source_sha256": "1788140e44a8159c1c4039ffc45a1f7259318db40717bf3cdf565c9e67a41d7b",
+      "image_sha256": "21b570918d5984c8a601a09f36faf58069e06b603419a27e46e190b776599326",
       "kind": "ai-photographic-study",
-      "tool": "ImageGen (built-in)",
+      "tool": "image_gen.imagegen built-in edit, referenced_image_paths",
       "provenance": "outputs/photo-provenance.json"
     }
   ],
   "photographic_interiors": [
     {
-      "path": "outputs/images/photo-living.png",
-      "caption": "AI photographic study \u2014 vaulted living, dining and the garden-facing public rooms.",
-      "source_render": "outputs/images/04-living.png",
-      "source_sha256": "04766e9e107b3b64afb4ae9c120200e47c28ffb7f1cc70451480eb111b7fd825",
-      "image_sha256": "39798ceca5b8c2def95e82e5a15ee9b4de6abe28c7fb63348b6324df0ffb5fca",
-      "kind": "ai-photographic-study",
-      "tool": "ImageGen (built-in)",
-      "provenance": "outputs/photo-provenance.json"
-    },
-    {
       "path": "outputs/images/photo-kitchen.png",
-      "caption": "AI photographic study \u2014 complete cooking wall, paneled refrigeration and sink island beneath the wood-lined vault.",
+      "caption": "Cooking wall and preparation island beneath the wood-lined vault",
       "source_render": "outputs/images/05-kitchen.png",
-      "source_sha256": "0e2cdcd9f8f1d49aa8ce18a764817c3822eaf60adca7747e54f93eef2995d7ad",
-      "image_sha256": "2d6f618ca9af60c036ead71bca0f7f077ead36e1dc7a5e84f0fc394db40e37b1",
+      "source_sha256": "955e5b1079b30842187c7aa74013016b987209130765c559ea3c712d2956403c",
+      "image_sha256": "3dfa67c700182d36972519f046caf480656b6de5e65e26fd384b32b861f8678e",
       "kind": "ai-photographic-study",
-      "tool": "ImageGen (built-in)",
+      "tool": "image_gen.imagegen",
       "provenance": "outputs/photo-provenance.json"
     },
     {
-      "path": "outputs/images/photo-primary.png",
-      "caption": "AI photographic study \u2014 primary suite with a high wood-lined ceiling, clerestory daylight and screened front glazing.",
-      "source_render": "outputs/images/07-primary.png",
-      "source_sha256": "7d8e10e7ec66e0379458566c6154175717cf24f1d301d81935cb2635c612f079",
-      "image_sha256": "7593fa5bf89a07dd298d4c7b8fd798101b71ff17da36ecd7cf7b846ccbf63da8",
+      "path": "outputs/images/photo-living.png",
+      "caption": "Vaulted living, one dining area and the rear garden connection",
+      "source_render": "outputs/images/04-living.png",
+      "source_sha256": "25c6b69c5619f305f2b8a25ca7c40e2607810dd0e4e60b10fa4f5495dcd0a304",
+      "image_sha256": "b99282ef7ba3b1f9189ed0d440bc9f333e5b1da53b193eeaa4d6dfe543cda42e",
       "kind": "ai-photographic-study",
-      "tool": "ImageGen (built-in)",
+      "tool": "image_gen.imagegen",
       "provenance": "outputs/photo-provenance.json"
     },
     {
-      "path": "outputs/images/photo-bath.png",
-      "caption": "AI photographic study \u2014 primary ensuite double vanity, with paired vessel basins, oak drawer storage and the closed wood door.",
-      "source_render": "outputs/images/08-primary-bath.png",
-      "source_sha256": "462f711b79fecfe7303a433f96563f7fe936a614ed70f9b11f5a02509f49bdd8",
-      "image_sha256": "cea66dd1bdf21452dc2129d1cfb03a3d04d51295d29b7204cd8b8debb953a791",
+      "path": "outputs/images/photo-pantry.png",
+      "caption": "Fitted butler pantry with corner storage and preparation island",
+      "source_render": "outputs/images/15-butlers-pantry.png",
+      "source_sha256": "a1013a3ba6971f0c95c89fece044393e601275145610bbe6a2f763f37909dcbe",
+      "image_sha256": "2fc27bf794a4004d71adf2658eb78f9b5f0300214811b8c82226a25c30e69e11",
       "kind": "ai-photographic-study",
-      "tool": "ImageGen (built-in)",
+      "tool": "image_gen.imagegen",
+      "provenance": "outputs/photo-provenance.json"
+    },
+    {
+      "path": "outputs/images/photo-dressing.png",
+      "caption": "U-shaped dressing storage with usable corners and shallow drawers",
+      "source_render": "outputs/images/13-dressing.png",
+      "source_sha256": "f73c60fbebb2fe640cac86c0a1a28f7a7cc8ae06ae8b4a307257135e2b3fb214",
+      "image_sha256": "c5bde50217f2be06cb14579b1acf8df7c0372827254b426e68de73aa08219459",
+      "kind": "ai-photographic-study",
+      "tool": "image_gen.imagegen",
       "provenance": "outputs/photo-provenance.json"
     }
   ],
-  "review_note": "Reviewed all 14 native views, both plan sheets and 8 model-derived photographic studies; corrected roof-cover intersections, camera/plant occlusion, appliance visibility, door/latch operation and driveway connection. Generic concept geometry and product/engineering limits remain documented."
+  "review_note": "Reviewed14 native presentation views, all4 native-derived drawing sheets and8 photographic studies. Fresh native/asset/repository, independent31-check geometry, IFC4 schema and Bonsai import pass. Verified metadata-only equivalence preserves actual render and IFC source hashes; product/site/engineering and acoustic limits remain documented."
 }

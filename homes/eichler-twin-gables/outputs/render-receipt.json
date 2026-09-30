@@ -1,106 +1,143 @@
 {
   "views": {
-    "08-primary-bath": {
-      "native_sha256": "de8b42f5d457c2332b92658a116c562ca89da1e44168826c2c78be50ccd2fe89",
-      "render_script_sha256": "c036ad85c1f230e5257c6bec789baaa56d7f86d410aa170904786797b893142e",
-      "image_sha256": "462f711b79fecfe7303a433f96563f7fe936a614ed70f9b11f5a02509f49bdd8",
-      "camera_matrix_world_m": [
-        [
-          -0.5046963691711426,
-          -0.12479966878890991,
-          0.854228675365448,
-          5.029200077056885
-        ],
-        [
-          0.8632969260215759,
-          -0.07295959442853928,
-          0.4993949830532074,
-          6.64463996887207
-        ],
-        [
-          -1.509535110244542e-07,
-          0.9894958138465881,
-          0.14456160366535187,
-          1.676400065422058
-        ],
-        [
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ]
-      ],
-      "camera_lens_mm": 18.0,
-      "samples": 256,
-      "resolution": [
-        2000,
-        1333
-      ],
-      "transient_camera_override": false,
-      "transient_closed_bath_door": true,
-      "native_saved": false
-    },
-    "12-east-bath": {
-      "native_sha256": "de8b42f5d457c2332b92658a116c562ca89da1e44168826c2c78be50ccd2fe89",
-      "render_script_sha256": "c036ad85c1f230e5257c6bec789baaa56d7f86d410aa170904786797b893142e",
-      "image_sha256": "47ac7fbcc814032d50f8e37a110a7ee2d50b5a04aec00b2284af4310988ac0a3",
-      "camera_matrix_world_m": [
-        [
-          -0.5046963691711426,
-          -0.12479966878890991,
-          0.854228675365448,
-          19.65959930419922
-        ],
-        [
-          0.8632969260215759,
-          -0.07295959442853928,
-          0.4993949830532074,
-          6.64463996887207
-        ],
-        [
-          -1.509535110244542e-07,
-          0.9894958138465881,
-          0.14456160366535187,
-          1.676400065422058
-        ],
-        [
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ]
-      ],
-      "camera_lens_mm": 18.0,
-      "samples": 256,
-      "resolution": [
-        2000,
-        1333
-      ],
-      "transient_camera_override": false,
-      "transient_closed_bath_door": true,
-      "native_saved": false
-    },
-    "13-dressing": {
-      "native_sha256": "de8b42f5d457c2332b92658a116c562ca89da1e44168826c2c78be50ccd2fe89",
-      "render_script_sha256": "c036ad85c1f230e5257c6bec789baaa56d7f86d410aa170904786797b893142e",
-      "image_sha256": "e834f4db5a67c0dcc730ea55438891280fc823395dc0246a6b691e21f9dbb3bf",
+    "01-front": {
+      "native_sha256": "7814870b835acdf6fec03e373c5314c20aa99422239274cc89677e08f5936257",
+      "render_script_sha256": "0ea2256465111b117e11c502ce9837c007e55788a4475e1d68c2adb127404674",
+      "image_sha256": "b2d5f1243d50d45eaf6790ee5a2ee6c7faf8c080167a0000d5afd721b8f7b9d9",
       "camera_matrix_world_m": [
         [
           1.0,
           0.0,
           0.0,
-          1.2344400882720947
+          9.753600120544434
         ],
         [
           0.0,
-          0.10174206644296646,
-          -0.9948108196258545,
-          5.547360420227051
+          0.06715575605630875,
+          -0.9977425336837769,
+          -27.4320011138916
         ],
         [
           0.0,
-          0.9948108196258545,
-          0.10174206644296646,
+          0.9977425336837769,
+          0.06715575605630875,
+          4.267199993133545
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_lens_mm": 45.0,
+      "samples": 128,
+      "resolution": [
+        2000,
+        1333
+      ],
+      "operating_state": "canonical",
+      "native_saved": false
+    },
+    "02-rear": {
+      "native_sha256": "7814870b835acdf6fec03e373c5314c20aa99422239274cc89677e08f5936257",
+      "render_script_sha256": "0ea2256465111b117e11c502ce9837c007e55788a4475e1d68c2adb127404674",
+      "image_sha256": "658cbee27f2c673bb3123eb123cfbaa4e58949c7c3ffc5f686cbc70b4a96f33c",
+      "camera_matrix_world_m": [
+        [
+          -1.0,
+          1.6853915951742238e-07,
+          -1.295509406418205e-07,
+          9.753600120544434
+        ],
+        [
+          -1.5099580252808664e-07,
+          -0.13419193029403687,
+          0.9909553527832031,
+          40.23360061645508
+        ],
+        [
+          1.4963009675739158e-07,
+          0.9909553527832031,
+          0.13419193029403687,
+          6.0960001945495605
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_lens_mm": 45.0,
+      "samples": 128,
+      "resolution": [
+        2000,
+        1333
+      ],
+      "operating_state": "canonical",
+      "native_saved": false
+    },
+    "03-side": {
+      "native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "render_script_sha256": "0ea2256465111b117e11c502ce9837c007e55788a4475e1d68c2adb127404674",
+      "image_sha256": "d34b4a7cb1aef36eb53019adb86b480f145b16af5f4474b66bf7d2e0f214edd7",
+      "camera_matrix_world_m": [
+        [
+          0.035691265016794205,
+          0.011888708919286728,
+          -0.9992921352386475,
+          -21.336000442504883
+        ],
+        [
+          -0.9993628859519958,
+          0.00042451024637557566,
+          -0.03568873926997185,
+          6.705600261688232
+        ],
+        [
+          -8.331848988518686e-08,
+          0.9999292492866516,
+          0.0118962861597538,
+          2.4384000301361084
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_lens_mm": 40.0,
+      "samples": 128,
+      "resolution": [
+        2000,
+        1333
+      ],
+      "operating_state": "canonical",
+      "native_saved": false
+    },
+    "04-living": {
+      "native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "render_script_sha256": "0ea2256465111b117e11c502ce9837c007e55788a4475e1d68c2adb127404674",
+      "image_sha256": "25c6b69c5619f305f2b8a25ca7c40e2607810dd0e4e60b10fa4f5495dcd0a304",
+      "camera_matrix_world_m": [
+        [
+          0.38074982166290283,
+          -0.02513870596885681,
+          -0.924336314201355,
+          1.5240000486373901
+        ],
+        [
+          -0.9246780872344971,
+          -0.010351192206144333,
+          -0.38060909509658813,
+          11.277600288391113
+        ],
+        [
+          3.7074286751703767e-08,
+          0.9996303915977478,
+          -0.027186425402760506,
           1.676400065422058
         ],
         [
@@ -111,14 +148,405 @@
         ]
       ],
       "camera_lens_mm": 22.0,
-      "samples": 256,
+      "samples": 128,
       "resolution": [
         2000,
         1333
       ],
-      "transient_camera_override": true,
-      "transient_closed_bath_door": false,
+      "operating_state": "canonical",
+      "native_saved": false
+    },
+    "05-kitchen": {
+      "native_sha256": "7814870b835acdf6fec03e373c5314c20aa99422239274cc89677e08f5936257",
+      "render_script_sha256": "0ea2256465111b117e11c502ce9837c007e55788a4475e1d68c2adb127404674",
+      "image_sha256": "955e5b1079b30842187c7aa74013016b987209130765c559ea3c712d2956403c",
+      "camera_matrix_world_m": [
+        [
+          -0.2290394902229309,
+          0.02785719744861126,
+          -0.9730184674263,
+          13.7160005569458
+        ],
+        [
+          -0.9734171032905579,
+          -0.006554710678756237,
+          0.22894567251205444,
+          13.7160005569458
+        ],
+        [
+          -6.937477081692123e-08,
+          0.9995903968811035,
+          0.028617961332201958,
+          1.676400065422058
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_lens_mm": 22.0,
+      "samples": 128,
+      "resolution": [
+        2000,
+        1333
+      ],
+      "operating_state": "canonical",
+      "native_saved": false
+    },
+    "06-courtyard": {
+      "native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "render_script_sha256": "0ea2256465111b117e11c502ce9837c007e55788a4475e1d68c2adb127404674",
+      "image_sha256": "1788140e44a8159c1c4039ffc45a1f7259318db40717bf3cdf565c9e67a41d7b",
+      "camera_matrix_world_m": [
+        [
+          0.8715754747390747,
+          0.013348269276320934,
+          0.4900795519351959,
+          11.277600288391113
+        ],
+        [
+          0.4902613162994385,
+          -0.023730088025331497,
+          -0.8712524175643921,
+          4.876800060272217
+        ],
+        [
+          -8.044575849908142e-08,
+          0.9996292591094971,
+          -0.027226703241467476,
+          1.676400065422058
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_lens_mm": 24.0,
+      "samples": 128,
+      "resolution": [
+        2000,
+        1333
+      ],
+      "operating_state": "canonical",
+      "native_saved": false
+    },
+    "07-primary": {
+      "native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "render_script_sha256": "0ea2256465111b117e11c502ce9837c007e55788a4475e1d68c2adb127404674",
+      "image_sha256": "ff0c0e9ed62789987fb6bede424280b88f913c21a7338bc177d0f71e3333926e",
+      "camera_matrix_world_m": [
+        [
+          -0.4788522720336914,
+          0.03500395640730858,
+          0.8771973848342896,
+          5.181600093841553
+        ],
+        [
+          0.8778954744338989,
+          0.019093135371804237,
+          0.4784714877605438,
+          3.657599925994873
+        ],
+        [
+          -5.222214127797997e-08,
+          0.9992047548294067,
+          -0.039872609078884125,
+          1.676400065422058
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_lens_mm": 24.0,
+      "samples": 128,
+      "resolution": [
+        2000,
+        1333
+      ],
+      "operating_state": "canonical",
+      "native_saved": false
+    },
+    "08-primary-bath": {
+      "native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "render_script_sha256": "0ea2256465111b117e11c502ce9837c007e55788a4475e1d68c2adb127404674",
+      "image_sha256": "0fc67533d0c613659120f0c4dc683c8145fd8cc8e1f3463d0ec47117daa4fc54",
+      "camera_matrix_world_m": [
+        [
+          0.9965457320213318,
+          -0.020075971260666847,
+          0.08058231323957443,
+          1.676400065422058
+        ],
+        [
+          0.08304549008607864,
+          0.2409118413925171,
+          -0.9669875502586365,
+          5.486400127410889
+        ],
+        [
+          -1.8179150629293872e-08,
+          0.9703393578529358,
+          0.24174688756465912,
+          1.676400065422058
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_lens_mm": 20.0,
+      "samples": 128,
+      "resolution": [
+        2000,
+        1333
+      ],
+      "operating_state": "canonical",
+      "native_saved": false
+    },
+    "13-dressing": {
+      "native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "render_script_sha256": "0ea2256465111b117e11c502ce9837c007e55788a4475e1d68c2adb127404674",
+      "image_sha256": "f73c60fbebb2fe640cac86c0a1a28f7a7cc8ae06ae8b4a307257135e2b3fb214",
+      "camera_matrix_world_m": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          4.648200035095215
+        ],
+        [
+          0.0,
+          0.20952913165092468,
+          -0.9778023958206177,
+          4.572000026702881
+        ],
+        [
+          0.0,
+          0.9778023958206177,
+          0.20952913165092468,
+          1.676400065422058
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_lens_mm": 20.0,
+      "samples": 128,
+      "resolution": [
+        2000,
+        1333
+      ],
+      "operating_state": "canonical",
+      "native_saved": false
+    },
+    "15-butlers-pantry": {
+      "native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "render_script_sha256": "0ea2256465111b117e11c502ce9837c007e55788a4475e1d68c2adb127404674",
+      "image_sha256": "a1013a3ba6971f0c95c89fece044393e601275145610bbe6a2f763f37909dcbe",
+      "camera_matrix_world_m": [
+        [
+          0.6782801151275635,
+          -0.12284691631793976,
+          0.7244616746902466,
+          18.440401077270508
+        ],
+        [
+          0.7348034381866455,
+          0.11339719593524933,
+          -0.6687338352203369,
+          8.229599952697754
+        ],
+        [
+          -3.354220368123606e-08,
+          0.9859257936477661,
+          0.16718339920043945,
+          1.676400065422058
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_lens_mm": 20.0,
+      "samples": 128,
+      "resolution": [
+        2000,
+        1333
+      ],
+      "operating_state": "canonical",
+      "native_saved": false
+    },
+    "16-library-wall": {
+      "native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "render_script_sha256": "0ea2256465111b117e11c502ce9837c007e55788a4475e1d68c2adb127404674",
+      "image_sha256": "5b4c42f32d0fe3282d9c808128a4790d0f39663e50ccf4caba99a0d952712f5a",
+      "camera_matrix_world_m": [
+        [
+          -0.9737740159034729,
+          -0.010342099703848362,
+          0.22728215157985687,
+          15.849599838256836
+        ],
+        [
+          0.22751733660697937,
+          -0.04426417872309685,
+          0.9727674722671509,
+          14.020800590515137
+        ],
+        [
+          -1.0121129490059388e-09,
+          0.9989663362503052,
+          0.04545631259679794,
+          1.676400065422058
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_lens_mm": 26.0,
+      "samples": 128,
+      "resolution": [
+        2000,
+        1333
+      ],
+      "operating_state": "canonical",
+      "native_saved": false
+    },
+    "19-laundry": {
+      "native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "render_script_sha256": "0ea2256465111b117e11c502ce9837c007e55788a4475e1d68c2adb127404674",
+      "image_sha256": "e4315e43920c867d432226f2fd664f53ba9c23662706928d9a7e4c2230cca4f9",
+      "camera_matrix_world_m": [
+        [
+          -0.9615239500999451,
+          0.055439237505197525,
+          -0.2690691649913788,
+          14.020800590515137
+        ],
+        [
+          -0.2747211754322052,
+          -0.19403710961341858,
+          0.941741943359375,
+          10.05840015411377
+        ],
+        [
+          4.7021540439118326e-08,
+          0.979426383972168,
+          0.20180165767669678,
+          1.676400065422058
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_lens_mm": 20.0,
+      "samples": 128,
+      "resolution": [
+        2000,
+        1333
+      ],
+      "operating_state": "canonical",
+      "native_saved": false
+    },
+    "20-entry": {
+      "native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "render_script_sha256": "0ea2256465111b117e11c502ce9837c007e55788a4475e1d68c2adb127404674",
+      "image_sha256": "820eb41cc54685c7352d642e12acfe66c801d0461ee10a2962f57b6081f741cd",
+      "camera_matrix_world_m": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          9.753600120544434
+        ],
+        [
+          0.0,
+          -1.6292068494294654e-07,
+          -1.0,
+          0.6096000075340271
+        ],
+        [
+          0.0,
+          1.0,
+          -1.6292068494294654e-07,
+          1.676400065422058
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_lens_mm": 22.0,
+      "samples": 128,
+      "resolution": [
+        2000,
+        1333
+      ],
+      "operating_state": "canonical",
+      "native_saved": false
+    },
+    "21-gable-shades-closed": {
+      "native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "render_script_sha256": "0ea2256465111b117e11c502ce9837c007e55788a4475e1d68c2adb127404674",
+      "image_sha256": "b98bc80331e1f8de31cfada1610fc04b055c32582d633a3a5fd154122088b328",
+      "camera_matrix_world_m": [
+        [
+          -0.9363292455673218,
+          0.11632510274648666,
+          0.3312945067882538,
+          5.181600093841553
+        ],
+        [
+          0.35112330317497253,
+          0.3102008104324341,
+          0.8834522366523743,
+          3.657599925994873
+        ],
+        [
+          -1.423477158368769e-07,
+          0.9435274004936218,
+          -0.33129453659057617,
+          1.676400065422058
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_lens_mm": 22.0,
+      "samples": 128,
+      "resolution": [
+        2000,
+        1333
+      ],
+      "operating_state": "shades-closed",
       "native_saved": false
     }
-  }
+  },
+  "review_status": "Approved native presentation set by independent visual reviewer and lead; diagnostic22/23excluded",
+  "metadata_equivalence": "../model/metadata-equivalence.json"
 }

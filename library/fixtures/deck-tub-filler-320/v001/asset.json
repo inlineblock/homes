@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "fixtures/deck-tub-filler-320",
+  "version": "v001",
+  "name": "deck tub filler 320",
+  "units": "meters",
+  "dimensions_m": [
+    0.10950000211596489,
+    0.3800000287592411,
+    0.2580000162124634
+  ],
+  "bounds_m": {
+    "min": [
+      -0.041999999433755875,
+      -0.33800002932548523,
+      0.0
+    ],
+    "max": [
+      0.06750000268220901,
+      0.041999999433755875,
+      0.2580000162124634
+    ]
+  },
+  "state_bounds_m": {
+    "default": {
+      "min": [
+        -0.041999999433755875,
+        -0.33800002932548523,
+        0.0
+      ],
+      "max": [
+        0.06750000268220901,
+        0.041999999433755875,
+        0.2580000162124634
+      ]
+    }
+  },
+  "blender": {
+    "collection": "deck-tub-filler-320 | default | v001",
+    "states": {
+      "default": "deck-tub-filler-320 | default | v001"
+    }
+  },
+  "placement": {
+    "origin": "Deck penetration center",
+    "front": "-Y",
+    "up": "Z",
+    "allowed_scaling": "Rigid placement only; scale1"
+  },
+  "source": {
+    "kind": "original",
+    "generator": "tools/library/publish_twin_gables_fitted.py",
+    "command": "Blender -b --factory-startup --python tools/library/publish_twin_gables_fitted.py"
+  },
+  "license": "CC-BY-4.0",
+  "rights": "Original geometry; attribution Homes project contributors; no third-party CAD",
+  "files": {
+    "blender": "deck-tub-filler-320.blend",
+    "preview": "preview.png",
+    "validation": "validation.json"
+  },
+  "software": {
+    "blender": "4.5.14 LTS"
+  },
+  "installation": {
+    "host_open_state_checked": false,
+    "mounting": "Host resolves support, fixing, power/plumbing and exact selected-product service requirements",
+    "operating_envelope": {
+      "basis": "Actual original concept mesh",
+      "states": [
+        "default"
+      ]
+    },
+    "service_reservations_m": {
+      "host_to_resolve": true
+    }
+  },
+  "nominal_size_m": [
+    0.085,
+    0.36,
+    0.258
+  ],
+  "dependencies": [],
+  "mounting_datum": "Origin is deck penetration center, Z0 on finished deck, not floor",
+  "limitations": "Original unbranded deck tub mixer; host locates on filled rear deck, supplies plumbing/access and verifies selected commercial reach/flow."
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1500" viewBox="0 0 1700 1500">
+<rect x="0" y="0" width="1700" height="1500" fill="#faf9f3" stroke="none" stroke-width="1"/>
+<text x="75" y="60" font-family="Helvetica,Arial,sans-serif" font-size="25" fill="#263b35" text-anchor="start" font-weight="700">T W I N   G A B L E S   C O U R T Y A R D</text>
+<text x="75" y="95" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#263b35" text-anchor="start" font-weight="400">Room enclosure + raised framed floor</text>
+<text x="75" y="123" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#63756c" text-anchor="start" font-weight="400">Dimensioned concept sections / native datum reservations; construction assemblies remain unengineered.</text>
+<line x1="75" y1="145" x2="1625" y2="145" stroke="#c7cfc2" stroke-width="1"/>
+<text x="75" y="172" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#63756c" text-anchor="start" font-weight="400">AREA / dwelling 2,920 sq ft + nonoccupied utility 16 sq ft = 2,936 sq ft; open court 280 sq ft excluded.</text>
+<rect x="125" y="700.0" width="1250.0" height="100.0" fill="#e7e5da" stroke="none" stroke-width="1"/>
+<rect x="125" y="722.5" width="1250.0" height="77.5" fill="#e0e8de" stroke="none" stroke-width="1"/>
+<line x1="125" y1="700.0" x2="1375.0" y2="700.0" stroke="#263b35" stroke-width="4"/>
+<line x1="125" y1="722.5" x2="1375.0" y2="722.5" stroke="#c8b79a" stroke-width="4"/>
+<line x1="50" y1="737.5" x2="125" y2="737.5" stroke="#63756c" stroke-width="3"/>
+<line x1="1375.0" y1="737.5" x2="1450.0" y2="737.5" stroke="#63756c" stroke-width="3"/>
+<line x1="125" y1="700.0" x2="125" y2="450.0" stroke="#263b35" stroke-width="3"/>
+<line x1="475" y1="700.0" x2="475" y2="255.0" stroke="#263b35" stroke-width="3"/>
+<line x1="787.5" y1="700.0" x2="787.5" y2="450.0" stroke="#263b35" stroke-width="3"/>
+<line x1="1025" y1="700.0" x2="1025" y2="255.0" stroke="#263b35" stroke-width="3"/>
+<line x1="1375.0" y1="700.0" x2="1375.0" y2="450.0" stroke="#263b35" stroke-width="3"/>
+<line x1="125" y1="255.0" x2="1375.0" y2="255.0" stroke="#c8b79a" stroke-width="3"/>
+<line x1="475" y1="450" x2="1025" y2="450" stroke="#c8b79a" stroke-width="4"/>
+<text x="300" y="575" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#263b35" text-anchor="middle" font-weight="700">BEDROOM VAULT</text>
+<text x="750" y="575" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#263b35" text-anchor="middle" font-weight="700">ENCLOSED SUPPORT</text>
+<text x="1200" y="575" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#263b35" text-anchor="middle" font-weight="700">PUBLIC VAULT</text>
+<text x="750" y="387.5" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#263b35" text-anchor="middle" font-weight="700">FULL-HEIGHT SEPARATION AT VAULT BOUNDARIES</text>
+<line x1="75" y1="800.0" x2="75" y2="722.5" stroke="#63756c" stroke-width="0.8"/>
+<line x1="70.0" y1="806.25" x2="80.0" y2="793.75" stroke="#63756c" stroke-width="1"/>
+<line x1="70.0" y1="728.75" x2="80.0" y2="716.25" stroke="#63756c" stroke-width="1"/>
+<rect x="51.0" y="748.25" width="48" height="22" fill="#faf9f3" stroke="none" stroke-width="1"/>
+<text x="75.0" y="764.25" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#63756c" text-anchor="middle" font-weight="400">3&#x27;-1&quot;</text>
+<text x="750" y="777.5" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#263b35" text-anchor="middle" font-weight="700">CRAWLSPACE / PLUMBING + DUCT COORDINATION</text>
+<text x="125" y="875" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#263b35" text-anchor="start" font-weight="700">LONGITUDINAL RIDGE SECTION / DIAGRAM</text>
+<text x="125" y="930" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#63756c" text-anchor="start" font-weight="400">Finished floor 0 ft; illustrative exterior grade -1.5 ft; crawl ground -4 ft.</text>
+<text x="125" y="969" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#63756c" text-anchor="start" font-weight="400">Floor frame underside -0.9 ft; clear crawl height 3.1 ft before services.</text>
+<text x="125" y="1008" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#63756c" text-anchor="start" font-weight="400">Raised-floor access, partial excavation and sealed ground are concept reservations.</text>
+<text x="125" y="1047" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#63756c" text-anchor="start" font-weight="400">Entry approach/ramp and crawl hatch geometry are shown in the native site views.</text>
+<text x="125" y="1086" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#63756c" text-anchor="start" font-weight="400">Private bedroom vaults and rear public vaults terminate at full-height separating walls.</text>
+<text x="125" y="1125" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#63756c" text-anchor="start" font-weight="400">Ten-foot support ceilings enclose their rooms; roof voids do not join occupied bedroom volumes.</text>
+<text x="125" y="1164" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#63756c" text-anchor="start" font-weight="400">Motorized gable shades serve each room; hardware and service access remain product-dependent.</text>
+<text x="125" y="1203" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#63756c" text-anchor="start" font-weight="400">Drainage, footings, loads, moisture control, sound isolation and installation remain unverified.</text>
+<line x1="75" y1="1433" x2="1625" y2="1433" stroke="#c7cfc2" stroke-width="1"/>
+<text x="75" y="1461" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#63756c" text-anchor="start" font-weight="400">CONCEPT DESIGN  /  Dimensions govern; do not scale. Site, products and engineering unverified.</text>
+<text x="1625" y="1461" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#63756c" text-anchor="end" font-weight="400">04 / ENCLOSURE + CRAWLSPACE</text>
+</svg>

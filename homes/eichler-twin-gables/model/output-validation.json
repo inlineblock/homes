@@ -1,123 +1,129 @@
 {
-  "date": "2026-09-20",
-  "native_sha256": "de8b42f5d457c2332b92658a116c562ca89da1e44168826c2c78be50ccd2fe89",
-  "native_views": [
+  "schema_version": 1,
+  "current_native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+  "native_geometry_checks": 31,
+  "approved_native_views": 14,
+  "visual_review": "Independent actual presentation-view review and lead approval; diagnostic22/23 not promoted",
+  "metadata_equivalence": "metadata-equivalence.json",
+  "metadata_equivalence_sha256": "7f3393b7da39df612fba1cee9141bfff4b8dc4a5d768ebfef65d820020dab729",
+  "render_receipt_sha256": "8a320286dfcc2923800dbb5088037cb6935c6a9253c3dd8be3a32e62f049db84",
+  "views": [
     {
+      "name": "01-front",
       "path": "outputs/images/01-front.png",
-      "sha256": "f11c6919235f386ba0268e251bd42715edcd0cb79de1c7b161e4141a30e6ffe3",
-      "width": 2000,
-      "height": 1333,
-      "visually_reviewed": true
+      "image_sha256": "b2d5f1243d50d45eaf6790ee5a2ee6c7faf8c080167a0000d5afd721b8f7b9d9",
+      "actual_render_source_native_sha256": "7814870b835acdf6fec03e373c5314c20aa99422239274cc89677e08f5936257",
+      "current_native_equivalent": true,
+      "passed": true
     },
     {
+      "name": "02-rear",
       "path": "outputs/images/02-rear.png",
-      "sha256": "24cc9d3c94a23cb89ffbc8869c08f11be1f641862df5132224cba56fd33f55d0",
-      "width": 2000,
-      "height": 1333,
-      "visually_reviewed": true
+      "image_sha256": "658cbee27f2c673bb3123eb123cfbaa4e58949c7c3ffc5f686cbc70b4a96f33c",
+      "actual_render_source_native_sha256": "7814870b835acdf6fec03e373c5314c20aa99422239274cc89677e08f5936257",
+      "current_native_equivalent": true,
+      "passed": true
     },
     {
+      "name": "03-side",
       "path": "outputs/images/03-side.png",
-      "sha256": "680fae1680f765ce2e10905caa4277d410dde38e3fcf391ed0e047825b7b0f25",
-      "width": 2000,
-      "height": 1333,
-      "visually_reviewed": true
+      "image_sha256": "d34b4a7cb1aef36eb53019adb86b480f145b16af5f4474b66bf7d2e0f214edd7",
+      "actual_render_source_native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "current_native_equivalent": true,
+      "passed": true
     },
     {
+      "name": "04-living",
       "path": "outputs/images/04-living.png",
-      "sha256": "04766e9e107b3b64afb4ae9c120200e47c28ffb7f1cc70451480eb111b7fd825",
-      "width": 2000,
-      "height": 1333,
-      "visually_reviewed": true
+      "image_sha256": "25c6b69c5619f305f2b8a25ca7c40e2607810dd0e4e60b10fa4f5495dcd0a304",
+      "actual_render_source_native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "current_native_equivalent": true,
+      "passed": true
     },
     {
+      "name": "05-kitchen",
       "path": "outputs/images/05-kitchen.png",
-      "sha256": "0e2cdcd9f8f1d49aa8ce18a764817c3822eaf60adca7747e54f93eef2995d7ad",
-      "width": 2000,
-      "height": 1333,
-      "visually_reviewed": true
+      "image_sha256": "955e5b1079b30842187c7aa74013016b987209130765c559ea3c712d2956403c",
+      "actual_render_source_native_sha256": "7814870b835acdf6fec03e373c5314c20aa99422239274cc89677e08f5936257",
+      "current_native_equivalent": true,
+      "passed": true
     },
     {
+      "name": "06-courtyard",
       "path": "outputs/images/06-courtyard.png",
-      "sha256": "7cf118a4d0c89567372f271e3c1531cc0e421f7ce0627ae9aad2ebef9aad0e98",
-      "width": 2000,
-      "height": 1333,
-      "visually_reviewed": true
+      "image_sha256": "1788140e44a8159c1c4039ffc45a1f7259318db40717bf3cdf565c9e67a41d7b",
+      "actual_render_source_native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "current_native_equivalent": true,
+      "passed": true
     },
     {
+      "name": "07-primary",
       "path": "outputs/images/07-primary.png",
-      "sha256": "7d8e10e7ec66e0379458566c6154175717cf24f1d301d81935cb2635c612f079",
-      "width": 2000,
-      "height": 1333,
-      "visually_reviewed": true
+      "image_sha256": "ff0c0e9ed62789987fb6bede424280b88f913c21a7338bc177d0f71e3333926e",
+      "actual_render_source_native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "current_native_equivalent": true,
+      "passed": true
     },
     {
+      "name": "08-primary-bath",
       "path": "outputs/images/08-primary-bath.png",
-      "sha256": "462f711b79fecfe7303a433f96563f7fe936a614ed70f9b11f5a02509f49bdd8",
-      "width": 2000,
-      "height": 1333,
-      "visually_reviewed": true
+      "image_sha256": "0fc67533d0c613659120f0c4dc683c8145fd8cc8e1f3463d0ec47117daa4fc54",
+      "actual_render_source_native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "current_native_equivalent": true,
+      "passed": true
     },
     {
-      "path": "outputs/images/09-rear-terrace.png",
-      "sha256": "b61efa248d0cea9c88d2b0bf70516560b6b5ff833c722ff38cc143fb34e0a8df",
-      "width": 2000,
-      "height": 1333,
-      "visually_reviewed": true
-    },
-    {
-      "path": "outputs/images/10-roof-site.png",
-      "sha256": "40e39cd408101c38a9d45040f185715b282039f571a85177972e4ca41aa6fe9d",
-      "width": 2000,
-      "height": 1333,
-      "visually_reviewed": true
-    },
-    {
-      "path": "outputs/images/11-east-primary.png",
-      "sha256": "7bd56756d62c560898f26d73a17eafb9af659e0c88af94a274a1fad6a93fc324",
-      "width": 2000,
-      "height": 1333,
-      "visually_reviewed": true
-    },
-    {
-      "path": "outputs/images/12-east-bath.png",
-      "sha256": "47ac7fbcc814032d50f8e37a110a7ee2d50b5a04aec00b2284af4310988ac0a3",
-      "width": 2000,
-      "height": 1333,
-      "visually_reviewed": true
-    },
-    {
+      "name": "13-dressing",
       "path": "outputs/images/13-dressing.png",
-      "sha256": "e834f4db5a67c0dcc730ea55438891280fc823395dc0246a6b691e21f9dbb3bf",
-      "width": 2000,
-      "height": 1333,
-      "visually_reviewed": true
+      "image_sha256": "f73c60fbebb2fe640cac86c0a1a28f7a7cc8ae06ae8b4a307257135e2b3fb214",
+      "actual_render_source_native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "current_native_equivalent": true,
+      "passed": true
     },
     {
-      "path": "outputs/images/14-bath-detail.png",
-      "sha256": "69caf5167b479266a647e781d22831c51e7d48fdebdbb2a21c5f6d3018e5af14",
-      "width": 2000,
-      "height": 1333,
-      "visually_reviewed": true
+      "name": "15-butlers-pantry",
+      "path": "outputs/images/15-butlers-pantry.png",
+      "image_sha256": "a1013a3ba6971f0c95c89fece044393e601275145610bbe6a2f763f37909dcbe",
+      "actual_render_source_native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "current_native_equivalent": true,
+      "passed": true
+    },
+    {
+      "name": "16-library-wall",
+      "path": "outputs/images/16-library-wall.png",
+      "image_sha256": "5b4c42f32d0fe3282d9c808128a4790d0f39663e50ccf4caba99a0d952712f5a",
+      "actual_render_source_native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "current_native_equivalent": true,
+      "passed": true
+    },
+    {
+      "name": "19-laundry",
+      "path": "outputs/images/19-laundry.png",
+      "image_sha256": "e4315e43920c867d432226f2fd664f53ba9c23662706928d9a7e4c2230cca4f9",
+      "actual_render_source_native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "current_native_equivalent": true,
+      "passed": true
+    },
+    {
+      "name": "20-entry",
+      "path": "outputs/images/20-entry.png",
+      "image_sha256": "820eb41cc54685c7352d642e12acfe66c801d0461ee10a2962f57b6081f741cd",
+      "actual_render_source_native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "current_native_equivalent": true,
+      "passed": true
+    },
+    {
+      "name": "21-gable-shades-closed",
+      "path": "outputs/images/21-gable-shades-closed.png",
+      "image_sha256": "b98bc80331e1f8de31cfada1610fc04b055c32582d633a3a5fd154122088b328",
+      "actual_render_source_native_sha256": "732be6b98b2cbd224bbcfacc6b89f58aadaacc09b733dce4cddffa8beaf9048e",
+      "current_native_equivalent": true,
+      "passed": true
     }
   ],
-  "render_settings": {
-    "engine": "Cycles",
-    "samples": 256,
-    "resolution": [
-      2000,
-      1333
-    ]
-  },
-  "current_reproduction_script": "../../tools/twin_gables/render.py",
-  "current_reproduction_script_sha256": "c036ad85c1f230e5257c6bec789baaa56d7f86d410aa170904786797b893142e",
-  "render_state_receipt": "outputs/render-receipt.json",
-  "notes": [
-    "All 14 selected native images were visually inspected; both PDF pages were rasterized and reviewed.",
-    "Views08 and12 close bathroom door assemblies transiently; view13 uses the documented camera override inside the aisle.",
-    "The corrected-view receipt contains per-job camera and render-script data; other views use frozen model cameras and the stated batch settings.",
-    "Photographic studies were reviewed against native sources; context, texture and incidental decoration are synthesized."
-  ],
-  "photographic_views": 8,
-  "scope": "Architectural concept presentation and modeled generic clearances, not engineering or code compliance."
+  "failures": [],
+  "limitations": [
+    "Architectural concept and finite geometric/visual checks; site, engineering, selected-product performance and approvals remain unverified.",
+    "Original render-source hashes preserved through the proven floor-classification-only native save."
+  ]
 }

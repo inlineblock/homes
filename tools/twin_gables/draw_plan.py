@@ -344,12 +344,13 @@ def draw_layout(p,data):
     # Label anchors are supplied alongside source room records; avoid furniture overlaps.
     for item in (room_labels(data)+data.get('labels',[]) if data.get('proposed') else data.get('labels',[]) or room_labels(data)):
         x,y=item['at'];p.text(x,y,item['text'],item.get('size',12),item.get('bold',True))
+    dimension_suffix = 'clear' if data.get('dimension_convention') == 'finished_faces' else 'gross'
     for name,(x1,y1,x2,y2),height in design.ROOMS:
         if 'dressing' in name:p.text((x1+x2)/2,(y1+y2)/2-1,'HANG / SHELF',8,color=MUTED)
         if 'Primary suite' in name:
-            p.text(x1+(x2-x1)*(.7 if x1==0 else .3),y1+1.9,f'{ft(x2-x1)} x {ft(y2-y1)} gross',10,color=MUTED)
+            p.text(x1+(x2-x1)*(.7 if x1==0 else .3),y1+1.9,f'{ft(x2-x1)} x {ft(y2-y1)} {dimension_suffix}',10,color=MUTED)
         if name in ('Living','Dining','Kitchen'):
-            p.text((x1+x2)/2,y1+.35,f'{ft(x2-x1)} x {ft(y2-y1)} gross',10,color=MUTED)
+            p.text((x1+x2)/2,y1+.35,f'{ft(x2-x1)} x {ft(y2-y1)} {dimension_suffix}',10,color=MUTED)
 
 
 def draw_floor(out, data):
@@ -383,8 +384,11 @@ def draw_floor(out, data):
         notes=[]
         for text in [data.get('summary',''),*data.get('tradeoffs',[])]:
             notes.extend(textwrap.wrap(text,145))
+        evidence_note = ('Selected compact direction / furnished 2D coordination; native adoption and engineering remain unverified.'
+                         if data.get('selected_direction') else
+                         'Proposed 2D arrangement for selection; no native model has been rebuilt or engineering confirmed.')
         notes=(notes[:4]+[f'Overall envelope: {ft(design.WIDTH)} x {ft(design.DEPTH)}; open court: {(c2-c1)*(cy2-cy1):,.0f} sq ft; enclosed: {design.AREA:,.0f} sq ft.',
-                                  'Proposed 2D arrangement for selection; no native model has been rebuilt or engineering confirmed.'])
+                         evidence_note])
     for i,t in enumerate(notes):d.text(100,1760+i*25,t,14,MUTED)
     footer(d,('OPTION '+data['option_key'].upper()+' / FURNISHED PLAN') if data.get('proposed') else '01 / MAIN FLOOR')
     d.save()

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "openings/roller-79p2in-110p4in",
+  "version": "v001",
+  "name": "roller 79p2in 110p4in",
+  "units": "meters",
+  "dimensions_m": [
+    2.0116798877716064,
+    0.10000000149011612,
+    2.8441601172089577
+  ],
+  "bounds_m": {
+    "min": [
+      -1.0058399438858032,
+      -0.05000000074505806,
+      -2.8041601181030273
+    ],
+    "max": [
+      1.0058399438858032,
+      0.05000000074505806,
+      0.03999999910593033
+    ]
+  },
+  "state_bounds_m": {
+    "open": {
+      "min": [
+        -1.0058399438858032,
+        -0.05000000074505806,
+        -2.8041601181030273
+      ],
+      "max": [
+        1.0058399438858032,
+        0.05000000074505806,
+        0.03999999910593033
+      ]
+    },
+    "closed": {
+      "min": [
+        -1.0058399438858032,
+        -0.05000000074505806,
+        -2.8131601810455322
+      ],
+      "max": [
+        1.0058399438858032,
+        0.05000000074505806,
+        0.03999999910593033
+      ]
+    }
+  },
+  "blender": {
+    "collection": "roller-79p2in-110p4in | open | v001",
+    "states": {
+      "open": "roller-79p2in-110p4in | open | v001",
+      "closed": "roller-79p2in-110p4in | closed | v001"
+    }
+  },
+  "placement": {
+    "origin": "Header center; hangs -Z",
+    "front": "-Y",
+    "up": "Z",
+    "allowed_scaling": "Rigid placement only; scale1"
+  },
+  "source": {
+    "kind": "original",
+    "generator": "tools/library/publish_twin_gables_fitted.py",
+    "command": "Blender -b --factory-startup --python tools/library/publish_twin_gables_fitted.py"
+  },
+  "license": "CC-BY-4.0",
+  "rights": "Original geometry; attribution Homes project contributors; no third-party CAD",
+  "files": {
+    "blender": "roller-79p2in-110p4in.blend",
+    "preview": "preview.png",
+    "validation": "validation.json",
+    "closed_preview": "preview-closed.png"
+  },
+  "software": {
+    "blender": "4.5.14 LTS"
+  },
+  "installation": {
+    "host_open_state_checked": false,
+    "mounting": "Host resolves support, fixing, power/plumbing and exact selected-product service requirements",
+    "operating_envelope": {
+      "basis": "Actual original concept mesh",
+      "states": [
+        "open",
+        "closed"
+      ]
+    },
+    "service_reservations_m": {
+      "host_to_resolve": true
+    }
+  },
+  "nominal_size_m": [
+    2.01168,
+    0.1,
+    2.80416
+  ],
+  "dependencies": [
+    {
+      "id": "materials/woven-oatmeal",
+      "version": "v001"
+    }
+  ],
+  "opening_width_m": 2.01168,
+  "full_drop_m": 2.80416,
+  "limitations": "Original motorized roller concept, head-center origin, hangs -Z. Product mechanism, side coverage and tested blackout performance unresolved."
+}

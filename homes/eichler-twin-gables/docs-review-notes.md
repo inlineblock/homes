@@ -1,33 +1,32 @@
-# Interior revision — independent program review
+# Compact A — coordinated review notes
 
-**Active revision:** the previous frozen model and its native/functional/visual review do not establish the revised result. This record tracks current user-directed corrections; reconcile it to the new native hash and measured evidence before closing review.
+**State:** modeling resumed; Compact A is the starting direction. B is rejected and C is withdrawn. Revised source/plan coordination is separate from the superseded published native/photo baseline.
 
-## Required corrections and acceptance evidence
+## Settled dimensional intent
 
-| Correction | Design response | Evidence needed |
-| --- | --- | --- |
-| Floating primary beds | Place both headboards at deliberate solid wall backing; align nightstands with pillows and preserve daylight/privacy. | Real asset-to-wall gap, bed-side/foot routes, bedside access and eye-level bedroom views. |
-| Bathroom door conflicts | Select each ensuite, WC and hall-bath opening individually; prioritize usable occupied fixture approaches. | Explicit hinge/swing or cavity/travel schedule; closed, intermediate and fully open states; a person at the basin and toilet. |
-| Oversized / unclear WCs | Make compartments compact but useful, retaining both ensuite toilet rooms. | Actual clear inside dimensions, toilet cleaning/approach, recognizable bowl/tank symbols and unambiguous pocket or swing graphics at published plan size. |
-| Basic wardrobe rows | Provide premium mixed dressing storage in both walk-ins: long and short hanging, drawers, shoes, hamper, mirror and task light. | Per-suite capacity by storage type, exact library pins, longest drawer open with a person standing, reachable fronts and clear entry. |
-| Sparse large pantry | Create a properly equipped butler’s pantry with useful prep/storage island, appliance/work counter and substantial reachable perimeter shelves. | Different work/access aisle measurements, open drawers, entry, shelf reach, usable capacity and mechanical maintenance/removal route. |
-| Premium laundry and shared wet wall | Provide **two stacked washer/dryer pairs (four machines)**, utility/stain sink and increased storage; add a pantry prep sink opposite the shared wall where practical. | Product-compatible stack envelopes/kits, all doors, upper-unit reach, sink/operator/baskets, storage use and service/removal paths. Plumbing is a coordinated reservation, not engineered. |
-| Laundry/public-room relationship | Pull the laundry north wall south 2 ft and use the reclaimed strip for integrated full-height bookcases facing the kitchen/great room. | Fit the complete laundry program before freezing the smaller room; verify bookcase depth, height, continuous joinery and public circulation. |
+`tools/twin_gables/compact_design.py` supplies a 64 × 50-ft envelope, 14 × 20-ft courtyard and **2,920 sq ft gross enclosed** including wall allowances, courtyard additional. Record the 120-sq-ft (~4.3%) allowance above the approximate 2,800 target honestly. Five-foot galleries are finished-clear reservations; WICs are 8 × 9 ft finished with U storage and a 4-ft middle. Bedrooms retain the 13-ft finished bed-arrangement dimension; both baths are 10 × 12 ft, WC rooms 42 × 66 in clear.
 
-## Resizing direction and unresolved area convention
+The shorter closets release useful laundry/office area. Pantry has real 12½ × 9-ft bounding reservation with a north joinery recess, a southwest L corner, joined prep run, shallow north/east shelves and an approximately 34 × 24-in useful island. Overhangs/handles adjust the actual aisle; do not advertise nominal boxes as finished fit.
 
-The latest user target is approximately **2,800 sq ft**, with both the courtyard and rooms reduced and the ensuites thoughtfully redesigned. Root’s working convention is gross enclosed planning area including wall allowances, excluding the courtyard; confirmation of whether the target instead includes the open courtyard is pending. The previous 3,360-sq-ft and 68 × 60-ft geometry are no longer the selected sizing solution.
+## Required evidence before closure
 
-The earlier pantry/laundry/bookcase coordinates are also proposals, not a frozen plan. Retain both primary suites, the proper office/guest room, all three baths, two laundry stacks, utility/stain sink, pantry prep sink and island, mixed premium dressing storage, indoor circulation and public-facing bookcases. Resize after fitting these functions; do not regain area by deleting them or scaling manufactured assets.
+| Topic | Review evidence required |
+| --- | --- |
+| Primary beds | Actual unscaled king asset bounds, wall/headboard gap, pillow-aligned nightstands and bed-side/foot routes. |
+| Galleries and entry | Both 5-ft clear routes after finished walls/glazing/fixed projections; recessed entry coats/shoes/bench/drop with parked-car arrival. |
+| U dressing | Actual joined rear corners, mixed capacities by type, 4-ft closed aisle and fully open drawers/hamper with a person dressing. |
+| Bath and WC operation | Individually selected hinges/pockets/cavity/travel, basin users, dry bathing/shower approaches, compact inside WC measurements, bidet service and cleaning. |
+| Bathroom windows | Actual day/night sightlines, occupant positions, controllable privacy and coordinated mirror/filler/shade access. |
+| Fitted pantry | Enlarged joinery schedule, usable L corner access, continuous tops/fillers/end panels, exact island/counter/shelf/end aisles and occupied open-front use. |
+| Flush refrigeration | Real compatible depth and recess; full-depth aligned upper, actual handles/hinges/bin removal, landing, ventilation/service/removal. |
+| Laundry and sinks | Two stacked pairs/four machines, both sinks and fitted openings, actual doors/baskets/people, storage, reachable services and shared wet-wall allowance. |
+| Book/tall wall | Two-foot reclaimed strip, real acoustic partition, continuous joinery/front alignment and kitchen/pantry circulation. |
+| Office/guest | Actual queen/desk/chair and fitted closet use in simultaneous office and guest states; clear labels. |
+| Vaults/shades | Fully closed room boundaries to roof, no upper connecting void, vaults retained, reachable motorized-gable controls, open/closed and night views. |
+| Crawlspace/court | Actual access/working routes, floor/grade/soil/terrace datums, root separation, threshold/drain/overflow concept and useful court furniture/sliders. |
 
-Preliminary enclosed-area allocations sent to the model owner are: suites 900–940 sq ft combined; public rooms 900–1,000; laundry/pantry/bookcases/services 280–330; office/guest with hall bath 190–220; foyer/galleries 350–400. Final dimensions must reconcile to the actual chosen area convention and wall/furniture model. A narrower wing can destroy pantry island aisles, while a shallower footprint can compress the laundry and service route; compare the full daily-use layouts rather than selecting only by envelope arithmetic.
+## Evidence limits
 
-For the pantry, distinguish active work aisles from general shelf access; initial targets of 42 in and 36 in respectively require verification against actual fronts, doors, drawers and people. Mechanical equipment must retain service/replacement access. The laundry’s reclaimed 2-ft bookcase strip remains a design intent to coordinate in the resized support band, not permission to leave the four-machine laundry unusable.
+The source coordinates and furnished drawing support design review; native geometry/bounds and eye-level views must verify the adopted result. Old hashes/object counts/21-check receipts do not carry forward. Generic equipment/shading/joinery concepts do not establish manufacturer approval, HVAC/structure/plumbing sizing, acoustic rating, code/accessibility approval or site conditions.
 
-## Scope and limits
-
-This agent owns only `program.md` and this review record. Model, asset publication, renders, plan outputs and final model verification belong to their assigned owners. Source/drawing inspection can identify functional conflicts, but does not replace fresh native measurements and eye-level visual review. Manufacturer installation, structural/MEP calculations, accessibility, code approval, actual site and field conditions remain unverified.
-
-## Current closure state
-
-The requirements above are recorded and sent to the model owner. Final room coordinates, bathroom door schedule, storage capacities, operating clearances, native identity and verification results will be added after the revised model is frozen. No old pass statement is carried forward as a current result.
+Final native identity, plan source, asset pins and measured outcomes belong in `design-review.md`, `project.json` and asset-use records after the revised model is frozen. Fixable functional failures prevent a resolved claim. Reviewed native renders precede photographic ImageGen and the existing website update.

@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "id": "openings/twin-gable-half-shade-144p6in",
+  "version": "v001",
+  "name": "twin gable half shade 144p6in",
+  "units": "meters",
+  "dimensions_m": [
+    3.690840180963278,
+    0.10000000149011612,
+    2.1335999965667725
+  ],
+  "bounds_m": {
+    "min": [
+      -0.008999999612569809,
+      -0.05000000074505806,
+      0.0
+    ],
+    "max": [
+      3.681840181350708,
+      0.05000000074505806,
+      2.1335999965667725
+    ]
+  },
+  "state_bounds_m": {
+    "left-open": {
+      "min": [
+        -0.008999999612569809,
+        -0.05000000074505806,
+        0.0
+      ],
+      "max": [
+        3.681840181350708,
+        0.05000000074505806,
+        2.1335999965667725
+      ]
+    },
+    "left-closed": {
+      "min": [
+        -0.008999999612569809,
+        -0.05000000074505806,
+        0.0
+      ],
+      "max": [
+        3.681840181350708,
+        0.05000000074505806,
+        2.1335999965667725
+      ]
+    },
+    "right-open": {
+      "min": [
+        -0.008999999612569809,
+        -0.05000000074505806,
+        0.0
+      ],
+      "max": [
+        3.681840181350708,
+        0.05000000074505806,
+        2.1335999965667725
+      ]
+    },
+    "right-closed": {
+      "min": [
+        -0.008999999612569809,
+        -0.05000000074505806,
+        0.0
+      ],
+      "max": [
+        3.681840181350708,
+        0.05000000074505806,
+        2.1335999965667725
+      ]
+    }
+  },
+  "blender": {
+    "collection": "twin-gable-half-shade-144p6in | left-open | v001",
+    "states": {
+      "left-open": "twin-gable-half-shade-144p6in | left-open | v001",
+      "left-closed": "twin-gable-half-shade-144p6in | left-closed | v001",
+      "right-open": "twin-gable-half-shade-144p6in | right-open | v001",
+      "right-closed": "twin-gable-half-shade-144p6in | right-closed | v001"
+    }
+  },
+  "placement": {
+    "origin": "Sill outer corner",
+    "front": "-Y",
+    "up": "Z",
+    "allowed_scaling": "Rigid placement only; scale1"
+  },
+  "source": {
+    "kind": "original",
+    "generator": "tools/library/publish_twin_gables_fitted.py",
+    "command": "Blender -b --factory-startup --python tools/library/publish_twin_gables_fitted.py"
+  },
+  "license": "CC-BY-4.0",
+  "rights": "Original geometry; attribution Homes project contributors; no third-party CAD",
+  "files": {
+    "blender": "twin-gable-half-shade-144p6in.blend",
+    "preview": "preview.png",
+    "validation": "validation.json",
+    "closed_preview": "preview-closed.png"
+  },
+  "software": {
+    "blender": "4.5.14 LTS"
+  },
+  "installation": {
+    "host_open_state_checked": false,
+    "mounting": "Host resolves support, fixing, power/plumbing and exact selected-product service requirements",
+    "operating_envelope": {
+      "basis": "Actual original concept mesh",
+      "states": [
+        "left-open",
+        "left-closed",
+        "right-open",
+        "right-closed"
+      ]
+    },
+    "service_reservations_m": {
+      "host_to_resolve": true
+    }
+  },
+  "nominal_size_m": [
+    3.6728400000000003,
+    0.1,
+    2.1336
+  ],
+  "dependencies": [
+    {
+      "id": "materials/woven-oatmeal",
+      "version": "v001"
+    }
+  ],
+  "polygon_xz_m": [
+    [
+      0,
+      0
+    ],
+    [
+      3.6728400000000003,
+      0
+    ],
+    [
+      3.6728400000000003,
+      0.5181600000000001
+    ],
+    [
+      0,
+      2.1336
+    ]
+  ],
+  "limitations": "Motorized tensioned trapezoid concept with sill retraction; selected commercial mechanism, motor sizing, power and controls unresolved. Opaque mesh does not establish tested blackout performance."
+}

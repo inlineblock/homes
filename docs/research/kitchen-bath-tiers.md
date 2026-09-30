@@ -66,6 +66,26 @@ This user's design preference is to make a generously sized pantry work as a but
 
 Use shallower shelves for visible dry goods and deeper cabinetry where appliances/preparation need it; inventory contents and storage frontage instead of simply covering every wall. Preserve doorway approaches, switches, accessible daily shelves, corner reach and mechanical replacement routes. An island should provide a genuinely useful worktop and storage, without blocking those routes. Apply the working-aisle targets above at active counters and test open drawers and an occupied working position separately. Show a dedicated pantry view and a furnished plan; clearly distinguish usable shelving from high overflow storage. Reuse pinned shelving/cabinet modules and publish missing reusable variants.
 
+## Cabinet runs and corners
+
+Design the complete fitted run before selecting individual library boxes. For a kitchen, butler's pantry or laundry, draw wall-to-wall dimensions, finished faces, corner strategy, module widths, scribes/fillers, end panels, counter joints and toe-kick continuity. Account for each stretch of wall as usable joinery, a required opening/service zone or a deliberate gap. Do not leave unexplained slots between otherwise built-in units or let the current asset inventory dictate a fragmented layout.
+
+Every inside corner needs an explicit, operable solution. The options below are design choices, not interchangeable rectangles:
+
+| Corner strategy | Use and evidence |
+| --- | --- |
+| L-shaped easy-reach cabinet | Show the actual notched footprint, access fronts and hinged/folding doors. Check the internal shelves or carousel, hinges and neighboring pulls; do not count the whole corner rectangle as reachable storage. |
+| Blind-corner cabinet with swing-out/pull-out | Specify handing, blind return, clear opening, adjoining filler and the full mechanism travel. Reserve an operator position and check nearby drawers and island. A label alone does not establish a working mechanism. |
+| Diagonal-front corner cabinet | Draw the angled face and actual aisle encroachment; check access to contents behind it. Use only where the extra projection works. |
+| Continuous open corner shelving | Join shallow shelf runs with an actual corner shelf/support detail. Test reach into the back corner and item visibility; avoid overlapping separate shelf towers or inaccessible deep piles. |
+| Deliberately closed dead corner | Allowed when the surrounding drawers, services or room geometry work better. Label it non-storage and explain the tradeoff; do not silently count inaccessible volume as pantry capacity. |
+
+Manufacturer examples include swing-outs, easy-reach rotating shelves and corner drawers ([KraftMaid corner solutions](https://www.kraftmaid.com/kraftmaid-lp_storage/)). Filler requirements depend on the chosen construction: KraftMaid's installation guide, for example, specifies an adjoining filler for its blind-corner base arrangement to clear doors/drawers. That is evidence to check the selected system, not a universal filler dimension ([installation guide, printed page 9](https://homedepot.kraftmaid.com/wp-content/uploads/2020/08/KraftMaid-Care-Cleaning-Guide.pdf)).
+
+Keep preparation counters continuous around intended L/U turns. Coordinate shallower food shelves separately from base/counter runs; mark overhead storage so a plan does not falsely show it occupying the floor. Resolve sink bowls, traps, appliance housings and corner mechanisms as distinct volumes. Show which fronts open, their direction/travel, and where the user stands. Check individual operation and relevant conflicting pairs; it is acceptable to document sequential corner use, but no essential door may be permanently trapped.
+
+Before promoting a layout, provide an enlarged pantry/kitchen joinery plan with a module schedule, corner access and finished-front aisle dimensions. Missing corner assets are a contribution requirement after layout selection, not a reason to omit corners or a claim that a proposed cabinet already exists in the library. Recheck these interfaces in the native model before final renders and Image Gen.
+
 ## Acceptance evidence in each home
 
 Record each item as **modeled and checked**, **allowance with unresolved specification**, **intentionally omitted with reason**, or **missing/failing** in `design-review.md`. The first category requires an object/plan location and measured evidence where relevant. An equipment placeholder cannot prove ventilation performance, electrical capacity or compliance. Do not call the home fully reviewed while required program is missing.

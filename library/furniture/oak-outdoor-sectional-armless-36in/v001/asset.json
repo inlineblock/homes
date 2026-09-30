@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "furniture/oak-outdoor-sectional-armless-36in",
+  "version": "v001",
+  "name": "oak outdoor sectional armless 36in",
+  "units": "meters",
+  "dimensions_m": [
+    0.9143999814987183,
+    0.9045000076293945,
+    0.8600000143051147
+  ],
+  "bounds_m": {
+    "min": [
+      -0.45719999074935913,
+      -0.45500001311302185,
+      0.0
+    ],
+    "max": [
+      0.45719999074935913,
+      0.4494999945163727,
+      0.8600000143051147
+    ]
+  },
+  "blender": {
+    "collection": "oak-outdoor-sectional-armless-36in | v001"
+  },
+  "placement": {
+    "origin": "Floor-center XY Z0",
+    "front_direction": "+Y; corner also opens +X with backs -Y/-X",
+    "up": "Z",
+    "allowed_scaling": "Rigid translation/rotation only, scale1"
+  },
+  "derived_from": {
+    "id": "furniture/coastal-outdoor-sofa",
+    "version": "v001",
+    "changes": "New true armless and two-back corner modules at36in square; original slatted frame/cushion style retained, white-oak palette adopted; no shared geometry scaled"
+  },
+  "dependencies": [
+    {
+      "id": "materials/coastal-white-oak",
+      "version": "v001"
+    },
+    {
+      "id": "materials/woven-oatmeal",
+      "version": "v001"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "rights": "Original Homes project geometry; attribution Homes project contributors; no third-party CAD",
+  "source": {
+    "kind": "original",
+    "generator": "tools/library/publish_modular_courtyard_seating.py",
+    "command": "Blender -b --factory-startup --python tools/library/publish_modular_courtyard_seating.py"
+  },
+  "software": {
+    "blender": "4.5.14 LTS"
+  },
+  "files": {
+    "blender": "oak-outdoor-sectional-armless-36in.blend",
+    "preview": "preview.png",
+    "validation": "validation.json"
+  },
+  "installation": {
+    "mounting": "Level courtyard paving; module-to-module fixing selected by host",
+    "operating_envelope": {
+      "state": "Fixed seating with removable cushions",
+      "front_access_m": 0.9,
+      "basis": "Original concept reservation",
+      "host_open_state_checked": false
+    },
+    "service_requirements": [
+      "Cushions remove upward; actual outdoor timber/textile suitability, drainage, weathering and anchoring remain unresolved."
+    ]
+  }
+}

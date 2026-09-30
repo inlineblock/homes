@@ -25,6 +25,33 @@ def resolve_library(library):
     return Path(bpy.path.abspath(library.filepath)).resolve()
 
 
+def adopted_dependency_roots(target, manifests, directly_used):
+    """Find real adopted roots whose declared dependency chain reaches target.
+
+    Merely loading a library is insufficient. An unused dependency cycle must
+    never manufacture adoption evidence, and visited nodes bound valid cycles.
+    """
+    roots = []
+    for root in sorted(directly_used):
+        pending, visited = [root], set()
+        while pending:
+            current = pending.pop()
+            if current in visited:
+                continue
+            visited.add(current)
+            for dependency in manifests.get(current, {}).get('dependencies', []):
+                if not isinstance(dependency, dict):
+                    continue
+                child = (dependency.get('id'), dependency.get('version'))
+                if child == target:
+                    roots.append(root[0])
+                    pending.clear()
+                    break
+                if child in manifests and child not in visited:
+                    pending.append(child)
+    return roots
+
+
 def audit_asset_adoption(home=None, *, write_receipt=False):
     home = Path(home) if home is not None else Path(bpy.data.filepath).resolve().parent.parent
     meta = json.loads((home / 'project.json').read_text())
@@ -61,19 +88,14 @@ def audit_asset_adoption(home=None, *, write_receipt=False):
         'unused_manifest_pins': sorted(pins - loaded),
     }
     rows = []
+    manifests_by_asset = {actual[path]: manifest for path, manifest in manifests.items()}
+    directly_used = {asset for asset, names in uses.items() if names}
     for asset_id, version in sorted(pins):
         names = uses[(asset_id, version)]
         # Linked materials can be declared dependencies of directly adopted collections.
         parents = []
         if not names:
-            for path, (parent_id, parent_version) in actual.items():
-                dependencies = manifests[path].get('dependencies', [])
-                declared = any(
-                    dep.get('id') == asset_id and dep.get('version') == version
-                    for dep in dependencies if isinstance(dep, dict)
-                )
-                if declared and uses[(parent_id, parent_version)]:
-                    parents.append(parent_id)
+            parents = adopted_dependency_roots((asset_id, version), manifests_by_asset, directly_used)
         assert names or parents, (asset_id, version, 'loaded but no direct use or declared adopted parent')
         rows.append({
             'id': asset_id,

@@ -1,0 +1,9 @@
+{
+  "fresh_linked_states": true,
+  "state_bounds_verified": true,
+  "actual_travel_verified_m": 0.3556,
+  "dependencies_resolved": true,
+  "CPU_previews": true,
+  "host_integration_checked": false,
+  "native_sha256": "c042beefab6af55e9507a26eff0612b16fc9bfbb63b8a43f7fa0124f60d92833"
+}

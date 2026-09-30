@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "fixtures/compact-bidet-concept",
+  "version": "v001",
+  "name": "compact bidet concept",
+  "units": "meters",
+  "dimensions_m": [
+    0.414000004529953,
+    0.699999988079071,
+    1.059999942779541
+  ],
+  "bounds_m": {
+    "min": [
+      -0.20499999821186066,
+      -0.699999988079071,
+      0.0
+    ],
+    "max": [
+      0.20900000631809235,
+      0.0,
+      1.059999942779541
+    ]
+  },
+  "state_bounds_m": {
+    "default": {
+      "min": [
+        -0.20499999821186066,
+        -0.699999988079071,
+        0.0
+      ],
+      "max": [
+        0.20900000631809235,
+        0.0,
+        1.059999942779541
+      ]
+    }
+  },
+  "blender": {
+    "collection": "compact-bidet-concept | default | v001",
+    "states": {
+      "default": "compact-bidet-concept | default | v001"
+    }
+  },
+  "placement": {
+    "origin": "Rear center floor",
+    "front": "-Y",
+    "up": "Z",
+    "allowed_scaling": "Rigid placement only; scale1"
+  },
+  "source": {
+    "kind": "original",
+    "generator": "tools/library/publish_twin_gables_fitted.py",
+    "command": "Blender -b --factory-startup --python tools/library/publish_twin_gables_fitted.py"
+  },
+  "license": "CC-BY-4.0",
+  "rights": "Original geometry; attribution Homes project contributors; no third-party CAD",
+  "files": {
+    "blender": "compact-bidet-concept.blend",
+    "preview": "preview.png",
+    "validation": "validation.json"
+  },
+  "software": {
+    "blender": "4.5.14 LTS"
+  },
+  "installation": {
+    "host_open_state_checked": false,
+    "mounting": "Host resolves support, fixing, power/plumbing and exact selected-product service requirements",
+    "operating_envelope": {
+      "basis": "Actual original concept mesh",
+      "states": [
+        "default"
+      ],
+      "modeled_lid_angle_degrees": 90,
+      "lid_vertical_reservation_m": 1.1,
+      "nominal_size_m_describes_closed_body": true,
+      "state_note": "Raised lid with open annular seat; closed lid alternative not supplied"
+    },
+    "service_reservations_m": {
+      "front_clear": 0.76,
+      "side_clear_each": 0.15,
+      "rear_supply_access": 0.05
+    }
+  },
+  "nominal_size_m": [
+    0.424,
+    0.7,
+    0.54
+  ],
+  "dependencies": [],
+  "limitations": "Original integrated bidet visualization; no TOTO branding or commercial specification. Plumbing, power, wash mechanism and selected-product rough-in unresolved."
+}

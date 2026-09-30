@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "cabinetry/open-oak-closet-corner-24in",
+  "version": "v001",
+  "name": "open oak closet corner 24in",
+  "units": "meters",
+  "dimensions_m": [
+    0.6096000075340271,
+    0.6096000075340271,
+    2.4384000301361084
+  ],
+  "bounds_m": {
+    "min": [
+      0.0,
+      -0.6096000075340271,
+      0.0
+    ],
+    "max": [
+      0.6096000075340271,
+      0.0,
+      2.4384000301361084
+    ]
+  },
+  "state_bounds_m": {
+    "default": {
+      "min": [
+        0.0,
+        -0.6096000075340271,
+        0.0
+      ],
+      "max": [
+        0.6096000075340271,
+        0.0,
+        2.4384000301361084
+      ]
+    }
+  },
+  "blender": {
+    "collection": "open-oak-closet-corner-24in | default | v001",
+    "states": {
+      "default": "open-oak-closet-corner-24in | default | v001"
+    }
+  },
+  "placement": {
+    "origin": "Rear corner floor (0,0,0)",
+    "front": "L-shaped fronts toward -Y and +X",
+    "up": "Z",
+    "allowed_scaling": "Rigid placement only; scale1"
+  },
+  "source": {
+    "kind": "original",
+    "generator": "tools/library/publish_twin_gables_fitted.py",
+    "command": "Blender -b --factory-startup --python tools/library/publish_twin_gables_fitted.py"
+  },
+  "license": "CC-BY-4.0",
+  "rights": "Original geometry; attribution Homes project contributors; no third-party CAD",
+  "files": {
+    "blender": "open-oak-closet-corner-24in.blend",
+    "preview": "preview.png",
+    "validation": "validation.json"
+  },
+  "software": {
+    "blender": "4.5.14 LTS"
+  },
+  "installation": {
+    "host_open_state_checked": false,
+    "mounting": "Host resolves support, fixing, power/plumbing and exact selected-product service requirements",
+    "operating_envelope": {
+      "basis": "Actual original concept mesh",
+      "states": [
+        "default"
+      ]
+    },
+    "service_reservations_m": {
+      "host_to_resolve": true
+    }
+  },
+  "nominal_size_m": [
+    0.6096,
+    0.6096,
+    2.4384
+  ],
+  "opening": "Actual open notch with continuous shelves; no closed diagonal slab",
+  "dependencies": [
+    {
+      "id": "materials/coastal-white-oak",
+      "version": "v001"
+    }
+  ]
+}

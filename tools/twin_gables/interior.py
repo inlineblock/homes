@@ -1,125 +1,233 @@
-"""Furnished equal suites and complete cooking/storage program using library pins."""
+"""Fitted compact rooms assembled from real-scale, pinned shared collections."""
 import math
 import bpy
 from common import geometry as g
 from common.geometry import box,rod,area,F
-from common.timber_materials import grain_uv
 from assets import put
 from architecture import woodbox
+import compact_design as design
+
+
+def reservation(name):
+ return next(item['rect'] for item in design.FURNISHINGS if item['name']==name)
+
+
+def midpoint(rect):
+ return ((rect[0]+rect[2])/2,(rect[1]+rect[3])/2)
+
 
 def counter(name,rect,M,holes=(),z=3):
- x1,y1,x2,y2=rect;o=box(name,((x1+x2)/2,(y1+y2)/2,z-.06),(x2-x1,y2-y1,.12),M['stone'])
- for x,y,w,d in holes:
-  cutter=box('Temporary fitted worktop cutout',(x,y,z),(w,d,.5));m=o.modifiers.new('Real equipment mounting cutout','BOOLEAN');m.operation='DIFFERENCE';m.object=cutter
-  bpy.context.view_layer.objects.active=o;bpy.ops.object.modifier_apply(modifier=m.name);bpy.data.objects.remove(cutter,do_unlink=True)
- b=o.modifiers.new('Eased stone edge','BEVEL');b.width=.003;b.segments=3
- return o
+ x1,y1,x2,y2=rect
+ top=box(name,((x1+x2)/2,(y1+y2)/2,z-.0625),(x2-x1,y2-y1,.125),M['stone'])
+ top['ifc_class']='IfcFurnishingElement';top['fitted_countertop']=True
+ for x,y,width,depth in holes:
+  tool=box('Temporary real worktop opening',(x,y,z),(width,depth,.5))
+  modifier=top.modifiers.new('Real equipment mounting cutout','BOOLEAN');modifier.operation='DIFFERENCE';modifier.object=tool
+  bpy.context.view_layer.objects.active=top;bpy.ops.object.modifier_apply(modifier=modifier.name)
+  bpy.data.objects.remove(tool,do_unlink=True)
+ bevel=top.modifiers.new('Eased stone edge','BEVEL');bevel.width=.003;bevel.segments=3
+ return top
 
-def build(M):
- g.collection('03 Kitchen | complete shared appliances and cabinetry')
- # Front of east-wall equipment faces west.48infridge south of island.
- put('Wide integrated refrigerator freezer','appliances','smoked-oak-panel-ready-fridge-48in',(66.35,44.35,0),-math.pi/2)
- put('Cooking landing drawers south','cabinetry','smoked-oak-drawer-base-2ft',(66.65,47.65,0),-math.pi/2)
- put('Cooking oven base cabinet','cabinetry','smoked-oak-oven-base-36in',(66.65,50.15,0),-math.pi/2)
- put('Built-in cooking oven','appliances','built-in-oven-30in',(66.65,50.15,.14/F),-math.pi/2)
- for y in [52.65,54.65,56.65]:put('Cooking wall storage drawers','cabinetry','smoked-oak-drawer-base-2ft',(66.65,y,0),-math.pi/2)
- counter('East cooking continuous stone',(65.45,46.5,67.75,57.8),M,[(66.65,50.15,1.62,2.88)])
- put('Induction stove36inch','appliances','induction-cooktop-36in',(66.65,50.15,3.02),-math.pi/2)
- put('Extraction hood36inch','appliances','wall-hood-36in',(66.77,50.15,5.55),-math.pi/2)
- box('Hood exhaust riser conceptual',(67.25,50.15,10.2),(.75,1.1,4.35),M['dark'],.02)
- box('Honed stone cooking backsplash',(67.71,51.9,4.25),(.10,11.3,2.5),M['stone'],.01)
- area('Hood task light',(66.0,50.15,5.45),(66.65,50.15,3),32,2.6,(1,.86,.65))
- # Island working face east;4.5ft aisle measuredcountertocounter, stoolroutewest.
- # Length10ft provides sink3ft,DW2ft,waste1.5ft+drawer2ft.
- for name,slug,y in [('Island sink cabinet','smoked-oak-sink-base-36in',51.3),('Island dishwasher','smoked-oak-panel-ready-dishwasher-24in',48.8),('Island waste recycling','smoked-oak-waste-pullout-18in',47.05),('Island deep drawers','smoked-oak-drawer-base-2ft',53.8)]:
-  category='appliances' if 'dishwasher' in slug else 'cabinetry';put(name,category,slug,(59.7,y,0),math.pi/2)
- counter('Island preparation and social stone',(57.3,45.95,61.0,55.1),M,[(59.7,51.3,.464/F,.664/F)])
- put('Island sink and mixer','fixtures','kitchen-sink-mixer-650',(59.7,51.3,3),math.pi/2,version='v002')
- woodbox('Island finished back',(57.6,50.5,1.44),(.08,8.9,2.76),M['oak'])
- for y in [46,55.05]:woodbox('Island fitted supporting end',(59.2,y,1.44),(3.65,.08,2.76),M['oak'])
- for y in [47.35,50.4,53.45]:put('Island walnut counter seat','furniture','walnut-counter-stool',(55.85,y,0),-math.pi/2)
- for y in [48,52.8]:
-  put('Kitchen opal feature pendant','fixtures','opal-globe-pendant',(59.1,y,11.8))
-  area('Kitchen pendant illumination',(59.1,y,8.4),(59.1,y,3),90,1.1,(1,.82,.59))
- # Pantry accessed directly from kitchen,6ftclearcentralaisle.
- g.collection('03 Pantry | food and household storage')
- for y in [34.5,36.5,38.5,40.5]:
-  put('Pantry west food shelf','cabinetry','smoked-oak-pantry-shelf-2ft',(58.75,y,0),math.pi/2)
-  put('Pantry east food shelf','cabinetry','smoked-oak-pantry-shelf-2ft',(67.25,y,0),-math.pi/2)
- # Pantry south service strip stays clear for mechanical access panels.
 
- g.collection('04 Furnishings | equal primary suites and office')
- for name,cx,rot in [('West primary',8,-math.pi/2),('East primary',60,math.pi/2)]:
-  bed=put(name+' king bed','furniture','oak-linen-king-bed',(cx,7.4,0),rot);bed['bed_count']=1
-  for y in [2.9,11.9]:put(name+' nightstand','furniture','oak-open-nightstand',(cx+(-2.7 if cx<20 else 2.7),y,0),rot)
- # Opposing2ftdeepwardrobe fronts;4ftgrossmiddle beforehandles.
- for offset,label in [(0,'West'),(48,'East')]:
-  for y in [17.5,19.5,21.5,23.5,25.5]:
-   put(label+' WIC west hanging bay','cabinetry','oak-wardrobe-2ft',(offset+(1.3 if offset==0 else 1.45),y,0),math.pi/2)
-   put(label+' WIC east hanging bay','cabinetry','oak-wardrobe-2ft',(offset+6.85,y,0),-math.pi/2)
- # Office is explicit flexguest room withactualqueen andseparatestorage.
- bed=put('Office guest queen bed','furniture','oak-linen-queen-bed',(4.2,33.8,0),-math.pi/2);bed['guest_bed']=1
- put('Office writing desk','furniture','oak-writing-desk',(7,40.6,0))
- put('Office desk chair','furniture','oak-upholstered-dining-chair',(7,38.3,0),math.pi)
- for y in [29.4,31.4,33.4]:put('Office guest wardrobe','cabinetry','oak-wardrobe-2ft',(11.7,y,0),-math.pi/2)
- g.collection('04 Furnishings | public living and dining')
- put('Living tailored linen sofa','furniture','linen-three-seat-sofa',(7.2,48.4,0),-math.pi/2)
- put('Living rounded coffee table','furniture','oak-rounded-coffee-table',(12,49,0),math.pi/2)
- for y in [46.8,53.1]:put('Living conversation lounge chair','furniture','coastal-outdoor-lounge-chair',(17.2,y,0),math.pi/2)
- put('Living woven rug','furniture','woven-oatmeal-rug',(12,51,.015))
- put('Dining eight foot oak table','furniture','oak-dining-table-8ft',(34,50.2,0))
- for x in [31.1,34,36.9]:
-  for y,rot in [(47.2,math.pi),(53.2,0)]:put('Dining upholstered chair','furniture','oak-upholstered-dining-chair',(x,y,0),rot)
- for x in [30.5,37.5]:
-  put('Dining opal pendant','fixtures','opal-globe-pendant',(x,50.2,12.0))
-  area('Dining warm pendant',(x,50.2,8.6),(x,50.2,2.5),80,1.1,(1,.82,.61))
- # Welcoming opaque-front entry with coat storage andbench at eitherend.
- for x in [25.4,27.4]:put('Entry coat wardrobe','cabinetry','oak-wardrobe-2ft',(x,1.4,0),math.pi)
- woodbox('Entry shoe drop bench',(40.1,2,1.45),(5.5,1.75,.24),M['oak'])
- for x in [38,42.2]:woodbox('Entry bench support',(x,2,.68),(.12,1.5,1.35),M['oak'])
- baths(M);laundry(M);lighting(M)
+def faucet_hole(top,x,y,z=3):
+ bpy.ops.mesh.primitive_cylinder_add(vertices=32,radius=.0175,depth=.15,location=(x*F,y*F,z*F))
+ tool=bpy.context.object
+ modifier=top.modifiers.new('True mixer stem aperture','BOOLEAN');modifier.operation='DIFFERENCE';modifier.object=tool
+ bpy.context.view_layer.objects.active=top;bpy.ops.object.modifier_apply(modifier=modifier.name)
+ bpy.data.objects.remove(tool,do_unlink=True)
+
+
+def add(name,category,slug,location,rotation=0,version='v001',**tags):
+ obj=put(name,category,slug,location,rotation,version)
+ for key,value in tags.items():obj[key]=value
+ if category=='cabinetry' and any(word in slug for word in ['drawer','hamper','waste']):
+  obj['concept_operator_depth_m']=.6
+  obj['operator_allowance_basis']='600mm single-person standing depth beyond actual fully translated drawer and pull; original800mm asset value is an unselected generic target, not a product minimum'
+ return obj
+
+
+def bedrooms_and_dressing(M):
+ g.collection('04 Furnishings | vaulted bedrooms and fitted U dressing')
+ for side in ['West','East']:
+  east=side=='East';mirror=lambda x:design.WIDTH-x if east else x
+  angle=math.pi/2 if east else -math.pi/2
+  bed=add(side+' primary king bed','furniture','oak-linen-king-bed',(mirror(4.596),7,0),angle,bed_count=1)
+  bed['headboard_wall_face_ft']=design.WIDTH-.75 if east else .75
+  for y in [2.45,11.55]:add(side+' primary bedside table','furniture','oak-open-nightstand',(mirror(1.72),y,0),angle)
+  # Three two-foot side bays end at the corner, leaving a deliberate entry zone.
+  for y,slug in [(16.25,'oak-open-long-hang-2ft'),(18.25,'oak-open-double-hang-2ft'),(20.25,'oak-open-double-hang-2ft')]:
+   add(side+' WIC hanging '+str(y),'cabinetry',slug,(mirror(12.25),y,0),-math.pi/2 if east else math.pi/2)
+  for y,slug,depth in [(16.25,'oak-dressing-drawers-shelves-24in-18in-deep',1.5),(18.25,'oak-shoe-tower-2ft',4/3),(20.25,'oak-ventilated-hamper-24in-18in-deep',1.5)]:
+   x=19.25-depth/2
+   add(side+' WIC mixed storage '+str(y),'cabinetry',slug,(mirror(x),y,0),math.pi/2 if east else -math.pi/2)
+  # Corner L shelves and the back-wall drawer/mirror complete a genuinely usable U.
+  for x,rotation in [(11.25,0),(19.25,-math.pi/2)]:
+   if east:rotation=-rotation-math.pi/2
+   add(side+' WIC reachable corner '+str(x),'cabinetry','open-oak-closet-corner-24in',(mirror(x),23.25,0),rotation)
+  add(side+' WIC back-wall drawers','cabinetry','oak-dressing-drawers-shelves-24in-18in-deep',(mirror(14.25),22.5,0))
+  add(side+' WIC full length mirror','fixtures','full-length-bronze-mirror-24x72',(mirror(16.25),23.19,.15))
+  area(side+' dressing task wash',(mirror(15.25),20,9.7),(mirror(15.25),20,3),95,3,(1,.88,.72))
+ # Guest room keeps a north passage to the hall bath with the bed head on the west wall.
+ add('Office guest queen bed','furniture','oak-linen-queen-bed',(10.988,29.741667,0),-math.pi/2,guest_bed=1)
+ for x in [16.25,18.25]:add('Office guest fitted closet','cabinetry','oak-wardrobe-2ft',(x,24.75,0),math.pi)
+ add('Office desk','furniture','oak-writing-desk',(18.05,33.25,0),-math.pi/2)
+ add('Office chair','furniture','oak-upholstered-dining-chair',(15.6,33.25,0),math.pi/2)
+
 
 def baths(M):
- g.collection('05 Bathrooms | dual suites and private toilets')
- for off,label in [(0,'West primary'),(48,'East primary')]:
-  # Equal12x13ft bathrooms: west vanity, south tub, northeast shower, northwest WC.
-  for y in [16.25,18.25,20.25]:put(label+' vanity drawers','cabinetry','oak-drawer-base-2ft',(off+9.35,y,0),math.pi/2)
-  counter(label+' double vanity stone',(off+8.25,15.2,off+10.5,21.3),M)
-  for y in [16.7,19.7]:put(label+' basin mixer and mirror','fixtures','vanity-basin-mixer-mirror',(off+9.4,y,3),math.pi/2)
-  put(label+' separate72inch bathtub','fixtures','freestanding-tub-72in',(off+16.5,17,0))
-  rod(label+' tub filler stem',(off+16.5,19.0,0),(off+16.5,19.0,2.8),.042,M['dark']);rod(label+' tub filler spout',(off+16.5,19,2.8),(off+16.5,18.4,2.8),.04,M['dark'])
-  put(label+' separate shower','fixtures','shower-tray-screen-1500x1200',(off+17.15,25.4,0))
-  put(label+' enclosed toilet','fixtures','toilet-elongated',(off+10.25,26.35,0))
-  put(label+' linen closet inside bath','cabinetry','oak-linen-cabinet-2ft',(off+13.57,26.7,0))
-  box(label+' bath floor',(off+14,21.5,.012),(11.65,12.65,.024),M['stone'])
- # Full third bath fromgallery, nearofficeandpublicspace.
- put('Guest bathroom shower','fixtures','shower-tray-screen-900',(18.1,34.1,0))
- put('Guest bathroom toilet','fixtures','toilet-elongated',(14.55,34.3,0))
- put('Guest bathroom vanity drawers','cabinetry','oak-drawer-base-2ft',(14.6,29.5,0),math.pi)
- counter('Guest bathroom vanity',(13.45,28.35,15.75,30.6),M)
- put('Guest bathroom basin','fixtures','vanity-basin-mixer-mirror',(14.6,29.5,3),math.pi)
+ g.collection('05 Bathrooms | fitted bathing and compact private toilets')
+ for side in ['West','East']:
+  east=side=='East';mirror=lambda x:design.WIDTH-x if east else x
+  rotation=math.pi/2 if east else -math.pi/2
+  for y in [15.25,17.25,19.25]:add(side+' vanity drawers','cabinetry','oak-drawer-base-2ft',(mirror(9.61),y,0),rotation)
+  rect=(8.55,14.25,10.75,20.25)
+  if east:rect=design.mirror(rect)
+  top=counter(side+' fitted double vanity',rect,M)
+  for y in [15.75,18.75]:
+   add(side+' basin mixer and mirror','fixtures','vanity-basin-mixer-mirror',(mirror(9.61),y,3),rotation)
+   faucet_hole(top,mirror(9.61),y)
+  add(side+' separate shower','fixtures','shower-tray-screen-1500x1200',(mirror(2.725),16.72,0),math.pi/2 if not east else -math.pi/2)
+  add(side+' back to wall tub','fixtures','back-to-wall-tub-72in',(mirror(3.75),24.75,0))
+  add(side+' tub deck filler','fixtures','deck-tub-filler-320',(mirror(3.75)-.55/F,24.75+.412/F,.6096/F))
+  add(side+' enclosed bidet toilet','fixtures','compact-bidet-concept',(mirror(9),26.25-.05/F,0))
+  add(side+' bathroom linen','cabinetry','oak-linen-cabinet-2ft',(mirror(1.75),20.75,0),math.pi/2 if not east else -math.pi/2)
+  area(side+' vanity illumination',(mirror(8.3),17.25,7.5),(mirror(9.61),17.25,3),75,3,(1,.88,.76))
+ add('Guest shower','fixtures','shower-tray-screen-900',(2.25,33.75,0),math.pi/2)
+ add('Guest toilet','fixtures','compact-bidet-concept',(.75+.05/F,30.45,0),math.pi/2)
+ add('Guest vanity base','cabinetry','oak-drawer-base-2ft',(1.89,28,0),math.pi/2)
+ top=counter('Guest vanity stone',(.75,27,3.0,29),M)
+ add('Guest basin mixer and mirror','fixtures','vanity-basin-mixer-mirror',(1.89,28,3),math.pi/2)
+ faucet_hole(top,1.89,28)
 
-def laundry(M):
- g.collection('05 Services | laundry and dimensional reservations')
- for x,label in [(50,'washer'),(52.4,'dryer')]:put('Laundry '+label,'appliances','front-loading-laundry-600',(x,40.3,0))
- for y in [35,37]:put('Laundry household shelves','cabinetry','oak-shelving-2ft',(56.7,y,0),-math.pi/2)
- counter('Laundry folding worktop',(48.8,38.9,54,41.6),M,z=3.2)
- # Mechanicalspacevolumes areexplicitreservations, notselected/sizedequipment.
- for name,loc,size in [('Air handler allowance',(61,30,3),(2.5,2.8,6)),('Hot water allowance',(65.7,30,2.8),(2.2,2.2,5.6))]:
-  o=box(name,loc,size,M['dark'],.08);o['equipment_status']='dimensioned service reservation only'
+
+
+def kitchen(M):
+ g.collection('03 Kitchen | flush joinery and complete cooking')
+ fridge=reservation('48 inch flush refrigeration');cx,cy=midpoint(fridge)
+ add('Flush integrated 48 inch refrigerator freezer','appliances','smoked-oak-integrated-fridge-pair-48in-25in',(cx,cy,0),math.pi)
+ add('Full depth refrigerator upper cabinet','cabinetry','smoked-oak-fridge-overcabinet-48in-25in',(cx,cy,7),math.pi)
+ woodbox('Fitted full height refrigerator right end panel',(fridge[2]+.03125,cy-.0125,5),(.0625,25/12-.025,10),M['oak'])
+ woodbox('Fitted refrigerator left wall finish',(fridge[0]-.003,cy-.0125,5),(.006,25/12-.025,10),M['oak'])
+
+ landing=reservation('Bookcase refrigerator landing');books=reservation('Bookcase lower storage');x1,y1,x2,y2=landing[0],landing[1],books[2],books[3]
+ # First bay is a usable refrigerator landing with shelving above it.
+ add('Refrigerator adjacent landing drawer base','cabinetry','smoked-oak-drawer-base-2ft',(x1+1,(y1+y2)/2,0),math.pi)
+ counter('Refrigerator landing surface',(x1,y1,x1+2,y2),M)
+ for x in [x1+3,x1+5]:add('Public floor to ceiling bookcase','cabinetry','oak-full-height-bookcase-2ft',(x,(y1+y2)/2,0),math.pi)
+ # Wall-mounted open library above the landing, with actual fixing to the partition.
+ for z in [4.6,6.15,7.7,9.25]:
+  woodbox('Fitted library landing shelf',(x1+1,y1+.7,z),(1.9,1.3,.075),M['oak'])
+ # East cooking run: real cabinetry abuts, without a detached fridge at the end.
+ for y in [39.25,44.25,46.25]:add('Cooking landing and storage drawers','cabinetry','smoked-oak-drawer-base-2ft',(62.25,y,0),-math.pi/2)
+ add('Cooking oven base','cabinetry','smoked-oak-oven-base-36in',(62.25,41.75,0),-math.pi/2)
+ add('Built in cooking oven','appliances','built-in-oven-30in',(62.25,41.75,.14/F),-math.pi/2)
+ top=counter('Continuous cooking worktop',(61.166667,38.25,63.25,47.25),M,[(62.25,41.75,1.62,2.88)])
+ add('Induction cooktop 36 inch','appliances','induction-cooktop-36in',(62.25,41.75,3.02),-math.pi/2)
+ add('Extraction hood 36 inch','appliances','wall-hood-36in',(62.37,41.75,5.75),-math.pi/2)
+ box('Cooking hood external chase concept',(62.8,41.75,9.6),(.65,1.1,4.5),M['plaster'],.02)
+ box('Cooking slab backsplash',(63.18,42.25,4.3),(.10,9,2.6),M['stone'],.01)
+ area('Cooking task illumination',(61.9,41.75,5.65),(62.25,41.75,3),55,2.5,(1,.88,.73))
+ # North working face, with a real18in eastern knee extension at the end.
+ island=reservation('Kitchen island');x1,y1,x2,y2=island;cab_y=y1+1.1
+ for name,slug,x,category in [
+  ('Island dishwasher','smoked-oak-panel-ready-dishwasher-24in',x1+1,'appliances'),
+  ('Island sink base','smoked-oak-sink-base-36in',x1+3.5,'cabinetry'),
+  ('Island waste and recycling','smoked-oak-waste-pullout-18in',x1+5.75,'cabinetry'),
+ ]:add(name,category,slug,(x,cab_y,0))
+ sink_y=cab_y-.03/F
+ top=counter('Island preparation and seating stone',island,M,[(x1+3.5,sink_y,.664/F,.464/F)])
+ add('Island sink and mixer','fixtures','kitchen-sink-mixer-650',(x1+3.5,sink_y,3),0,'v002')
+ woodbox('Island fitted finished back',((x1+x2-1.5)/2,cab_y+1.07,1.44),(6.5,.08,2.76),M['oak'])
+ woodbox('Island fitted supporting west end',(x1+.02,(y1+y2)/2,1.44),(.08,y2-y1-.10,2.76),M['oak'])
+ # Concealed bracket is a host-owned steel support assumption, not a cabinet stretch.
+ box('Island end overhang steel support concept',(x2-1.1,cab_y,2.82),(2,.12,.12),M['dark'])
+ for x in [x1+1.25,x1+4,x1+6.75]:add('Island walnut counter seat','furniture','walnut-counter-stool',(x,y2+11/12,0))
+ for x in [x1+2,x1+6]:
+  add('Kitchen feature pendant','fixtures','opal-globe-pendant',(x,(y1+y2)/2,11.8))
+  area('Kitchen feature pendant light',(x,(y1+y2)/2,8.4),(x,(y1+y2)/2,3),95,1.1,(1,.85,.66))
+
+
+
+def pantry_and_laundry(M):
+ g.collection('03 Pantry and laundry | paired sinks and reachable cabinetry')
+ stacks=reservation('Laundry two premium stacks')
+ for x in [stacks[0]+1,stacks[0]+3.15]:add('Premium washer dryer stacked pair','appliances','premium-stacked-laundry-596',(x,stacks[1]+.075/F+.643/(2*F),0),math.pi)
+ # Both wet-wall fixtures are real650mm sinks with verified hollow 36in bases.
+ laundry=reservation('Laundry stain sink');pantry=reservation('Pantry paired prep sink')
+ for name,rect,rotation in [('Laundry stain',laundry,-math.pi/2),('Pantry prep',pantry,math.pi/2)]:
+  cx,cy=midpoint(rect)
+  add(name+' sink base','cabinetry','smoked-oak-sink-base-36in',(cx,cy,0),rotation)
+  # v002 bowl offset is30mm toward the cabinet front.
+  sx=cx+(.03/F if rotation==math.pi/2 else -.03/F)
+  top=counter(name+' continuous fitted worktop',(rect[0]-.05,rect[1],rect[2]+.05,rect[3]),M,[(sx,cy,.464/F,.664/F)]) if name=='Laundry stain' else None
+  add(name+' sink and mixer','fixtures','kitchen-sink-mixer-650',(sx,cy,3),rotation,'v002')
+  area(name+' work illumination',(cx,cy,9.7),(cx,cy,3),65,2,(1,.88,.75))
+ corner=reservation('Pantry northwest L corner') if any(i['name']=='Pantry northwest L corner' for i in design.FURNISHINGS) else reservation('Pantry southwest L corner')
+ add('Pantry reachable joined inside corner','cabinetry','notched-pantry-corner-36in',(corner[0],corner[1],0),math.pi/2)
+ # The linked cabinet top is support under a continuous38.1mm host stone L.
+ counter('Pantry continuous corner return stone',(corner[0],corner[1],corner[2],corner[1]+2.083333),M)
+ counter('Pantry continuous corner prep connection',(corner[0],corner[1]+2.083333,corner[0]+2.083333,pantry[3]+.75),M,[(midpoint(pantry)[0]+.03/F,midpoint(pantry)[1],.464/F,.664/F)])
+ add('Pantry slab backsplash','surfaces','honed-limestone-wall-panel-4x2',(50.6875,31.75,3.01),-math.pi/2)
+ # Recess the thicker adopted limestone panel so the verified faucet plane stays clear.
+ recess=box('Temporary backsplash finish recess',(50.71875,31.75,4.01),(.0725,4.02,2.02))
+ for host in list(bpy.context.scene.objects):
+  if host.type!='MESH' or not host.name.startswith('Laundry pantry'):continue
+  modifier=host.modifiers.new('Stone finish substrate recess','BOOLEAN');modifier.operation='DIFFERENCE';modifier.object=recess
+  bpy.context.view_layer.objects.active=host;bpy.ops.object.modifier_apply(modifier=modifier.name)
+ bpy.data.objects.remove(recess,do_unlink=True)
+ add('Pantry upper appliance and dish storage','cabinetry','cream-inset-glazed-upper-36in',(51.3333,31.5,6),math.pi/2)
+
+ # Reachable shallow shelf bays use documented18in-depth modules, not fake solids.
+ for x in [56.75]:add('Pantry back reachable food shelf','cabinetry','smoked-oak-pantry-shelf-2ft',(x,35.25,0))
+ for y in [27.75,29.75,31.75,33.75]:add('Pantry east food shelf','cabinetry','smoked-oak-pantry-shelf-2ft',(62.75,y,0),-math.pi/2)
+ island=reservation('Pantry useful island');cx,cy=midpoint(island)
+ add('Butler island storage base','cabinetry','smoked-oak-drawer-base-2ft',(cx,cy,0),-math.pi/2)
+ counter('Butler island fitted prep top',(island[0],cy-1,island[2],cy+1),M)
+ # Folding/supplies keep the operator and machine-removal route open.
+ add('Laundry above-sink household supplies','cabinetry','cream-inset-glazed-upper-36in',(49.667,31.5,6),-math.pi/2)
+ # Folding is sequential on the pantry island; opposing floor cabinetry would
+ # reduce the laundry standing route to sixteen inches and is deliberately absent.
+
+
+def public_rooms_and_entry(M):
+ g.collection('04 Furnishings | welcoming arrival and one dining room')
+ for x in [26.25,28.25]:add('Entry closed coat and shoe storage','cabinetry','oak-wardrobe-2ft',(x,1.75,0),math.pi)
+ # Site-fitted bench uses a wall-supported slab and shoe void, separate from the passage.
+ woodbox('Fitted entry shoe bench',(37.1,1.75,1.48),(3,1.8,.16),M['oak'])
+ for x in [35.75,38.45]:woodbox('Fitted entry bench end',(x,1.75,.72),(.12,1.7,1.4),M['oak'])
+ add('Entry full length mirror','fixtures','full-length-bronze-mirror-24x72',(37.1,.83,1.6))
+ add('Living tailored linen sofa','furniture','linen-three-seat-sofa',(2.8,42.75,0),-math.pi/2)
+ add('Living rounded coffee table','furniture','oak-rounded-coffee-table',(8.7,42,0),math.pi/2)
+ for y in [39.2,45]:add('Living conversation chair','furniture','coastal-outdoor-lounge-chair',(13.8,y,0),math.pi/2)
+ add('Living woven rug','furniture','woven-oatmeal-rug',(8.5,42.2,.015))
+ add('Single dining oak table','furniture','oak-dining-table-8ft',(32,42.0,0))
+ for x in [29.1,32,34.9]:
+  for y,rotation in [(39,math.pi),(45,0)]:add('Dining upholstered chair','furniture','oak-upholstered-dining-chair',(x,y,0),rotation)
+ for x in [29.5,34.5]:
+  add('Dining opal pendant','fixtures','opal-globe-pendant',(x,42,12))
+  area('Dining warm pendant light',(x,42,8.6),(x,42,2.5),85,1.1,(1,.85,.66))
+
 
 def lighting(M):
- g.collection('10 Lighting | restrained architectural fixtures')
- for x,y,z in [(22,4,10),(22,12,10),(22,22,10),(22,32,10),(46,4,10),(46,14,10),(46,24,10),(46,34,10),(34,3,12),(30,50,12),(38,50,12),(5,20,10),(53,20,10),(14,21,10),(62,21,10),(54,35,10),(63,37,10),(7,37,10)]:
-  # Actual3.4infixturecutout through each intersecting flatceiling host.
-  for host in list(bpy.context.scene.objects):
-   if host.type!='MESH' or 'ceiling' not in host.name.lower() or host.library:continue
-   if abs((host.location.z-host.dimensions.z/2)/F-z)>.03:continue
-   if abs(host.location.x/F-x)>host.dimensions.x/F/2 or abs(host.location.y/F-y)>host.dimensions.y/F/2:continue
-   bpy.ops.mesh.primitive_cylinder_add(vertices=24,radius=(3.4/12)*F/2,depth=.5*F,location=(x*F,y*F,(z+.12)*F))
-   tool=bpy.context.object;mod=host.modifiers.new('Recessed light real ceiling aperture','BOOLEAN');mod.operation='DIFFERENCE';mod.object=tool
-   bpy.context.view_layer.objects.active=host;bpy.ops.object.modifier_apply(modifier=mod.name);bpy.data.objects.remove(tool,do_unlink=True)
-  put('Recessed architectural downlight','fixtures','lighting-recessed-downlight-3in',(x,y,z))
-  area('Soft recessed illumination',(x,y,z-.12),(x,y,0),45,1,(1,.87,.70))
- for x in [12,56]:
-  for y in [6,46,56]:area('Vault indirect soft light',(x,y,12),(x,y,0),100,6,(1,.86,.70))
+ g.collection('10 Lighting | room task and recessed ambient')
+ for name,(x1,y1,x2,y2),height in design.ROOMS:
+  if isinstance(height,str):continue
+  x,y=(x1+x2)/2,(y1+y2)/2
+  if 'gallery' in name.lower():
+   points=[(x,y1+3+i*8) for i in range(max(1,int((y2-y1)/8))) ]
+  else:points=[(x,y)]
+  for x,y in points:
+   for host in list(bpy.context.scene.objects):
+    if host.type!='MESH' or 'finished flat ceiling' not in host.name:continue
+    if abs(host.location.x/F-x)>host.dimensions.x/F/2 or abs(host.location.y/F-y)>host.dimensions.y/F/2:continue
+    bpy.ops.mesh.primitive_cylinder_add(vertices=24,radius=(3.4/12)*F/2,depth=.5*F,location=(x*F,y*F,(height+.12)*F))
+    tool=bpy.context.object;modifier=host.modifiers.new('Real recessed light ceiling aperture','BOOLEAN');modifier.operation='DIFFERENCE';modifier.object=tool
+    bpy.context.view_layer.objects.active=host;bpy.ops.object.modifier_apply(modifier=modifier.name);bpy.data.objects.remove(tool,do_unlink=True)
+   add(name+' recessed downlight','fixtures','lighting-recessed-downlight-3in',(x,y,height))
+   area(name+' soft recessed illumination',(x,y,height-.12),(x,y,0),65,1.2,(1,.88,.76))
+ for x in [12.5,51.5]:
+  for y in [6,40,46]:area('Vault indirect wash',(x,y,13),(x,y,0),150,5,(1,.88,.76))
+
+
+def build(M):
+ bedrooms_and_dressing(M);baths(M);kitchen(M);pantry_and_laundry(M);public_rooms_and_entry(M);lighting(M)

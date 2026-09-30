@@ -5,24 +5,24 @@
     "path": "../../library/appliances/built-in-oven-30in/v001/"
   },
   {
-    "id": "appliances/front-loading-laundry-600",
-    "version": "v001",
-    "path": "../../library/appliances/front-loading-laundry-600/v001/"
-  },
-  {
     "id": "appliances/induction-cooktop-36in",
     "version": "v001",
     "path": "../../library/appliances/induction-cooktop-36in/v001/"
   },
   {
+    "id": "appliances/premium-stacked-laundry-596",
+    "version": "v001",
+    "path": "../../library/appliances/premium-stacked-laundry-596/v001/"
+  },
+  {
+    "id": "appliances/smoked-oak-integrated-fridge-pair-48in-25in",
+    "version": "v001",
+    "path": "../../library/appliances/smoked-oak-integrated-fridge-pair-48in-25in/v001/"
+  },
+  {
     "id": "appliances/smoked-oak-panel-ready-dishwasher-24in",
     "version": "v001",
     "path": "../../library/appliances/smoked-oak-panel-ready-dishwasher-24in/v001/"
-  },
-  {
-    "id": "appliances/smoked-oak-panel-ready-fridge-48in",
-    "version": "v001",
-    "path": "../../library/appliances/smoked-oak-panel-ready-fridge-48in/v001/"
   },
   {
     "id": "appliances/wall-hood-36in",
@@ -35,9 +35,29 @@
     "path": "../../library/assemblies/cedar-steel-beam-cover-300x400/v001/"
   },
   {
+    "id": "cabinetry/cream-inset-glazed-upper-36in",
+    "version": "v001",
+    "path": "../../library/cabinetry/cream-inset-glazed-upper-36in/v001/"
+  },
+  {
+    "id": "cabinetry/notched-pantry-corner-36in",
+    "version": "v001",
+    "path": "../../library/cabinetry/notched-pantry-corner-36in/v001/"
+  },
+  {
     "id": "cabinetry/oak-drawer-base-2ft",
     "version": "v001",
     "path": "../../library/cabinetry/oak-drawer-base-2ft/v001/"
+  },
+  {
+    "id": "cabinetry/oak-dressing-drawers-shelves-24in-18in-deep",
+    "version": "v001",
+    "path": "../../library/cabinetry/oak-dressing-drawers-shelves-24in-18in-deep/v001/"
+  },
+  {
+    "id": "cabinetry/oak-full-height-bookcase-2ft",
+    "version": "v001",
+    "path": "../../library/cabinetry/oak-full-height-bookcase-2ft/v001/"
   },
   {
     "id": "cabinetry/oak-linen-cabinet-2ft",
@@ -45,9 +65,24 @@
     "path": "../../library/cabinetry/oak-linen-cabinet-2ft/v001/"
   },
   {
-    "id": "cabinetry/oak-shelving-2ft",
+    "id": "cabinetry/oak-open-double-hang-2ft",
     "version": "v001",
-    "path": "../../library/cabinetry/oak-shelving-2ft/v001/"
+    "path": "../../library/cabinetry/oak-open-double-hang-2ft/v001/"
+  },
+  {
+    "id": "cabinetry/oak-open-long-hang-2ft",
+    "version": "v001",
+    "path": "../../library/cabinetry/oak-open-long-hang-2ft/v001/"
+  },
+  {
+    "id": "cabinetry/oak-shoe-tower-2ft",
+    "version": "v001",
+    "path": "../../library/cabinetry/oak-shoe-tower-2ft/v001/"
+  },
+  {
+    "id": "cabinetry/oak-ventilated-hamper-24in-18in-deep",
+    "version": "v001",
+    "path": "../../library/cabinetry/oak-ventilated-hamper-24in-18in-deep/v001/"
   },
   {
     "id": "cabinetry/oak-wardrobe-2ft",
@@ -55,9 +90,19 @@
     "path": "../../library/cabinetry/oak-wardrobe-2ft/v001/"
   },
   {
+    "id": "cabinetry/open-oak-closet-corner-24in",
+    "version": "v001",
+    "path": "../../library/cabinetry/open-oak-closet-corner-24in/v001/"
+  },
+  {
     "id": "cabinetry/smoked-oak-drawer-base-2ft",
     "version": "v001",
     "path": "../../library/cabinetry/smoked-oak-drawer-base-2ft/v001/"
+  },
+  {
+    "id": "cabinetry/smoked-oak-fridge-overcabinet-48in-25in",
+    "version": "v001",
+    "path": "../../library/cabinetry/smoked-oak-fridge-overcabinet-48in-25in/v001/"
   },
   {
     "id": "cabinetry/smoked-oak-oven-base-36in",
@@ -80,9 +125,24 @@
     "path": "../../library/cabinetry/smoked-oak-waste-pullout-18in/v001/"
   },
   {
-    "id": "fixtures/freestanding-tub-72in",
+    "id": "fixtures/back-to-wall-tub-72in",
     "version": "v001",
-    "path": "../../library/fixtures/freestanding-tub-72in/v001/"
+    "path": "../../library/fixtures/back-to-wall-tub-72in/v001/"
+  },
+  {
+    "id": "fixtures/compact-bidet-concept",
+    "version": "v001",
+    "path": "../../library/fixtures/compact-bidet-concept/v001/"
+  },
+  {
+    "id": "fixtures/deck-tub-filler-320",
+    "version": "v001",
+    "path": "../../library/fixtures/deck-tub-filler-320/v001/"
+  },
+  {
+    "id": "fixtures/full-length-bronze-mirror-24x72",
+    "version": "v001",
+    "path": "../../library/fixtures/full-length-bronze-mirror-24x72/v001/"
   },
   {
     "id": "fixtures/kitchen-sink-mixer-650",
@@ -108,11 +168,6 @@
     "id": "fixtures/shower-tray-screen-900",
     "version": "v001",
     "path": "../../library/fixtures/shower-tray-screen-900/v001/"
-  },
-  {
-    "id": "fixtures/toilet-elongated",
-    "version": "v001",
-    "path": "../../library/fixtures/toilet-elongated/v001/"
   },
   {
     "id": "fixtures/vanity-basin-mixer-mirror",
@@ -155,6 +210,16 @@
     "path": "../../library/furniture/oak-open-nightstand/v001/"
   },
   {
+    "id": "furniture/oak-outdoor-sectional-armless-36in",
+    "version": "v001",
+    "path": "../../library/furniture/oak-outdoor-sectional-armless-36in/v001/"
+  },
+  {
+    "id": "furniture/oak-outdoor-sectional-corner-36in",
+    "version": "v001",
+    "path": "../../library/furniture/oak-outdoor-sectional-corner-36in/v001/"
+  },
+  {
     "id": "furniture/oak-rounded-coffee-table",
     "version": "v001",
     "path": "../../library/furniture/oak-rounded-coffee-table/v001/"
@@ -190,6 +255,16 @@
     "path": "../../library/hardware/door-lever-satin-bronze/v001/"
   },
   {
+    "id": "hardware/flush-pull-satin-bronze",
+    "version": "v001",
+    "path": "../../library/hardware/flush-pull-satin-bronze/v001/"
+  },
+  {
+    "id": "hardware/round-knob-aged-brass-1p125in",
+    "version": "v001",
+    "path": "../../library/hardware/round-knob-aged-brass-1p125in/v001/"
+  },
+  {
     "id": "landscape/broad-canopy-oak",
     "version": "v001",
     "path": "../../library/landscape/broad-canopy-oak/v001/"
@@ -200,9 +275,9 @@
     "path": "../../library/landscape/flowering-perennial-clump/v001/"
   },
   {
-    "id": "landscape/japanese-laceleaf-maple",
+    "id": "landscape/lemon-tree",
     "version": "v001",
-    "path": "../../library/landscape/japanese-laceleaf-maple/v001/"
+    "path": "../../library/landscape/lemon-tree/v001/"
   },
   {
     "id": "landscape/ornamental-grass-clump",
@@ -213,6 +288,11 @@
     "id": "landscape/sage-shrub",
     "version": "v002",
     "path": "../../library/landscape/sage-shrub/v002/"
+  },
+  {
+    "id": "materials/aged-brass",
+    "version": "v001",
+    "path": "../../library/materials/aged-brass/v001/"
   },
   {
     "id": "materials/bronze-gray-standing-seam",
@@ -238,6 +318,11 @@
     "id": "materials/coastal-white-oak",
     "version": "v001",
     "path": "../../library/materials/coastal-white-oak/v001/"
+  },
+  {
+    "id": "materials/cream-cabinet-enamel",
+    "version": "v001",
+    "path": "../../library/materials/cream-cabinet-enamel/v001/"
   },
   {
     "id": "materials/olive-linen",
@@ -270,8 +355,23 @@
     "path": "../../library/openings/angled-cedar-privacy-screen-2000x2800/v001/"
   },
   {
+    "id": "openings/roller-79p2in-110p4in",
+    "version": "v001",
+    "path": "../../library/openings/roller-79p2in-110p4in/v001/"
+  },
+  {
+    "id": "openings/twin-gable-half-shade-144p6in",
+    "version": "v001",
+    "path": "../../library/openings/twin-gable-half-shade-144p6in/v001/"
+  },
+  {
     "id": "surfaces/honed-limestone-paver-4ft",
     "version": "v001",
     "path": "../../library/surfaces/honed-limestone-paver-4ft/v001/"
+  },
+  {
+    "id": "surfaces/honed-limestone-wall-panel-4x2",
+    "version": "v001",
+    "path": "../../library/surfaces/honed-limestone-wall-panel-4x2/v001/"
   }
 ]

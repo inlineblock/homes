@@ -1,0 +1,21 @@
+[
+  {
+    "id":"studio", "title":"Ground floor", "src":"studio.svg", "width":1000, "height":640,
+    "caption":"Orchard studio with a workroom, reading room and washroom",
+    "downloads":[{"label":"Vector drawing", "href":"studio.svg"}],
+    "hotspots":[
+      {"title":"Workroom", "x":0.1, "y":0.125, "w":0.48, "h":0.75, "dimensions":"16′ × 16′", "description":"Clear floor space on three sides of the long table.", "href":"#workroom","linkLabel":"See the room","walk":"#walk"},
+      {"title":"Worktable", "x":0.24, "y":0.38, "w":0.21, "h":0.14, "dimensions":"7′ × 3′", "description":"A smaller detail within the workroom."},
+      {"title":"Reading room", "polygon":[[0.58,0.125],[0.9,0.125],[0.9,0.55],[0.7,0.55],[0.7,0.875],[0.58,0.875]], "dimensions":"10′8″ × 9′1″ + entry", "description":"The alcove turns the corner toward the entry.", "walk":"#walk"},
+      {"title":"Washroom", "x":0.70, "y":0.55, "w":0.20, "h":0.325, "dimensions":"6′8″ × 6′11″", "description":"A pocket door keeps circulation clear."}
+    ]
+  },
+  {
+    "id":"garden", "title":"Garden plan", "src":"garden.svg", "width":1000, "height":640,
+    "caption":"The studio and orchard path",
+    "hotspots":[
+      {"title":"Studio", "x":0.35, "y":0.25, "w":0.3, "h":0.28, "dimensions":"26′8″ × 16′", "walk":"#walk"},
+      {"title":"South deck", "x":0.35, "y":0.53, "w":0.3, "h":0.16, "dimensions":"26′8″ × 9′", "description":"A dry approach from the garden."}
+    ]
+  }
+]

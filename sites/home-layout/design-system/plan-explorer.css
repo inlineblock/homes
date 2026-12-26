@@ -1,0 +1,255 @@
+/* All controls and detail cards stay in screen pixels as the artwork scales. */
+.plan-explorer {
+  --plan-ink: #16241d;
+  --plan-paper: #f8f7f1;
+  --plan-line: #16241d24;
+  --plan-accent: #994823;
+  color-scheme: light;
+  color: var(--plan-ink);
+  background: #e9eae3;
+  font: 400 15px/1.4 var(--font, "Helvetica Neue", Helvetica, Arial, sans-serif);
+  border: 1px solid var(--plan-line);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  container: drawing / inline-size;
+  margin-bottom: 2rem;
+}
+.plan-explorer, .plan-explorer * { box-sizing: border-box }
+.plan-explorer [hidden] { display: none !important }
+.plan-explorer :is(button,select,summary,a,.plan-canvas):focus-visible {
+  outline: 2px solid #566b3f;
+  outline-offset: 2px;
+}
+.plan-explorer :is(button,select,summary) {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  appearance: none;
+  color: inherit;
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: none;
+}
+.plan-explorer :is(button,summary) { display: grid; place-items: center; border-radius: 4px }
+.plan-explorer svg:not(.plan-overlay) { width: 19px; height: 19px; pointer-events: none }
+.plan-bar, .plan-guidance {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: var(--plan-paper);
+  padding: 10px 16px;
+}
+.plan-bar { z-index: 2; border-bottom: 1px solid var(--plan-line) }
+.plan-picker, .plan-feature {
+  position: relative;
+  min-width: 0;
+  width: min(190px, 29%);
+  border-radius: 4px;
+}
+.plan-picker svg, .plan-feature svg { position: absolute; right: 9px; top: calc(50% - 9px) }
+.plan-picker select, .plan-feature select {
+  padding: 0 32px 0 12px;
+  width: 100%;
+  height: 40px;
+  text-overflow: ellipsis;
+  border-radius: inherit;
+}
+.plan-picker select { font-weight: 550; background: #fff; border: 1px solid var(--plan-line) }
+.plan-feature { width: min(260px, 35%); color: #84401f; background: #9948230d }
+.plan-feature select { padding-left: 37px; font-size: 14px }
+.plan-feature svg:first-child { left: 10px }
+.plan-zoom { margin-left: auto; display: flex; align-items: center }
+.plan-zoom button, .plan-downloads summary { min-width: 40px; height: 40px }
+.plan-zoom button:hover, .plan-downloads summary:hover, .plan-picker select:hover, .plan-feature:hover {
+  background: #16241d0c;
+}
+.plan-zoom button:disabled { opacity: .3; cursor: default; background: transparent }
+.plan-zoom .plan-fit { min-width: 60px; border-radius: 0; border-inline: 1px solid var(--plan-line) }
+.plan-zoom output { font-size: 13px; font-variant-numeric: tabular-nums; pointer-events: none }
+.plan-downloads { position: relative }
+.plan-downloads summary { list-style: none }
+.plan-downloads summary::-webkit-details-marker { display: none }
+.plan-downloads > div {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 140px;
+  padding: 5px;
+  background: var(--plan-paper);
+  border: 1px solid var(--plan-line);
+  border-radius: 5px;
+  box-shadow: 0 4px 18px #16241d1f;
+}
+.plan-downloads a {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 10px 12px;
+  white-space: nowrap;
+}
+.plan-downloads a:hover { background: #16241d0c }
+
+.plan-canvas {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  height: clamp(365px, 62cqw, 740px);
+  touch-action: none;
+  background-image: radial-gradient(#16241d25 .75px, transparent .8px);
+  background-size: 16px 16px;
+}
+.plan-explorer .plan-canvas:focus-visible { outline-offset: -2px }
+.plan-canvas.is-zoomed { cursor: grab }
+.plan-canvas.is-inspecting { cursor: pointer }
+.plan-canvas.is-dragging { cursor: grabbing }
+.plan-art {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  user-select: none;
+  background: #fff;
+  box-shadow: 0 4px 18px #16241d16;
+}
+.plan-art img, .plan-overlay {
+  display: block;
+  position: absolute;
+  inset: 0;
+  max-width: none;
+  width: 100%;
+  height: 100%;
+}
+.plan-overlay polygon {
+  fill: var(--plan-accent);
+  fill-opacity: .15;
+  stroke: var(--plan-accent);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.plan-error {
+  position: absolute;
+  inset: 40% 16px auto;
+  text-align: center;
+  font-size: 14px;
+  background: var(--plan-paper);
+  padding: 16px;
+}
+.plan-info {
+  position: absolute;
+  width: min(280px, 100% - 20px);
+  max-height: calc(100% - 20px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 16px 18px;
+  border-radius: 7px;
+  box-shadow: 0 6px 22px #14221833, 0 1px 3px #14221828;
+  color: #f8f7f1;
+  background: #17281ff7;
+  pointer-events: none;
+  text-align: left;
+  cursor: auto;
+}
+.plan-info.is-pinned { pointer-events: auto }
+.plan-info:not(.is-pinned) :is(.plan-clear,.plan-actions) { display: none }
+.plan-info .plan-clear {
+  position: absolute;
+  right: 3px;
+  top: 4px;
+  width: 38px;
+  height: 38px;
+  color: #e4e8e3;
+}
+.plan-info :is(button,a):hover { background: #ffffff1c }
+.plan-info :is(button,a):focus-visible { outline-color: #edc2a3 }
+.plan-info .plan-reading > * { margin: 0; font: inherit; color: inherit; letter-spacing: normal }
+.plan-info .plan-reading h3 { font-size: 17px; line-height: 1.22; font-weight: 550; letter-spacing: -.015em }
+.plan-info.is-pinned h3 { padding-right: 24px }
+.plan-info .plan-reading strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffc6a3;
+  font-variant-numeric: tabular-nums;
+  margin-top: 5px;
+}
+.plan-info .plan-reading p { margin-top: 9px; color: #e0e6df; font-size: 14px; line-height: 1.45 }
+.plan-info .plan-reading :empty { display: none }
+.plan-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  margin-top: 11px;
+}
+.plan-actions .plan-locate, .plan-actions a {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  color: inherit;
+  font-size: 13px;
+  padding: 6px 9px;
+  border-radius: 4px;
+}
+.plan-actions .plan-locate { border: 1px solid #ffffff40 }
+.plan-guidance {
+  justify-content: space-between;
+  font-size: 13px;
+  color: #526155;
+  border-top: 1px solid var(--plan-line);
+}
+.plan-touch, .plan-key, .plan-explorer:not(.has-details) .plan-guidance :nth-child(-n+3) { display: none }
+.plan-explorer:has(.plan-canvas:focus-visible) .plan-key { display: inline }
+.plan-explorer:has(.plan-canvas:focus-visible) .plan-guidance :not(.plan-key) { display: none }
+.plan-dialog {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  background: #f8f7f1;
+}
+.plan-dialog::backdrop { background: #111714dd }
+.plan-dialog .plan-explorer { height: 100%; margin: 0; border: 0 }
+.plan-dialog .plan-canvas { flex: 1; min-height: 0 }
+
+@media (pointer: coarse) {
+  .plan-touch { display: inline }
+  .plan-mouse { display: none }
+  .plan-zoom button, .plan-downloads summary { min-width: 44px; height: 44px }
+  .plan-bar select { min-height: 44px }
+}
+@container drawing (max-width: 710px) {
+  .plan-bar { display: grid; grid-template-columns: 1fr 1.35fr; gap: 6px; padding: 8px }
+  .plan-picker, .plan-feature { width: 100% }
+  .plan-picker select, .plan-feature select { font-size: 14px; padding-right: 26px }
+  .plan-zoom { grid-column: 1 / -1; margin: 0; justify-content: space-between }
+  .plan-zoom .plan-fit { width: 25% }
+  .plan-guidance { font-size: 12px; padding: 10px; gap: 6px }
+}
+@container drawing (max-width: 440px) {
+  .plan-picker select, .plan-feature select { padding-left: 8px; font-size: 13px }
+  .plan-feature svg:first-child { display: none }
+  .plan-picker svg, .plan-feature svg { right: 4px }
+  .plan-info { width: calc(100% - 20px); padding: 12px 14px }
+  .plan-info .plan-reading p { font-size: 13px; margin-top: 5px }
+  .plan-actions { margin-top: 8px }
+}
+
+/* The public element can sit in a grid, on a page, or in a narrow sidebar. */
+home-layout, [data-plan-explorer] { display: block; min-width: 0 }
+.plan-explorer .plan-actions { flex-wrap: wrap }
+.plan-explorer .plan-info { overflow-wrap: anywhere }
+.plan-explorer :is(.plan-actions a,.plan-actions button) { min-height: 40px }
+@media (pointer: coarse) {
+  .plan-explorer :is(.plan-actions a,.plan-actions button,.plan-clear) { min-height: 44px }
+}
+@media (forced-colors: active) {
+  .plan-overlay polygon { fill: none; stroke: Highlight }
+  .plan-info { border: 1px solid CanvasText }
+}

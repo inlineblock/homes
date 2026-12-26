@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orchard studio · Floor plan</title>
+<link rel="stylesheet" href="../design-system/plan-explorer.css">
+<script type="module" src="../design-system/home-layout.js"></script>
+<style>
+  :root { color-scheme: dark; background:#152622; color:#f0efe7; font: 16px/1.6 system-ui,sans-serif }
+  body { max-width: 1060px; margin: auto; padding: 5vh 4vw 12vh }
+  h1, h2 { font: 400 clamp(2rem,5vw,4.2rem)/1.06 Georgia,serif; margin:0 0 .5em }
+  h2 { font-size:1.8rem }
+  p { max-width:55ch; color:#ced9cf }
+  header p { font-size:.73rem; color:#d2b380; letter-spacing:.17em; text-transform:uppercase }
+  section { margin-block:2rem; border-top:1px solid #527266; padding-top:1.5rem }
+  a { color:inherit }
+</style>
+<main>
+  <header><p>Garden buildings / 01</p><h1>Orchard studio</h1></header>
+  <home-layout src="studio.json">
+    <noscript><a href="studio.svg">Open the drawing</a></noscript>
+  </home-layout>
+  <section id="workroom"><h2>Workroom</h2><p>Tall windows face the orchard. The worktable sits clear of the entry, with a continuous counter on the west wall.</p></section>
+  <section id="walk"><h2>Walk through the studio</h2><p>Enter from the south deck. Turn left for the worktable or follow the glazed partition toward the reading room. The washroom is behind the pocket door.</p></section>
+</main>
+</html>

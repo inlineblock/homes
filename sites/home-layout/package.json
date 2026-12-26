@@ -1,0 +1,17 @@
+{
+  "name": "@homes/home-layout",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "exports": {
+    ".": "./design-system/home-layout.js",
+    "./viewer": "./design-system/plan-explorer.js",
+    "./style.css": "./design-system/plan-explorer.css",
+    "./schema": "./layout.schema.json"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.cjs"
+  }
+}

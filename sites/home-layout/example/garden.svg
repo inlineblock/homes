@@ -1,0 +1,16 @@
+<svg viewBox="0 0 1000 640" xmlns="http://www.w3.org/2000/svg" width="1000" height="640">
+  <defs><pattern id="trees" width="152" height="154" patternUnits="userSpaceOnUse">
+    <circle cx="80" cy="74" r="53" fill="#c8d6b9" stroke="#819369"/>
+    <path d="M79 74L47 48M79 74l12-35M79 74l26 32M79 74l-26 17M79 74l31-15" stroke="#71845b" fill="none"/>
+    <circle cx="79" cy="74" r="6" fill="#775c44"/>
+  </pattern></defs>
+  <rect width="1000" height="640" fill="#f5f4e8"/>
+  <rect width="1000" height="640" fill="url(#trees)"/>
+  <rect x="312" y="118" width="378" height="360" rx="32" fill="#f5f4e8"/>
+  <path d="M486 640V421" stroke="#e3d6be" stroke-width="62"/>
+  <path d="M350 160H650V339H350Z" fill="#344940"/>
+  <rect x="350" y="339" width="300" height="103" fill="#e0c498"/>
+  <g font-family="Georgia, serif" font-size="26" text-anchor="middle">
+    <text x="500" y="257" fill="white">Studio</text><text x="500" y="398" fill="#3e3323">South deck</text>
+  </g>
+</svg>

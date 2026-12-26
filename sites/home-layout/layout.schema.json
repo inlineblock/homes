@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Home layout drawings",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["id", "title", "src", "width", "height"],
+    "properties": {
+      "id": {"$ref": "#/$defs/text"},
+      "title": {"$ref": "#/$defs/text"},
+      "caption": {"type": "string"},
+      "src": {"$ref": "#/$defs/text"},
+      "width": {"type": "number", "exclusiveMinimum": 0},
+      "height": {"type": "number", "exclusiveMinimum": 0},
+      "downloads": {
+        "type": "array",
+        "items": {
+          "type": "object", "required": ["href", "label"],
+          "properties": {"href": {"$ref": "#/$defs/text"}, "label": {"$ref": "#/$defs/text"}}
+        }
+      },
+      "hotspots": {"type": "array", "items": {"$ref": "#/$defs/hotspot"}}
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1},
+    "position": {"type": "number", "minimum": 0, "maximum": 1},
+    "span": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+    "point": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/position"}},
+    "hotspot": {
+      "type": "object",
+      "required": ["title"],
+      "anyOf": [{"required": ["polygon"]}, {"required": ["x", "y", "w", "h"]}],
+      "properties": {
+        "title": {"$ref": "#/$defs/text"},
+        "dimensions": {"type": "string"},
+        "description": {"type": "string"},
+        "targetIndex": {"type": "integer", "minimum": 0},
+        "href": {"$ref": "#/$defs/text"},
+        "walk": {"$ref": "#/$defs/text"},
+        "linkLabel": {"$ref": "#/$defs/text"},
+        "walkLabel": {"$ref": "#/$defs/text"},
+        "x": {"$ref": "#/$defs/position"},
+        "y": {"$ref": "#/$defs/position"},
+        "w": {"$ref": "#/$defs/span"},
+        "h": {"$ref": "#/$defs/span"},
+        "polygon": {"type": "array", "minItems": 3, "items": {"$ref": "#/$defs/point"}}
+      }
+    }
+  }
+}

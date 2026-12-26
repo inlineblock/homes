@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{name} · Floor plans</title>
+  <link rel="stylesheet" href="assets/plan-explorer.css">
+  <style>
+    :root {{ --paper:#faf9f4; --ink:#212f30; background:var(--paper); color:var(--ink); font:16px/1.5 system-ui,sans-serif }}
+    body {{ margin:0 }}
+    main {{ max-width:90rem; margin:auto; padding:clamp(.75rem,3vw,3rem) }}
+    home-layout {{ display:block }}
+    h1 {{ font:400 clamp(2rem,4vw,4.5rem)/1.1 Georgia,serif; letter-spacing:-.045em; margin:.3em 0 .5em }}
+    p {{ max-width:80ch; color:#4d5d56; font-size:.9rem }}
+    small {{ font-size:.72rem; font-weight:600; letter-spacing:.17em; text-transform:uppercase }}
+    a {{ color:inherit }}
+  </style>
+  <script type="module" src="assets/home-layout.js"></script>
+</head>
+<body>
+  <main>
+    <small>Concept drawings</small>
+    <h1>{name}</h1>
+    <home-layout src="layout.json"></home-layout>
+    <noscript><ul>{links}</ul></noscript>
+    <p>{note}</p>
+    <p>Homes project contributors · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </main>
+</body>
+</html>

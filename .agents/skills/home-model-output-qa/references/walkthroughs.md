@@ -1,18 +1,28 @@
 # Home walkthroughs
 
-Read this only when creating, revising or auditing a requested walkthrough video. Ordinary still-gallery work does not require a video. An audit-only request identifies defects and required repairs; it does not authorize changing the model or regenerating outputs. Apply the parent skill's source preservation, asset adoption and visual-review rules; use the target home's authoring instructions for commands. Choose route, runtime, lens, duration, resolution and review sampling for the requested experience and available hardware, not a previous home's settings.
+Read this only when creating, revising or auditing a requested walkthrough video. Ordinary still-gallery work does not require a video. An audit-only request identifies defects and required repairs; it does not authorize changing the model or regenerating outputs. Follow the parent skill’s preservation and visual-review rules. Use **Bob and [Bob BIM](../../../../tools/bob-bim/README.md) exclusively** for the native 3D workflow. From the repository root, run `bash tools/bob-bim/setup.sh` once if needed and `export PATH="$PWD/tools/bob-bim/commands:$PATH"` in each shell. Use `bob spec anim` to check the installed animation syntax. Choose the lens, route, duration, resolution and review sampling for this home.
 
 ## Resolve the house before filming it
 
 Inspect every room and feature the route will reveal against the brief, program and native model. Finish missing kitchen equipment, cabinetry, storage, furniture support and material assignments in the model before making a polished film of those spaces. Reuse pinned library assets. Image Gen or a video model must not invent the missing interior. Keep a limited tour scoped: report remaining whole-home limitations without treating unvisited rooms as newly approved.
 
-Preserve the canonical model. Build camera animation and disclosed presentation overrides in a separate scene. Open an actual modeled door or sliding leaf when required; do not hide a wall to fake passage. Record the canonical source hash, presentation-scene hash, linked dependencies and opening states, and reopen the saved presentation scene independently.
+Build the route in an ignored review copy of the approved Bob scene, preserving its relative mesh and texture paths. For an IFC-only home, follow the parent’s import checks and resolve missing presentation geometry first. Use `camera(...)` with `keys(t,...)` or `follow(path,u)` in the saved `.pipe`. Define `render(frames=...,fps=...)` explicitly. Animate the actual door or sliding leaf for passage. Record source and presentation hashes, dependencies, disclosed overrides, opening states and camera timing. Reopen the presentation script in a fresh process.
 
 ## Verify real movement
 
 Plan a continuous, understandable route through actual openings, with readable turns and pauses at important spaces. Check the camera's evaluated positions and the connecting motion, not just waypoints. Sweep a stated human-sized body envelope and headroom through evaluated geometry, including transformed linked furniture/appliance instances; a camera ray or empty instance bound is insufficient. Check walking-surface support, steps, thresholds and opening states separately from collision clearance. Record exclusions and unchecked conditions explicitly; a route check is not accessibility or construction approval.
 
-Render a native motion draft, then inspect the entire sequence for crossings, unsupported travel, abrupt speed/aim changes, clipping, exposure shifts and bad parallax. Inspect important turns and doorway transitions at sufficient temporal detail. Fix the route or model before photographic finishing; a still-image pan or digital zoom does not demonstrate movement through the house.
+Run from the directory containing the review script and its dependencies. Use fresh output paths. For example, with an animated `walkthrough.pipe` that sets frame count and rate, render a low-resolution motion draft and then the approved route as numbered path-traced frames.
+
+```bash
+draft=$(mktemp -d "$PWD/motion.XXXXXXXX")
+bob eval --scene --fast --size 640x360 --render "$draft/route.y4m" walkthrough.pipe
+ffmpeg -v error -xerror -i "$draft/route.y4m" -f null -
+# After route review and repairs
+bob eval --scene --render "$draft/frame.png" walkthrough.pipe
+```
+
+Check the frame count and rate against the route. Inspect all motion for crossings, unsupported travel, sudden speed or aim changes, clipping, exposure shifts and parallax. Bob’s JSON diagnostics describe frame zero only. Test the entire path separately and inspect every critical transition. Use exact numbered frames such as `frame_0000.png` for conditioning. Encode the image sequence at the authored frame rate and verify the final video again.
 
 ## Condition photographic motion on current geometry
 
@@ -36,4 +46,4 @@ Track native motion, photographic references and AI video as separate current-so
 
 Keep experiments and frame caches in ignored `outputs/work/`. Promote only reviewed current deliverables to stable `outputs/videos/` filenames, with paired references/provenance, route and verification receipts, and a clear video index linked from the home/output pages. Preserve native and AI outputs as distinct labeled deliverables; keep no output history folders. When a model change makes a published film obsolete, remove its current designation and links until refreshed, rather than leaving a stale film presented as current.
 
-For concrete file organization and commands, inspect [Timber's video index](../../../../homes/timber-courtyard-02/outputs/videos/README.md) and [authoring guidance](../../../../tools/timber02/AGENTS.md). Treat their settings and receipts as project-specific evidence, not universal defaults or reusable approval.
+Use [Timber’s video index](../../../../homes/timber-courtyard-02/outputs/videos/README.md) only as an example of file organization and provenance. Generate new evidence from the current Bob scene.

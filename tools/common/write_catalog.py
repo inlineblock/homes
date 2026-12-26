@@ -39,6 +39,7 @@ def write_catalog(root=ROOT):
     text += 'Photos are AI architectural studies; plans and models are design concepts.\n\n'
     text += ''.join(home_entry(home) for home in homes)
     text += ('## Resources\n\n'
+             '[Websites](sites/README.md) · [Bob BIM](tools/bob-bim/README.md) · '
              '[Shared asset library](library/README.md) · [Design handbook](docs/design-guide/README.md) · '
              '[Create a home](.agents/skills/create-home/SKILL.md) · [Collaboration](docs/collaboration.md)\n\n'
              'Clone with Git LFS and run `git lfs pull` to retrieve full models and images. '

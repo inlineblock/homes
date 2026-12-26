@@ -1,0 +1,25 @@
+{
+  "project": "Cedar court",
+  "building": "Garden pavilion",
+  "storeys": {"Ground": 0},
+  "parts": {
+    "plinth": {"class":"IfcSlab","name":"Raised terrace","color":[0.76,0.74,0.67],"psets":{"Pavilion_Design":{"ThicknessMetres":0.3,"Finish":"Concrete"}}},
+    "landing": {"class":"IfcSlab","name":"Entry step","color":[0.76,0.74,0.67]},
+    "rear": {"class":"IfcWall","name":"Rear wall","color":[0.84,0.80,0.73]},
+    "west": {"class":"IfcWall","name":"West wall","color":[0.84,0.80,0.73]},
+    "east": {"class":"IfcWall","name":"East wall with picture opening","color":[0.87,0.84,0.78]},
+    "side_pane": {"class":"IfcWindow","name":"East picture window","color":[0.79,0.87,0.87]},
+    "side_frame": {"class":"IfcMember","name":"East frame","color":[0.15,0.15,0.15]},
+    "front": {"class":"IfcWall","name":"Entrance wall","color":[0.87,0.84,0.78]},
+    "glazing": {"class":"IfcDoor","name":"Sliding garden doors","color":[0.89,0.95,0.94]},
+    "mullions": {"class":"IfcMember","name":"Door stiles","color":[0.16,0.15,0.15]},
+    "rails": {"class":"IfcMember","name":"Door rails","color":[0.16,0.15,0.15]},
+    "pull": {"class":"IfcDiscreteAccessory","name":"Brass pull","color":[0.90,0.72,0.35]},
+    "fins": {"class":"IfcCovering","name":"Cedar entrance screen","color":[0.74,0.49,0.28],"psets":{"Pavilion_Design":{"FinCount":14,"Species":"Cedar"}}},
+    "soffit": {"class":"IfcCovering","name":"Cedar soffit","color":[0.68,0.45,0.26]},
+    "canopy": {"class":"IfcRoof","name":"Projecting roof","color":[0.20,0.21,0.19]},
+    "bench": {"class":"IfcFurniture","name":"Oak bench","color":[0.60,0.39,0.25]},
+    "seats": {"class":"IfcFurniture","name":"Linen seat cushions","color":[0.64,0.61,0.49]},
+    "shelf": {"class":"IfcFurniture","name":"Gallery ledge","color":[0.60,0.39,0.25]}
+  }
+}

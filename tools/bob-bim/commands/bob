@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -P "$(dirname "$0")/.." && pwd)
+if [ "${1:-}" = bim ]; then
+    shift
+    exec "$root/commands/bob-bim" "$@"
+fi
+exec "$root/bin/bob" "$@"

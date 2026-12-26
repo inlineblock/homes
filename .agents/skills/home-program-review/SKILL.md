@@ -1,6 +1,6 @@
 ---
 name: home-program-review
-description: Resolve or review a home concept's program, layout, equipment, storage, circulation, and site relationships in this repository. Use before new layouts or substantial home revisions, and when checking missing features; a cosmetic render-only change does not require a whole-home redesign.
+description: Resolve or review a home concept's program, layout, equipment, storage, circulation, and site relationships using Bob and Bob BIM for model checks. Use before new layouts or substantial home revisions and when checking missing features. A cosmetic render change does not require a whole-home redesign.
 ---
 
 # Home program review
@@ -19,7 +19,7 @@ Use [the handbook index](../../../docs/design-guide/README.md) to load only rele
 
 For applicable features record required/optional/excluded, location, measured dimensions and operating clearances, evidence status, asset ID/version or justified bespoke work, and open decisions. Inventory `library/**/asset.json` before choosing components. Use the asset contribution workflow when a reusable option is missing.
 
-Review the actual furnished plan and native model, not labels alone. Trace arrival with parked cars, garage-to-house access, daily room routes and outdoor exits. Check every bedroom's usable storage; the complete cooking/refrigeration/extraction set; bath privacy and fixture operation; laundry/general storage; lighting/hardware; service access; stairs, deck supports and roof/site runoff where applicable. Coordinate space before adding decorative detail.
+Review the actual furnished plan and Bob model. Trace arrival with parked cars, garage-to-house access, daily room routes and outdoor exits. Check every bedroom's usable storage, the complete cooking/refrigeration/extraction set, bath privacy and fixture operation, laundry/general storage, lighting/hardware, service access, stairs, deck supports and roof/site runoff where applicable. Coordinate space before adding decorative detail.
 
 Use the [interior decision cards](../../../docs/design-guide/interiors-storage-access.md) to record the actual headboard-to-wall relationship, each bathroom opening's hinge/swing or pocket strategy, WC proportions and plan legibility, and premium walk-in contents and operation. Use [large-pantry guidance](../../../docs/research/kitchen-bath-tiers.md#large-pantries-and-butlers-pantries) when a substantial pantry is allocated. Inspect a person using the basin, dressing storage or pantry counter with doors/drawers open: collision-free furniture bounding boxes do not prove usable standing space. A bed count, closed-storage aisle or room label is insufficient evidence.
 
@@ -28,6 +28,23 @@ Apply the handbook's [spatial placement review](../../../docs/design-guide/inter
 For bathroom openings, apply [daylight-with-privacy guidance](../../../docs/design-guide/interiors-storage-access.md#bathroom-windows-daylight-with-privacy). Record intended outlook, occupant positions, plausible exterior sightlines, day/night privacy, glazing/screen/shade choice and control/cleaning access. Verify that windows support fixture placement rather than forcing an awkward tub, missing mirror or exposed toilet. Distinguish assumed site privacy from checked evidence. Size toilet rooms for privacy and use rather than excess empty space, and apply the brief's premium bidet-toilet preference with real product/service allowances.
 
 For paneled integrated refrigeration, use the [flush-placement guidance](../../../docs/research/kitchen-bath-tiers.md#integrated-refrigerator-placement): check actual finished-front alignment, full-depth above-fridge cabinetry and full hinge/handle/drawer-removal operation beside return walls. Require a compatible unit/recess and documented filler/setback; neither a closed-box collision check nor a nominal counter-depth label establishes an integrated fit.
+
+## Check the model with Bob
+
+Use [Bob and Bob BIM](../../../tools/bob-bim/README.md) for 3D work, rendering and IFC review. From the repository root, install once with `bash tools/bob-bim/setup.sh` and run `export PATH="$PWD/tools/bob-bim/commands:$PATH"` in each shell. Review the current `.pipe` scene when available. For an existing IFC, adapt this example to the target home and level.
+
+```bash
+src=homes/atrium-01/model/atrium-01.ifc
+work=$(mktemp -d)
+bob bim inspect "$src"
+bob bim import "$src" -o "$work/house" --fast
+bob bim plan "$work/house/scene.pipe" --z 1.2 -o "$work/ground.svg"
+bob bim takeoff "$src" --class IfcSlab --csv "$work/slabs.csv"
+```
+
+Use an absolute cut elevation in metres for each floor. Review `report.json` and compare the section and draft preview with furnished drawings. Even a complete import can lack furniture or equipment absent from the source IFC. Preserve legacy `.blend` files, which Bob cannot read directly. Identify missing evidence and label any reconstructed geometry and its assumptions.
+
+Check the area's stated inclusions and voids before summing slab projections, which can overlap. Review skipped objects and test occupied routes and door travel in Bob even when `bob bim clash` finds no intersections.
 
 ## Verify and record
 

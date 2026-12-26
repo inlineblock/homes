@@ -29,6 +29,7 @@
 - Prefer existing library options. When modification is needed, preserve the adopted version, record derivation, publish a reviewed reusable variation, then explicitly adopt it. Follow `docs/assets.md`.
 
 ## Reusable project skills
+- Use [Bob and Bob BIM](tools/bob-bim/README.md) for all current 3D authoring, rendering and IFC work. Treat older tool commands in home and asset records as provenance. Preserve the original models and use each home's IFC when a Bob scene is unavailable.
 - Start new homes and substantial architectural revisions with `.agents/skills/create-home/`: explore and critique tailored directions, record a concise `design-intent.md` before modeling, then follow the existing program, asset and output-review skills. Keep cosmetic edits scoped.
 - Home delivery includes refreshing its collection entry and individual page in `sites/home-collection/`; follow [Create a home — website delivery](.agents/skills/create-home/SKILL.md#update-the-home-website) for content, validation and existing-Site publication. Respect explicit local-only requests.
 - Use `.agents/skills/home-program-review/` for briefs, completeness and coordinated layout reviews.

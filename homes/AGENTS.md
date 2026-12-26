@@ -22,7 +22,7 @@
 - Keep only the current reviewed result for each view or document. Regenerate into the same descriptive filename; do not create dates, `v001`, `history/`, `archive/`, `final-final`, or duplicate “latest” folders for outputs. Numeric view prefixes indicate different views, not revisions. Git retains previous revisions.
 - Put experiments and unreviewed iterations in ignored `outputs/work/` or outside the repo. Visually inspect results before promoting them to the published output paths; a successful command alone does not make an image reviewed.
 - Follow the required visual gallery below in the home README and outputs index. These are the complete landing pages; the root README is a compact directory governed by the root catalog rule below.
-- Keep `project.json` deliverable paths, authoring tools, saved Blender render destinations, and all documentation aligned with this structure. Never leave a second copy in legacy `renders/` or `drawings/` folders.
+- Keep `project.json` deliverable paths, authoring tools, Bob scene dependencies and render destinations, and all documentation aligned with this structure. Never leave a second copy in legacy `renders/` or `drawings/` folders.
 - Editable models stay in `model/`. Shared library asset versions remain a separate dependency convention; do not add version folders to home outputs.
 - Original designs, models, and outputs use CC BY 4.0; authoring code uses MIT. Preserve attribution and reference exclusions in `LICENSE.md`.
 

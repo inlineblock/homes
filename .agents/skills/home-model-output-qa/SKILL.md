@@ -1,6 +1,6 @@
 ---
 name: home-model-output-qa
-description: Build, reopen, and visually review this repository’s Blender home models, IFC exports, render sets, walkthrough videos, and dimensioned concept plans before promoting current outputs. Use for new homes, coordinated home revisions or README gallery coverage audits, not generic image generation.
+description: Build and review homes with Bob and Bob BIM. Verify native Bob scenes, IFC exchanges, render sets, walkthrough videos and dimensioned concept plans before promoting current outputs. Use for new homes, coordinated home revisions or README gallery coverage audits, not generic image generation.
 ---
 
 # Home model and output QA
@@ -9,19 +9,42 @@ Work from the repository root; paths below are repository-relative. Read applica
 
 ## Preserve and coordinate
 
-Inspect Git status and native-file changes before regeneration. Preserve manual work; never overwrite an unpreserved edited model. Read the home’s authoring instructions to identify overwritten files and exact regeneration commands. Coordinate binary ownership and serialize heavy GPU rendering with other agents when needed. Discover installed Blender/Bonsai and document runtimes; record tested versions and commands without baking one machine’s paths into reusable tools. If the environment requires escalation for Blender, use its approval mechanism; this skill grants no additional commit, publication, or installation authorization.
+Use **Bob and [Bob BIM](../../../tools/bob-bim/README.md) exclusively** for current 3D authoring, rendering and BIM checks. Treat older production commands and receipts as historical evidence. From the repository root, run `bash tools/bob-bim/setup.sh` for first-time setup, then `export PATH="$PWD/tools/bob-bim/commands:$PATH"` in each shell. Check `bob version`, `bob bim --help` and `bob spec`. Record tested versions and commands. The skill grants no additional installation, commit or publication permission.
 
-For a gallery-only task, preserve approved geometry, materials, lights and layout. Inventory existing reviewed outputs first, add only missing camera views, and verify native reopening plus camera/source consistency. Do not force a whole-home redesign or regenerate unchanged IFC and drawings solely to add a README image. Record any design limitations revealed by the new angle.
+Inspect Git status and preserve manual edits, source files, original IFCs and approved deliverables. Check that LFS assets are materialized. Coordinate binary ownership and CPU rendering. Keep scene files, matching JSON manifests, linked meshes and textures together with portable paths inside the checkout. Use a fresh ignored `outputs/work/` directory for each run. Direct Bob commands can overwrite files.
+
+For a gallery-only task, inventory existing reviewed outputs and preserve approved geometry, materials, lights and layout. Add only missing views. Check the saved camera and source against each image. Avoid regenerating unaffected IFCs and drawings. Record limitations revealed by new angles.
 
 ## Validate the actual scene
 
-Use the home’s dimensional source for geometry, drawings, and area schedules. Pin linked asset versions in `project.json` and `assets/README.md`; follow the library contribution workflow for missing repeated parts.
+Use the home’s dimensional source for geometry, drawings and area schedules. Author Z-up Bob `.pipe` scenes with `units("m")`. Pin adopted asset versions in `project.json` and `assets/README.md`. Verify actual evaluated placements against those pins and follow the library contribution workflow for missing repeated parts.
 
-Reopen the saved native file in a fresh Blender process and run its home-specific verifier. Check measured floor areas and exclusions, storey datums, rooms, modeled bedroom storage, parked-car/pedestrian routes, welcoming arrival, furniture operation, and access to every room. Include appliance and cabinet door opening envelopes, stairs/landings/headroom/guards, moving glazing at intermediate states, and deck support/terrain contact where applicable. Test evaluated linked-instance geometry, not merely object names or empty instance bounds. A collision-free narrow corridor is not proof of a pleasant entry. Record unresolved checks honestly.
+For an existing IFC, start with a fresh import. Adapt this Atrium example to the target home.
 
-[Repository verification](../../../tools/common/verify_repository.py) checks native reopening, relative dependency paths, floor area, bed counts, asset-schedule presence and actual adoption against manifest pins without rewriting receipts. Run it in a clean session with `blender --factory-startup --background --python-exit-code 1 --python tools/common/verify_repository.py` so local add-on workspace links do not contaminate the result. It does not prove the full design standard or migrate local repeated objects automatically. Confirm LFS files are real models rather than pointer stubs and dependencies remain inside the checkout.
+```bash
+home="$PWD/homes/atrium-01"
+mkdir -p "$home/outputs/work"
+work=$(mktemp -d "$home/outputs/work/qa.XXXXXXXX")
+src="$home/model/atrium-01.ifc"
+bob bim validate "$src"
+bob bim import "$src" -o "$work/import" --fast
+scene="$work/import/scene.pipe"
+```
 
-Export the intended envelope state through [IFC export](../../../tools/common/export_scene_ifc.py); inspect collection classification and storey mappings for this home. Reopen and schema-check the IFC, then use [Bonsai verification](../../../tools/common/verify_bonsai.py) in a separate process. Do not save temporary render/cutaway/export states over the canonical furnished model. Distinguish classified concept geometry from a complete semantic building model.
+Check `report.json`, `diagnostics.json`, represented elements, missing geometry, GLB bounds and the actual preview. IFC conversion can omit furniture, materials and landscaping. Reconcile gaps against the brief and approved views before claiming presentation coverage. For a Bob-authored home, use its saved `.pipe` and adjacent JSON directly.
+
+Re-evaluate in a fresh process from the script’s directory with a new absolute `work` path. Inspect part names, bounds, warnings, open edges, disconnected components and the reopened GLB. Use path-traced images for final review.
+
+```bash
+(cd "$(dirname "$scene")" && bob eval --scene --json --out "$work/check.glb" --render "$work/check.png" "$(basename "$scene")")
+bob inspect --json "$work/check.glb"
+```
+
+Verify floor areas and exclusions, storey datums, bedrooms, storage, furniture operation, parking, arrival and every room’s access. Check stairs, landings, headroom, guards, deck supports and ground contact. Use Bob geometry assertions, `swing_clear` and `slide_clear` on actual parts for appliance doors, cabinetry and moving glazing. Inspect intermediate states and room composition separately. Record unresolved checks. `bob bim clash` flags mesh intersections for review. Inspect intentional joints and skipped elements. `bob bim takeoff` sums projections including overlaps, so reconcile areas with the project’s measurement convention.
+
+For IFC delivery, match evaluated part names to JSON classes, storeys, property sets and persistent IDs. Run `bob bim export "$scene" -o "$work/check.ifc"`, then `bob bim validate "$work/check.ifc"`, `bob bim inspect "$work/check.ifc" --elements` and reimport to a new directory. Compare identities, classifications, bounds, placements and expected properties. Export rebuilds classified IFC4 mesh geometry and can lose relationships. Use `bob bim edit` on the original IFC with a new output path for property-only revisions. Preserve the furnished scene separately from cutaways and export states.
+
+Use `bob bim plan "$scene" --z 1.2 -o "$work/cut.svg"` for a section check, choosing an absolute elevation in metres for each level. Prepare dimensioned, labeled furnished concept drawings separately. The cut includes only intersected geometry.
 
 ## Review before promotion
 
@@ -45,7 +68,7 @@ Sequence: **model → reviewed native renders → Image Gen edits → visual com
 
 Plan abundant useful coverage, not a single hero plus optional interiors. For a full home, normally aim for **6–10 distinct photographic studies**, adding more wherever another room, angle, operating state or detail helps explain the design. This is a planning default, not a cap, and does not trigger a gallery rebuild for a narrow edit. Cover front/arrival, rear/outdoor living and side/roof/site; kitchen and living interiors; and every crowning feature. Add baths, bedrooms, courtyard, fireplace, pool, deck, material details and dusk views when applicable and informative. Avoid padding the tour with near-identical crops. Record planned source views and any remaining coverage gaps in the design review; do not claim a full tour when only the hero is done. When auditing older homes, state their actual photographic coverage and migration work separately from passing native-gallery checks. Use the project's real program: a garage/game-room project needs its activity spaces, not an invented dwelling kitchen.
 
-1. Select the reviewed native source views for the photographic tour. If an important view is missing, render and review it first. Read the available `imagegen` skill for tool usage. Use the built-in Image Gen editing tool by default; do not substitute a text-only generation or silently switch to an API/CLI. Inspect each source image first and supply its actual local path using `referenced_image_paths`. One source view per study keeps the camera unambiguous.
+1. Select the reviewed native source views for the photographic tour. If an important view is missing, render and review it first. Read the `imagegen` skill if available. Use the built-in Image Gen editing tool by default; do not substitute a text-only generation or silently switch to an API/CLI. Inspect each source image first and supply its actual local path using `referenced_image_paths`. One source view per study keeps the camera unambiguous.
 2. Ask for a believable architectural photograph of **the same design and view**. Lock massing, roof slopes, floor count, openings, frame/post/beam positions, furniture layout, material palette, designed site grades and operating states. Improve light, reflections, material texture and photographic realism without adding architecture or changing furniture. When the native setting is sparse, enrich the surrounding landscape with plausible trees, planting, ground cover and distant context so the home feels situated. Preserve designed paths, driveways, pools, terraces, access, important trees and ground contact; keep additions clear of architectural features and maintain a coherent setting across angles. Treat added landscape as illustrative context, not surveyed conditions or modeled scope, and disclose it in provenance. Name the view's important constraints, such as a wall-attached pergola with no house-side posts or matching exposed interior timber.
 3. Inspect the generated image beside its source. Check geometry and material drift, invented doors/storeys/terraces, missing supports, changed furniture and lost signature details. Correct architectural mismatches with focused Image Gen edits and review again before selection. Do not remove plausible contextual landscaping merely because it is absent from a sparse native scene; check that it complements the intended setting and preserves usable outdoor spaces. If the architecture itself needs improvement, fix the model and rerender first; an attractive generated deviation is not an approved model change.
 4. Save the selected file under stable `outputs/images/` names, for example `photo-hero.png` and `photo-interior.png`. Keep rejected attempts in ignored `outputs/work/`. Record the actual prompt, tool, source-render path, source SHA-256, selected-image SHA-256 and any material limitations in `outputs/photo-study.md` or a view-specific provenance file. Use [Coastal House's manifest](../../../homes/coastal-house/gallery.json) and [interior provenance](../../../homes/coastal-house/outputs/photo-interior-study.md) as format examples, not copied evidence.

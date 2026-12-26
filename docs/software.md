@@ -1,4 +1,10 @@
-# Installed authoring software
+# Authoring software
+
+Use [Bob and Bob BIM](../tools/bob-bim/README.md) for current projects. The checked-in setup script pins the Bob release and Python packages and verifies the installation.
+
+## Historical workstation setup
+
+The following notes document how earlier models were made. Current work uses the Bob workflow linked above.
 
 The initial setup on September 17, 2026 installed:
 
@@ -20,7 +26,7 @@ Installers are temporary local downloads, not repository assets. Collaborators i
 
 Local commits were made without signatures because the configured SSH signing key waited for interactive authorization. The user's Git signing configuration was left unchanged.
 
-## Bonsai dependency repair
+### Historical Bonsai dependency repair
 
 On September 19, 2026, Bonsai's managed Python dependency directory was missing after an earlier native-library loading failure. A normal Blender startup reconstructed the environment from the extension's bundled wheels. A second fresh startup confirmed Bonsai enabled, IfcOpenShell 0.8.5 import, the IFC loading operator, and native solid tessellation (8 vertices, 12 triangles). The native IfcOpenShell library passed macOS code-signature verification; saved user preferences were unchanged.
 
